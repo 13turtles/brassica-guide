@@ -205,7 +205,8 @@ export const additionalVegetables: Vegetable[] = [
     seasonality: {
       northern: [0, 1, 2, 3, 9, 10, 11],
       southern: [3, 4, 5, 6, 7, 8, 9],
-      notes: "Harvested year-round from spring-fed beds, but the cool months give the sharpest heat.",
+      notes:
+        "Harvested year-round from spring-fed beds, but the cool months give the sharpest heat.",
     },
     varieties: [
       {
@@ -420,8 +421,7 @@ export const additionalVegetables: Vegetable[] = [
     benefits: [
       {
         title: "Highest vitamin K of the family",
-        description:
-          "One cooked cup provides many times the daily reference intake of vitamin K1.",
+        description: "One cooked cup provides many times the daily reference intake of vitamin K1.",
       },
       {
         title: "Bile acid binding",
@@ -435,8 +435,7 @@ export const additionalVegetables: Vegetable[] = [
       },
       {
         title: "Fibre for satiety",
-        description:
-          "Substantial insoluble fibre that slows digestion and supports regularity.",
+        description: "Substantial insoluble fibre that slows digestion and supports regularity.",
       },
     ],
     seasonality: {
@@ -514,14 +513,14 @@ export const additionalVegetables: Vegetable[] = [
       },
       {
         title: "Glucosinolates in a root crop",
-        description:
-          "Carries the family's sulphur compounds in a form that stores all winter.",
+        description: "Carries the family's sulphur compounds in a form that stores all winter.",
       },
     ],
     seasonality: {
       northern: [8, 9, 10, 11, 0, 1, 2],
       southern: [2, 3, 4, 5, 6, 7, 8],
-      notes: "Stores for months in a cold cellar, so it eats as a winter vegetable well past harvest.",
+      notes:
+        "Stores for months in a cold cellar, so it eats as a winter vegetable well past harvest.",
     },
     varieties: [
       {
@@ -588,8 +587,7 @@ export const additionalVegetables: Vegetable[] = [
       },
       {
         title: "Blanching keeps nutrients in",
-        description:
-          "The standard 60-second blanch loses far less vitamin C than boiling.",
+        description: "The standard 60-second blanch loses far less vitamin C than boiling.",
       },
       {
         title: "Glucosinolate-rich buds",
@@ -672,8 +670,7 @@ export const additionalVegetables: Vegetable[] = [
       },
       {
         title: "Edible flowers",
-        description:
-          "The yellow blossoms are eaten too, adding a mild honeyed note.",
+        description: "The yellow blossoms are eaten too, adding a mild honeyed note.",
       },
     ],
     seasonality: {
@@ -715,8 +712,7 @@ export const additionalVegetables: Vegetable[] = [
     ],
     buyingTips:
       "Buy bunches where most flowers are still buds — fully open, faded blossoms mean it is past its peak.",
-    storageTips:
-      "Highly perishable. Keep in a bag in the crisper and use within 3 days.",
+    storageTips: "Highly perishable. Keep in a bag in the crisper and use within 3 days.",
     cultivationHistory:
       "A flowering form of the same species as bok choy and turnip, selected in southern China for its tender bolting stem rather than its leaves or root. It is now the default everyday green across Cantonese and Southeast Asian home cooking.",
     relatedRecipeSlugs: ["choy-sum-garlic-stir-fry"],
@@ -746,8 +742,7 @@ export const additionalVegetables: Vegetable[] = [
       },
       {
         title: "Iron for plant-based diets",
-        description:
-          "Useful non-heme iron, best paired with a squeeze of citrus in the same dish.",
+        description: "Useful non-heme iron, best paired with a squeeze of citrus in the same dish.",
       },
       {
         title: "Gentle glucosinolate profile",

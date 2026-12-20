@@ -1,6 +1,7 @@
 import { createFileRoute } from "@tanstack/react-router";
 import { HeroSection } from "@/components/HeroSection";
 import { Globe, Scroll } from "lucide-react";
+import { pageUrl } from "@/lib/site";
 
 export const Route = createFileRoute("/history")({
   head: () => ({
@@ -18,12 +19,10 @@ export const Route = createFileRoute("/history")({
           "The story of Brassicaceae vegetables from ancient wild mustards to global kitchen staples.",
       },
       { property: "og:type", content: "website" },
-      { property: "og:url", content: "https://brassica-bites-guide.lovable.app/history" },
+      { property: "og:url", content: pageUrl("/history") },
       { name: "twitter:card", content: "summary_large_image" },
     ],
-    links: [
-      { rel: "canonical", href: "https://brassica-bites-guide.lovable.app/history" },
-    ],
+    links: [{ rel: "canonical", href: pageUrl("/history") }],
   }),
   component: History,
 });
@@ -91,10 +90,7 @@ function History() {
               </div>
 
               <div className="absolute left-4 flex h-8 w-8 -translate-x-1/2 items-center justify-center rounded-full border border-border/60 bg-card shadow-sm md:left-1/2">
-                <Scroll
-                  className="h-4 w-4 text-primary"
-                  aria-hidden="true"
-                />
+                <Scroll className="h-4 w-4 text-primary" aria-hidden="true" />
               </div>
 
               <div className="flex-1 pl-12 md:pl-0">
@@ -122,11 +118,10 @@ function History() {
             Why Brassicas matter
           </h2>
           <p className="mt-4 leading-relaxed text-muted-foreground">
-            Brassicaceae is one of the most important plant families for human
-            nutrition. Its members feed billions, adapt to nearly every climate,
-            and carry deep cultural significance — from Korean kimchi to
-            Ethiopian stews, from Indian mooli to French navet. Understanding
-            their history helps us appreciate their future on our plates.
+            Brassicaceae is one of the most important plant families for human nutrition. Its
+            members feed billions, adapt to nearly every climate, and carry deep cultural
+            significance — from Korean kimchi to Ethiopian stews, from Indian mooli to French navet.
+            Understanding their history helps us appreciate their future on our plates.
           </p>
         </div>
       </section>

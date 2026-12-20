@@ -1,4 +1,5 @@
 import { createFileRoute, Link, notFound } from "@tanstack/react-router";
+import { pageUrl } from "@/lib/site";
 import { ArrowLeft, ShoppingBasket, Snowflake, Sprout } from "lucide-react";
 import { HeroSection } from "@/components/HeroSection";
 import { BenefitList } from "@/components/BenefitList";
@@ -22,7 +23,7 @@ export const Route = createFileRoute("/vegetables/$slug")({
   },
   head: ({ loaderData, params }) => {
     const vegetable = loaderData?.vegetable;
-    const url = `https://brassica-bites-guide.lovable.app/vegetables/${params.slug}`;
+    const url = pageUrl(`/vegetables/${params.slug}`);
     return {
       meta: vegetable
         ? [
@@ -43,10 +44,7 @@ export const Route = createFileRoute("/vegetables/$slug")({
             { property: "og:url", content: url },
             { name: "twitter:card", content: "summary_large_image" },
           ]
-        : [
-            { title: "Not found — Brassica" },
-            { name: "robots", content: "noindex" },
-          ],
+        : [{ title: "Not found — Brassica" }, { name: "robots", content: "noindex" }],
       links: vegetable ? [{ rel: "canonical", href: url }] : [],
     };
   },
@@ -60,7 +58,7 @@ function VegetableDetail() {
     vegetables
       .filter((v) => v.slug !== vegetable.slug)
       .slice(0, 3)
-      .map((v) => v.slug)
+      .map((v) => v.slug),
   );
 
   return (
@@ -110,9 +108,7 @@ function VegetableDetail() {
       <section className="mx-auto max-w-7xl px-4 py-12 sm:px-6 lg:px-8">
         <div className="grid gap-8 lg:grid-cols-3">
           <div className="lg:col-span-2">
-            <h2 className="font-display text-2xl font-semibold text-foreground">
-              Health benefits
-            </h2>
+            <h2 className="font-display text-2xl font-semibold text-foreground">Health benefits</h2>
             <div className="mt-6">
               <BenefitList benefits={vegetable.benefits} />
             </div>
@@ -125,26 +121,17 @@ function VegetableDetail() {
 
       <section className="bg-card/50 px-4 py-12 sm:px-6 lg:px-8">
         <div className="mx-auto max-w-7xl">
-          <h2 className="font-display text-2xl font-semibold text-foreground">
-            Global varieties
-          </h2>
+          <h2 className="font-display text-2xl font-semibold text-foreground">Global varieties</h2>
           <div className="mt-6 grid gap-4 sm:grid-cols-2 lg:grid-cols-3">
             {vegetable.varieties.map((variety) => (
-              <div
-                key={variety.name}
-                className="rounded-2xl border border-border/60 bg-card p-5"
-              >
+              <div key={variety.name} className="rounded-2xl border border-border/60 bg-card p-5">
                 <div className="flex items-start justify-between gap-3">
-                  <h3 className="font-display font-semibold text-foreground">
-                    {variety.name}
-                  </h3>
+                  <h3 className="font-display font-semibold text-foreground">{variety.name}</h3>
                   <span className="shrink-0 rounded-full bg-sage/15 px-2 py-0.5 text-xs font-medium text-moss">
                     {variety.region}
                   </span>
                 </div>
-                <p className="mt-2 text-sm text-muted-foreground">
-                  {variety.description}
-                </p>
+                <p className="mt-2 text-sm text-muted-foreground">{variety.description}</p>
               </div>
             ))}
           </div>
@@ -155,30 +142,19 @@ function VegetableDetail() {
         <div className="grid gap-8 lg:grid-cols-2">
           <div className="rounded-2xl border border-border/60 bg-card p-6">
             <div className="mb-4 inline-flex rounded-xl bg-terracotta/10 p-3">
-              <ShoppingBasket
-                className="h-6 w-6 text-terracotta"
-                aria-hidden="true"
-              />
+              <ShoppingBasket className="h-6 w-6 text-terracotta" aria-hidden="true" />
             </div>
             <h2 className="font-display text-xl font-semibold text-foreground">
               Buying & storage tips
             </h2>
             <div className="mt-4 space-y-4">
               <div>
-                <h3 className="text-sm font-semibold text-foreground">
-                  What to look for
-                </h3>
-                <p className="mt-1 text-sm text-muted-foreground">
-                  {vegetable.buyingTips}
-                </p>
+                <h3 className="text-sm font-semibold text-foreground">What to look for</h3>
+                <p className="mt-1 text-sm text-muted-foreground">{vegetable.buyingTips}</p>
               </div>
               <div>
-                <h3 className="text-sm font-semibold text-foreground">
-                  How to store
-                </h3>
-                <p className="mt-1 text-sm text-muted-foreground">
-                  {vegetable.storageTips}
-                </p>
+                <h3 className="text-sm font-semibold text-foreground">How to store</h3>
+                <p className="mt-1 text-sm text-muted-foreground">{vegetable.storageTips}</p>
               </div>
             </div>
           </div>
@@ -237,18 +213,12 @@ function VegetableDetail() {
               params={{ slug: v.slug }}
               className="group flex items-center gap-4 rounded-2xl border border-border/60 bg-card p-4 transition-colors hover:bg-accent"
             >
-              <img
-                src={v.image}
-                alt={v.name}
-                className="h-16 w-16 rounded-xl object-cover"
-              />
+              <img src={v.image} alt={v.name} className="h-16 w-16 rounded-xl object-cover" />
               <div>
                 <h3 className="font-display font-semibold text-foreground group-hover:text-primary">
                   {v.name}
                 </h3>
-                <p className="mt-1 line-clamp-1 text-sm text-muted-foreground">
-                  {v.description}
-                </p>
+                <p className="mt-1 line-clamp-1 text-sm text-muted-foreground">{v.description}</p>
               </div>
             </Link>
           ))}

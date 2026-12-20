@@ -5,8 +5,18 @@ interface SeasonalityChartProps {
 }
 
 const monthNames = [
-  "Jan", "Feb", "Mar", "Apr", "May", "Jun",
-  "Jul", "Aug", "Sep", "Oct", "Nov", "Dec",
+  "Jan",
+  "Feb",
+  "Mar",
+  "Apr",
+  "May",
+  "Jun",
+  "Jul",
+  "Aug",
+  "Sep",
+  "Oct",
+  "Nov",
+  "Dec",
 ];
 
 export function SeasonalityChart({ seasonality }: SeasonalityChartProps) {
@@ -14,9 +24,7 @@ export function SeasonalityChart({ seasonality }: SeasonalityChartProps) {
 
   return (
     <div className="rounded-2xl border border-border/60 bg-card p-6">
-      <h3 className="font-display text-lg font-semibold text-foreground">
-        Seasonal Availability
-      </h3>
+      <h3 className="font-display text-lg font-semibold text-foreground">Seasonal Availability</h3>
       {seasonality.notes && (
         <p className="mt-1 text-sm text-muted-foreground">{seasonality.notes}</p>
       )}
@@ -57,9 +65,7 @@ function SeasonRow({ label, months, currentMonth }: SeasonRowProps) {
             <div
               key={name}
               className={`flex flex-col items-center rounded-lg px-1 py-2 text-xs font-medium transition-colors ${
-                active
-                  ? "bg-sage text-sage-foreground"
-                  : "bg-muted text-muted-foreground"
+                active ? "bg-sage text-sage-foreground" : "bg-muted text-muted-foreground"
               } ${isCurrent && active ? "ring-2 ring-primary ring-offset-1 ring-offset-background" : ""} ${
                 isCurrent && !active ? "ring-1 ring-border" : ""
               }`}

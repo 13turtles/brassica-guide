@@ -1,4 +1,5 @@
 import { createFileRoute, Link } from "@tanstack/react-router";
+import { pageUrl } from "@/lib/site";
 import {
   ArrowRight,
   Heart,
@@ -11,12 +12,7 @@ import {
   HelpCircle,
 } from "lucide-react";
 import { HeroSection } from "@/components/HeroSection";
-import {
-  practicalBenefits,
-  nutrientProfiles,
-  preparationNotes,
-  healthFaqs,
-} from "@/data/health";
+import { practicalBenefits, nutrientProfiles, preparationNotes, healthFaqs } from "@/data/health";
 import { getVegetableBySlug } from "@/data/vegetables";
 
 const benefitIcons = [Salad, ShieldCheck, Heart, Bone, Sparkles, Leaf];
@@ -102,13 +98,11 @@ export const Route = createFileRoute("/health-benefits")({
           "Practical health benefits and a nutrient-by-nutrient deep-dive across the Brassicaceae family, with the vegetables that lead in each.",
       },
       { property: "og:type", content: "article" },
-      { property: "og:url", content: "https://brassica-bites-guide.lovable.app/health-benefits" },
+      { property: "og:url", content: pageUrl("/health-benefits") },
       { name: "twitter:card", content: "summary_large_image" },
       { name: "article:section", content: "Nutrition" },
     ],
-    links: [
-      { rel: "canonical", href: "https://brassica-bites-guide.lovable.app/health-benefits" },
-    ],
+    links: [{ rel: "canonical", href: pageUrl("/health-benefits") }],
     scripts: [
       {
         type: "application/ld+json",
@@ -161,8 +155,7 @@ function HealthBenefitsPage() {
           What they do for you
         </h2>
         <p className="mt-2 max-w-2xl text-muted-foreground">
-          Six everyday benefits, and the vegetables in this guide that lead on
-          each one.
+          Six everyday benefits, and the vegetables in this guide that lead on each one.
         </p>
         <div className="mt-10 grid gap-6 md:grid-cols-2 lg:grid-cols-3">
           {practicalBenefits.map((benefit, index) => {
@@ -178,9 +171,7 @@ function HealthBenefitsPage() {
                 <h3 className="font-display text-lg font-semibold text-foreground">
                   {benefit.title}
                 </h3>
-                <p className="mt-2 text-sm font-medium text-foreground/80">
-                  {benefit.summary}
-                </p>
+                <p className="mt-2 text-sm font-medium text-foreground/80">{benefit.summary}</p>
                 <p className="mt-3 flex-1 text-sm leading-relaxed text-muted-foreground">
                   {benefit.detail}
                 </p>
@@ -200,8 +191,8 @@ function HealthBenefitsPage() {
             </h2>
           </div>
           <p className="mt-2 max-w-2xl text-muted-foreground">
-            Compound by compound: what it is, why it matters, and the cooking
-            choice that decides how much of it reaches you.
+            Compound by compound: what it is, why it matters, and the cooking choice that decides
+            how much of it reaches you.
           </p>
           <div className="mt-10 grid gap-6 lg:grid-cols-2">
             {nutrientProfiles.map((nutrient) => (
@@ -225,18 +216,14 @@ function HealthBenefitsPage() {
                     </dd>
                   </div>
                   <div>
-                    <dt className="font-semibold text-foreground">
-                      Why it matters
-                    </dt>
+                    <dt className="font-semibold text-foreground">Why it matters</dt>
                     <dd className="mt-1 leading-relaxed text-muted-foreground">
                       {nutrient.whyItMatters}
                     </dd>
                   </div>
                 </dl>
                 <p className="mt-4 rounded-xl bg-sand/30 p-4 text-sm leading-relaxed text-foreground/80">
-                  <span className="font-semibold text-foreground">
-                    Get more of it:{" "}
-                  </span>
+                  <span className="font-semibold text-foreground">Get more of it: </span>
                   {nutrient.boostTip}
                 </p>
                 <VegetableChips slugs={nutrient.leadVegetables} />
@@ -255,16 +242,9 @@ function HealthBenefitsPage() {
         </p>
         <ul className="mt-8 grid gap-4 sm:grid-cols-2 lg:grid-cols-3">
           {preparationNotes.map((note) => (
-            <li
-              key={note.title}
-              className="rounded-2xl border border-border/60 bg-card p-5"
-            >
-              <h3 className="font-display font-semibold text-foreground">
-                {note.title}
-              </h3>
-              <p className="mt-2 text-sm leading-relaxed text-muted-foreground">
-                {note.body}
-              </p>
+            <li key={note.title} className="rounded-2xl border border-border/60 bg-card p-5">
+              <h3 className="font-display font-semibold text-foreground">{note.title}</h3>
+              <p className="mt-2 text-sm leading-relaxed text-muted-foreground">{note.body}</p>
             </li>
           ))}
         </ul>
@@ -282,15 +262,11 @@ function HealthBenefitsPage() {
                 <dt className="font-display text-lg font-semibold text-foreground">
                   {faq.question}
                 </dt>
-                <dd className="mt-2 text-sm leading-relaxed text-muted-foreground">
-                  {faq.answer}
-                </dd>
+                <dd className="mt-2 text-sm leading-relaxed text-muted-foreground">{faq.answer}</dd>
               </div>
             ))}
           </dl>
         </div>
-
-
 
         <div className="mt-12 flex flex-wrap gap-3">
           <Link
@@ -309,10 +285,9 @@ function HealthBenefitsPage() {
         </div>
 
         <p className="mt-10 max-w-3xl text-xs leading-relaxed text-muted-foreground">
-          This page is general nutrition information, not medical advice. If you
-          take anticoagulants, manage a thyroid condition, or have specific
-          dietary needs, speak with a healthcare professional before making
-          large changes.
+          This page is general nutrition information, not medical advice. If you take
+          anticoagulants, manage a thyroid condition, or have specific dietary needs, speak with a
+          healthcare professional before making large changes.
         </p>
       </section>
     </div>

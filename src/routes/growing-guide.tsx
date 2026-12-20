@@ -2,6 +2,7 @@ import { createFileRoute, Link } from "@tanstack/react-router";
 import { HeroSection } from "@/components/HeroSection";
 import { Sun, Droplets, Bug, RotateCcw, Sprout, Shovel } from "lucide-react";
 import { vegetables } from "@/data/vegetables";
+import { pageUrl } from "@/lib/site";
 
 export const Route = createFileRoute("/growing-guide")({
   head: () => ({
@@ -19,12 +20,10 @@ export const Route = createFileRoute("/growing-guide")({
           "Learn how to grow Brassicaceae vegetables: soil, sun, spacing, pests, succession planting, and harvest tips.",
       },
       { property: "og:type", content: "website" },
-      { property: "og:url", content: "https://brassica-bites-guide.lovable.app/growing-guide" },
+      { property: "og:url", content: pageUrl("/growing-guide") },
       { name: "twitter:card", content: "summary_large_image" },
     ],
-    links: [
-      { rel: "canonical", href: "https://brassica-bites-guide.lovable.app/growing-guide" },
-    ],
+    links: [{ rel: "canonical", href: pageUrl("/growing-guide") }],
   }),
   component: GrowingGuide,
 });
@@ -79,16 +78,11 @@ function GrowingGuide() {
       <section className="mx-auto max-w-7xl px-4 py-12 sm:px-6 lg:px-8">
         <div className="grid gap-6 sm:grid-cols-2 lg:grid-cols-3">
           {tips.map((tip) => (
-            <div
-              key={tip.title}
-              className="rounded-2xl border border-border/60 bg-card p-6"
-            >
+            <div key={tip.title} className="rounded-2xl border border-border/60 bg-card p-6">
               <div className="mb-4 inline-flex rounded-xl bg-sage/15 p-3">
                 <tip.icon className="h-6 w-6 text-moss" aria-hidden="true" />
               </div>
-              <h3 className="font-display text-lg font-semibold text-foreground">
-                {tip.title}
-              </h3>
+              <h3 className="font-display text-lg font-semibold text-foreground">{tip.title}</h3>
               <p className="mt-2 text-sm leading-relaxed text-muted-foreground">
                 {tip.description}
               </p>

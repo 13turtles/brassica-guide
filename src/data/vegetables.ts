@@ -1,6 +1,18 @@
 import { additionalVegetables } from "./vegetables-extra";
 import daikonImage from "@/assets/veg-daikon.jpg";
 import napaCabbageImage from "@/assets/veg-napa-cabbage.jpg";
+import vegTurnipsPhoto from "@/assets/photos/veg-turnips.jpg";
+import vegRadishesPhoto from "@/assets/photos/veg-radishes.jpg";
+import vegBroccoliPhoto from "@/assets/photos/veg-broccoli.jpg";
+import vegBrusselsSproutsPhoto from "@/assets/photos/veg-brussels-sprouts.jpg";
+import vegCabbagePhoto from "@/assets/photos/veg-cabbage.jpg";
+import vegCauliflowerPhoto from "@/assets/photos/veg-cauliflower.jpg";
+import vegKalePhoto from "@/assets/photos/veg-kale.jpg";
+import vegArugulaPhoto from "@/assets/photos/veg-arugula.jpg";
+import vegBokChoyPhoto from "@/assets/photos/veg-bok-choy.jpg";
+import vegHorseradishPhoto from "@/assets/photos/veg-horseradish.jpg";
+import vegWatercressPhoto from "@/assets/photos/veg-watercress.jpg";
+import vegMustardGreensPhoto from "@/assets/photos/veg-mustard-greens.jpg";
 
 export interface GlobalVariety {
   name: string;
@@ -50,7 +62,7 @@ const coreVegetables: Vegetable[] = [
       "A versatile root vegetable with a mild peppery bite. Both the creamy root and tender greens are edible, making it a zero-waste kitchen staple across many cuisines.",
     taste: "Mildly peppery when raw; sweet and earthy when cooked",
     texture: "Crisp and crunchy raw; creamy and tender when braised or roasted",
-    image: "https://images.pexels.com/photos/11663126/pexels-photo-11663126.jpeg?auto=compress&cs=tinysrgb&w=800",
+    image: vegTurnipsPhoto,
     benefits: [
       {
         title: "Rich in glucosinolates",
@@ -129,27 +141,23 @@ const coreVegetables: Vegetable[] = [
       "Fast-growing root vegetables famous for their crisp texture and peppery heat. They range from bite-sized globes to long winter daikon.",
     taste: "Peppery and crisp; milder when young or cooked",
     texture: "Crunchy and juicy raw; soft and mellow when roasted or braised",
-    image: "https://images.pexels.com/photos/1257075/pexels-photo-1257075.jpeg?auto=compress&cs=tinysrgb&w=800",
+    image: vegRadishesPhoto,
     benefits: [
       {
         title: "Digestive support",
-        description:
-          "Radishes contain enzymes and fiber that can help support healthy digestion.",
+        description: "Radishes contain enzymes and fiber that can help support healthy digestion.",
       },
       {
         title: "Hydrating",
-        description:
-          "High water content makes radishes refreshing and naturally low in calories.",
+        description: "High water content makes radishes refreshing and naturally low in calories.",
       },
       {
         title: "Antioxidants",
-        description:
-          "Red and purple varieties contain anthocyanins, which act as antioxidants.",
+        description: "Red and purple varieties contain anthocyanins, which act as antioxidants.",
       },
       {
         title: "Vitamin C boost",
-        description:
-          "A crisp addition to salads that contributes to daily vitamin C intake.",
+        description: "A crisp addition to salads that contributes to daily vitamin C intake.",
       },
     ],
     seasonality: {
@@ -213,7 +221,7 @@ const coreVegetables: Vegetable[] = [
       "Tree-like florets packed with fiber, vitamins, and cancer-fighting compounds. Broccoli is one of the most widely studied and consumed Brassicas.",
     taste: "Mildly earthy and slightly bitter when raw; nutty and sweet when roasted",
     texture: "Firm and crisp when raw; tender when steamed or roasted",
-    image: "https://images.pexels.com/photos/30732831/pexels-photo-30732831.jpeg?auto=compress&cs=tinysrgb&w=800",
+    image: vegBroccoliPhoto,
     benefits: [
       {
         title: "Sulforaphane powerhouse",
@@ -222,18 +230,15 @@ const coreVegetables: Vegetable[] = [
       },
       {
         title: "High in fiber",
-        description:
-          "Supports gut health, satiety, and healthy cholesterol levels.",
+        description: "Supports gut health, satiety, and healthy cholesterol levels.",
       },
       {
         title: "Vitamin K & C",
-        description:
-          "One serving delivers more than a day's worth of vitamins C and K.",
+        description: "One serving delivers more than a day's worth of vitamins C and K.",
       },
       {
         title: "Folate rich",
-        description:
-          "Important for DNA synthesis and especially valuable during pregnancy.",
+        description: "Important for DNA synthesis and especially valuable during pregnancy.",
       },
     ],
     seasonality: {
@@ -282,7 +287,7 @@ const coreVegetables: Vegetable[] = [
       "Mini cabbage-like buds that grow along a tall stalk. When roasted, they develop a caramelized, nutty sweetness.",
     taste: "Mildly bitter raw; sweet, nutty, and caramelized when roasted",
     texture: "Dense and crunchy raw; creamy and tender when cooked",
-    image: "https://images.pexels.com/photos/9444004/pexels-photo-9444004.jpeg?auto=compress&cs=tinysrgb&w=800",
+    image: vegBrusselsSproutsPhoto,
     benefits: [
       {
         title: "Glucosinolate content",
@@ -291,8 +296,7 @@ const coreVegetables: Vegetable[] = [
       },
       {
         title: "Vitamin C & K",
-        description:
-          "Exceptionally high in both vitamins, supporting immunity and bone health.",
+        description: "Exceptionally high in both vitamins, supporting immunity and bone health.",
       },
       {
         title: "Omega-3 ALA",
@@ -301,8 +305,7 @@ const coreVegetables: Vegetable[] = [
       },
       {
         title: "Fiber rich",
-        description:
-          "Supports digestive regularity and helps maintain steady blood sugar.",
+        description: "Supports digestive regularity and helps maintain steady blood sugar.",
       },
     ],
     seasonality: {
@@ -329,8 +332,7 @@ const coreVegetables: Vegetable[] = [
     ],
     buyingTips:
       "Pick firm, bright green sprouts of similar size for even cooking. Stalk-fresh sprouts last longest.",
-    storageTips:
-      "Store unwashed in the refrigerator for up to a week. Trim just before cooking.",
+    storageTips: "Store unwashed in the refrigerator for up to a week. Trim just before cooking.",
     cultivationHistory:
       "Brussels sprouts were likely first cultivated near Brussels, Belgium, in the 16th century. They became a staple winter vegetable across Northern Europe and North America.",
     relatedRecipeSlugs: ["roasted-brussels-sprouts", "shaved-brussels-salad"],
@@ -346,27 +348,23 @@ const coreVegetables: Vegetable[] = [
       "A dense, layered head vegetable that forms the backbone of fermented and cooked dishes worldwide, from kimchi to coleslaw.",
     taste: "Mildly sweet and peppery; becomes sweeter when cooked",
     texture: "Crisp and juicy raw; silky and tender when braised or fermented",
-    image: "https://images.unsplash.com/photo-1594282486552-05b4d80fbb9f?auto=format&fit=crop&w=800&q=80",
+    image: vegCabbagePhoto,
     benefits: [
       {
         title: "Gut-friendly fermented form",
-        description:
-          "Sauerkraut and kimchi provide probiotics that support digestive health.",
+        description: "Sauerkraut and kimchi provide probiotics that support digestive health.",
       },
       {
         title: "Vitamin C",
-        description:
-          "Cabbage contains more vitamin C per calorie than many citrus fruits.",
+        description: "Cabbage contains more vitamin C per calorie than many citrus fruits.",
       },
       {
         title: "Anti-inflammatory compounds",
-        description:
-          "Red cabbage in particular contains anthocyanins with antioxidant properties.",
+        description: "Red cabbage in particular contains anthocyanins with antioxidant properties.",
       },
       {
         title: "Affordable nutrition",
-        description:
-          "One of the most cost-effective sources of fiber, vitamins, and minerals.",
+        description: "One of the most cost-effective sources of fiber, vitamins, and minerals.",
       },
     ],
     seasonality: {
@@ -420,27 +418,23 @@ const coreVegetables: Vegetable[] = [
       "Compact clusters of flower buds that absorb flavors beautifully. Modern varieties include white, purple, orange, and romanesco.",
     taste: "Mild, nutty, and slightly sweet; takes on surrounding flavors",
     texture: "Firm and crumbly raw; creamy and silky when cooked",
-    image: "https://images.unsplash.com/photo-1568584711075-3d021a7c3ca3?auto=format&fit=crop&w=800&q=80",
+    image: vegCauliflowerPhoto,
     benefits: [
       {
         title: "Choline source",
-        description:
-          "Cauliflower provides choline, important for brain and liver health.",
+        description: "Cauliflower provides choline, important for brain and liver health.",
       },
       {
         title: "Low-carb versatility",
-        description:
-          "Popular as rice, mash, and pizza-crust substitute for lower-carb diets.",
+        description: "Popular as rice, mash, and pizza-crust substitute for lower-carb diets.",
       },
       {
         title: "Sulforaphane potential",
-        description:
-          "Contains glucosinolates that may support cellular health.",
+        description: "Contains glucosinolates that may support cellular health.",
       },
       {
         title: "Fiber & B vitamins",
-        description:
-          "Supports energy metabolism and digestive regularity.",
+        description: "Supports energy metabolism and digestive regularity.",
       },
     ],
     seasonality: {
@@ -489,7 +483,7 @@ const coreVegetables: Vegetable[] = [
       "A nutrient-dense leafy green with ruffled or flat leaves. Kale thrives in cool weather and becomes sweeter after frost.",
     taste: "Earthy and slightly bitter; sweeter after frost",
     texture: "Tough and chewy raw; tender when massaged or cooked",
-    image: "https://images.unsplash.com/photo-1524179091875-bf99a9a6af57?auto=format&fit=crop&w=800&q=80",
+    image: vegKalePhoto,
     benefits: [
       {
         title: "Vitamin K superstar",
@@ -503,13 +497,11 @@ const coreVegetables: Vegetable[] = [
       },
       {
         title: "Vitamin C & A",
-        description:
-          "A single cup of raw kale exceeds daily needs for both vitamins.",
+        description: "A single cup of raw kale exceeds daily needs for both vitamins.",
       },
       {
         title: "Mineral dense",
-        description:
-          "Provides calcium, magnesium, potassium, and manganese.",
+        description: "Provides calcium, magnesium, potassium, and manganese.",
       },
     ],
     seasonality: {
@@ -558,27 +550,23 @@ const coreVegetables: Vegetable[] = [
       "A peppery leafy green with delicate, serrated leaves. Arugula adds bite to salads, pizzas, and pestos.",
     taste: "Peppery, nutty, and slightly bitter",
     texture: "Tender and delicate; wilts quickly with heat",
-    image: "https://images.unsplash.com/photo-1622206151226-18ca2c9ab4a1?auto=format&fit=crop&w=800&q=80",
+    image: vegArugulaPhoto,
     benefits: [
       {
         title: "Nitrate content",
-        description:
-          "Arugula contains nitrates that may help support healthy blood flow.",
+        description: "Arugula contains nitrates that may help support healthy blood flow.",
       },
       {
         title: "Vitamin K & folate",
-        description:
-          "Supports bone health and cell division.",
+        description: "Supports bone health and cell division.",
       },
       {
         title: "Low calorie",
-        description:
-          "Adds big flavor with minimal calories.",
+        description: "Adds big flavor with minimal calories.",
       },
       {
         title: "Glucosinolates",
-        description:
-          "Contains the same sulfur compounds as other Brassicas.",
+        description: "Contains the same sulfur compounds as other Brassicas.",
       },
     ],
     seasonality: {
@@ -622,27 +610,23 @@ const coreVegetables: Vegetable[] = [
       "A non-heading Chinese cabbage with crisp white stalks and dark green leaves. It cooks quickly and pairs beautifully with ginger and garlic.",
     taste: "Mild, slightly sweet, with a subtle mustard note",
     texture: "Crisp stalks and tender leaves; cooks in minutes",
-    image: "https://images.unsplash.com/photo-1615485290382-441e4d049cb5?auto=format&fit=crop&w=800&q=80",
+    image: vegBokChoyPhoto,
     benefits: [
       {
         title: "Calcium & vitamin K",
-        description:
-          "Supports bone health with a good mineral profile.",
+        description: "Supports bone health with a good mineral profile.",
       },
       {
         title: "Vitamin A & C",
-        description:
-          "Dark green leaves are rich in antioxidants and immune support.",
+        description: "Dark green leaves are rich in antioxidants and immune support.",
       },
       {
         title: "Low calorie, hydrating",
-        description:
-          "High water content makes it light and refreshing.",
+        description: "High water content makes it light and refreshing.",
       },
       {
         title: "Quick cooking",
-        description:
-          "Retains nutrients with minimal cooking time.",
+        description: "Retains nutrients with minimal cooking time.",
       },
     ],
     seasonality: {
@@ -667,8 +651,7 @@ const coreVegetables: Vegetable[] = [
         description: "Flowering bok choy prized for its yellow blossoms and sweet stems.",
       },
     ],
-    buyingTips:
-      "Look for firm white stalks and vibrant green leaves without wilting or yellowing.",
+    buyingTips: "Look for firm white stalks and vibrant green leaves without wilting or yellowing.",
     storageTips:
       "Refrigerate in a perforated bag for up to 5 days. Separate stalks and leaves if cooking at different times.",
     cultivationHistory:
@@ -686,27 +669,24 @@ const coreVegetables: Vegetable[] = [
       "A pungent root used as a condiment. Its fiery heat comes from volatile compounds released when the root is grated.",
     taste: "Intensely pungent and sinus-clearing; sharp and peppery",
     texture: "Fibrous root; grated into a coarse, juicy paste",
-    image: "https://images.pexels.com/photos/29546376/pexels-photo-29546376.jpeg?auto=compress&cs=tinysrgb&w=800",
+    image: vegHorseradishPhoto,
     benefits: [
       {
         title: "Sinuses & respiratory support",
-        description:
-          "The sharp compounds can help open nasal passages temporarily.",
+        description: "The sharp compounds can help open nasal passages temporarily.",
       },
       {
         title: "Antimicrobial compounds",
- description:
+        description:
           "Horseradish contains allyl isothiocyanate, studied for its antimicrobial properties.",
       },
       {
         title: "Vitamin C",
-        description:
-          "Provides a small but meaningful dose of vitamin C.",
+        description: "Provides a small but meaningful dose of vitamin C.",
       },
       {
         title: "Digestive stimulant",
-        description:
-          "Traditionally used to stimulate appetite and digestion.",
+        description: "Traditionally used to stimulate appetite and digestion.",
       },
     ],
     seasonality: {
@@ -728,7 +708,8 @@ const coreVegetables: Vegetable[] = [
       {
         name: "Wasabi",
         region: "Japan",
-        description: "A related aquatic Brassica with similar pungent heat, often called Japanese horseradish.",
+        description:
+          "A related aquatic Brassica with similar pungent heat, often called Japanese horseradish.",
       },
     ],
     buyingTips:
@@ -750,7 +731,7 @@ const coreVegetables: Vegetable[] = [
       "A peppery aquatic green that grows in flowing water. It has been valued since ancient times for its bold flavor and nutrient density.",
     taste: "Peppery, bright, and slightly bitter",
     texture: "Tender stems and small crisp leaves",
-    image: "https://images.pexels.com/photos/7195060/pexels-photo-7195060.jpeg?auto=compress&cs=tinysrgb&w=800",
+    image: vegWatercressPhoto,
     benefits: [
       {
         title: "Nutrient density",
@@ -759,18 +740,15 @@ const coreVegetables: Vegetable[] = [
       },
       {
         title: "Vitamin K & C",
-        description:
-          "Excellent source of both vitamins for bone and immune health.",
+        description: "Excellent source of both vitamins for bone and immune health.",
       },
       {
         title: "Iodine content",
-        description:
-          "Grown in water, it can contain trace iodine depending on growing conditions.",
+        description: "Grown in water, it can contain trace iodine depending on growing conditions.",
       },
       {
         title: "Antioxidants",
-        description:
-          "Contains beta-carotene, lutein, and zeaxanthin.",
+        description: "Contains beta-carotene, lutein, and zeaxanthin.",
       },
     ],
     seasonality: {
@@ -797,8 +775,7 @@ const coreVegetables: Vegetable[] = [
     ],
     buyingTips:
       "Choose perky, dark green bunches with no slime or yellowing. Stems should be crisp.",
-    storageTips:
-      "Stand in a glass of water in the refrigerator and use within 2–3 days.",
+    storageTips: "Stand in a glass of water in the refrigerator and use within 2–3 days.",
     cultivationHistory:
       "Watercress was a staple of Roman soldiers and later became a commercial crop in Europe and North America. It was one of the first leafy greens available in early spring.",
     relatedRecipeSlugs: ["watercress-soup", "watercress-pesto"],
@@ -814,17 +791,15 @@ const coreVegetables: Vegetable[] = [
       "Spicy, robust leafy greens that bring heat to Southern US, Indian, Chinese, and African cuisines. Their pungency mellows with cooking.",
     taste: "Peppery and pungent raw; mellow and savory when cooked",
     texture: "Tender leaves with a slight bite; stems can be chewy",
-    image: "https://images.pexels.com/photos/30893230/pexels-photo-30893230.jpeg?auto=compress&cs=tinysrgb&w=800",
+    image: vegMustardGreensPhoto,
     benefits: [
       {
         title: "Vitamin K champion",
-        description:
-          "Mustard greens are extraordinarily high in vitamin K.",
+        description: "Mustard greens are extraordinarily high in vitamin K.",
       },
       {
         title: "Vitamin A & C",
-        description:
-          "Supports immune function, vision, and skin health.",
+        description: "Supports immune function, vision, and skin health.",
       },
       {
         title: "Anti-inflammatory potential",
@@ -833,8 +808,7 @@ const coreVegetables: Vegetable[] = [
       },
       {
         title: "Calcium & fiber",
-        description:
-          "Supports bone health and digestive regularity.",
+        description: "Supports bone health and digestive regularity.",
       },
     ],
     seasonality: {
@@ -864,8 +838,7 @@ const coreVegetables: Vegetable[] = [
         description: "Spoon-shaped dark leaves with a mild mustard taste.",
       },
     ],
-    buyingTips:
-      "Choose bright, unwilted leaves. Smaller leaves are more tender and less bitter.",
+    buyingTips: "Choose bright, unwilted leaves. Smaller leaves are more tender and less bitter.",
     storageTips:
       "Wrap in a damp towel and refrigerate for up to 5 days. Cook tough stems longer than leaves.",
     cultivationHistory:
@@ -928,26 +901,22 @@ const coreVegetables: Vegetable[] = [
       {
         name: "Sakurajima",
         region: "Kagoshima, Japan",
-        description:
-          "A giant globe daikon that can exceed 10 kg, prized for slow simmering.",
+        description: "A giant globe daikon that can exceed 10 kg, prized for slow simmering.",
       },
       {
         name: "Lo Bak",
         region: "China",
-        description:
-          "Crisp and firm, the backbone of turnip cake and long-simmered soups.",
+        description: "Crisp and firm, the backbone of turnip cake and long-simmered soups.",
       },
       {
         name: "Củ cải trắng",
         region: "Vietnam",
-        description:
-          "Julienned with carrot into đồ chua, the pickle that lifts bánh mì.",
+        description: "Julienned with carrot into đồ chua, the pickle that lifts bánh mì.",
       },
       {
         name: "Watermelon radish",
         region: "Northern China",
-        description:
-          "Green-skinned with a magenta core; sweet and showy in raw salads.",
+        description: "Green-skinned with a magenta core; sweet and showy in raw salads.",
       },
     ],
     buyingTips:
@@ -1002,14 +971,12 @@ const coreVegetables: Vegetable[] = [
       {
         name: "Baechu",
         region: "Korea",
-        description:
-          "Tall, tightly packed heads bred specifically for making kimchi.",
+        description: "Tall, tightly packed heads bred specifically for making kimchi.",
       },
       {
         name: "Hakusai",
         region: "Japan",
-        description:
-          "Sweet and juicy, layered into nabe hot pots and salt-pressed tsukemono.",
+        description: "Sweet and juicy, layered into nabe hot pots and salt-pressed tsukemono.",
       },
       {
         name: "Michihili",
@@ -1019,20 +986,17 @@ const coreVegetables: Vegetable[] = [
       {
         name: "Wong Bok",
         region: "Southern China",
-        description:
-          "Squat and broad, the classic choice for stir-fries and dumpling fillings.",
+        description: "Squat and broad, the classic choice for stir-fries and dumpling fillings.",
       },
       {
         name: "Bilko",
         region: "Europe & North America",
-        description:
-          "A disease-resistant market hybrid that holds well in cold storage.",
+        description: "A disease-resistant market hybrid that holds well in cold storage.",
       },
       {
         name: "Tokyo Bekana",
         region: "Japan",
-        description:
-          "A loose-leaf, non-heading form eaten young as a tender salad green.",
+        description: "A loose-leaf, non-heading form eaten young as a tender salad green.",
       },
     ],
     buyingTips:
@@ -1045,7 +1009,6 @@ const coreVegetables: Vegetable[] = [
     tags: ["leafy green", "winter", "global", "fermentation"],
   },
 ];
-
 
 export const vegetables: Vegetable[] = [...coreVegetables, ...additionalVegetables];
 

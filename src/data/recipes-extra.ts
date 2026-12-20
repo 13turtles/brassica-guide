@@ -88,8 +88,7 @@ export const additionalRecipes: Recipe[] = [
           "Roast 20 minutes, scatter over the garlic, and roast 5 minutes more until the edges are deeply browned.",
       },
       {
-        instruction:
-          "Finish with lemon zest, a squeeze of juice, and the toasted breadcrumbs.",
+        instruction: "Finish with lemon zest, a squeeze of juice, and the toasted breadcrumbs.",
       },
     ],
     relatedVegetableSlugs: ["romanesco", "cauliflower"],
@@ -174,8 +173,7 @@ export const additionalRecipes: Recipe[] = [
           "Drain, reserving a cup of the cooking water, and mash with the butter, white pepper, and nutmeg.",
       },
       {
-        instruction:
-          "Loosen with the reserved water until creamy and season generously with salt.",
+        instruction: "Loosen with the reserved water until creamy and season generously with salt.",
       },
     ],
     relatedVegetableSlugs: ["rutabaga", "turnips"],
@@ -255,12 +253,10 @@ export const additionalRecipes: Recipe[] = [
           "Grind most of the sesame seeds in a mortar, then whisk with soy sauce, vinegar, sesame oil, and syrup.",
       },
       {
-        instruction:
-          "Toss the leaves in the dressing just before serving so they stay crisp.",
+        instruction: "Toss the leaves in the dressing just before serving so they stay crisp.",
       },
       {
-        instruction:
-          "Top with the citrus segments and the remaining whole sesame seeds.",
+        instruction: "Top with the citrus segments and the remaining whole sesame seeds.",
       },
     ],
     relatedVegetableSlugs: ["tatsoi", "bok-choy"],
@@ -369,8 +365,7 @@ export const additionalRecipes: Recipe[] = [
     ],
     steps: [
       {
-        instruction:
-          "Combine the dashi, soy sauce, and mirin, bring just to a simmer, and chill.",
+        instruction: "Combine the dashi, soy sauce, and mirin, bring just to a simmer, and chill.",
       },
       {
         instruction:

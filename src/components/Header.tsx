@@ -22,9 +22,7 @@ export function Header() {
       <div className="mx-auto flex h-16 max-w-7xl items-center justify-between px-4 sm:px-6 lg:px-8">
         <Link to="/" className="flex items-center gap-2 text-foreground">
           <Leaf className="h-6 w-6 text-primary" aria-hidden="true" />
-          <span className="font-display text-xl font-semibold tracking-tight">
-            Brassica
-          </span>
+          <span className="font-display text-xl font-semibold tracking-tight">Brassica</span>
         </Link>
 
         <nav className="hidden items-center gap-1 md:flex">
@@ -33,12 +31,10 @@ export function Header() {
               key={link.to}
               to={link.to}
               activeProps={{
-                className:
-                  "text-foreground bg-primary/10 hover:bg-primary/15",
+                className: "text-foreground bg-primary/10 hover:bg-primary/15",
               }}
               inactiveProps={{
-                className:
-                  "text-muted-foreground hover:bg-muted hover:text-foreground",
+                className: "text-muted-foreground hover:bg-muted hover:text-foreground",
               }}
               activeOptions={{ exact: link.to === "/" }}
               className="rounded-md px-3 py-2 text-sm font-medium transition-colors"
@@ -67,10 +63,7 @@ export function Header() {
         <div className="border-t border-border/60 bg-background md:hidden">
           <nav className="mx-auto flex max-w-7xl flex-col px-4 py-3 sm:px-6 lg:px-8">
             {navLinks.map((link) => {
-              const isActive =
-                link.to === "/"
-                  ? pathname === "/"
-                  : pathname.startsWith(link.to);
+              const isActive = link.to === "/" ? pathname === "/" : pathname.startsWith(link.to);
               return (
                 <Link
                   key={link.to}

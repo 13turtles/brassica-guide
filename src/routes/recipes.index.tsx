@@ -4,6 +4,7 @@ import { Search, SlidersHorizontal, ArrowRight } from "lucide-react";
 import { HeroSection } from "@/components/HeroSection";
 import { RecipeCard } from "@/components/RecipeCard";
 import { recipes } from "@/data/recipes";
+import { pageUrl } from "@/lib/site";
 
 export const Route = createFileRoute("/recipes/")({
   head: () => ({
@@ -17,16 +18,13 @@ export const Route = createFileRoute("/recipes/")({
       { property: "og:title", content: "Brassicaceae Recipes — Brassica" },
       {
         property: "og:description",
-        content:
-          "Global recipes for turnips, radishes, broccoli, kale, cabbage, and more.",
+        content: "Global recipes for turnips, radishes, broccoli, kale, cabbage, and more.",
       },
       { property: "og:type", content: "website" },
-      { property: "og:url", content: "https://brassica-bites-guide.lovable.app/recipes" },
+      { property: "og:url", content: pageUrl("/recipes") },
       { name: "twitter:card", content: "summary_large_image" },
     ],
-    links: [
-      { rel: "canonical", href: "https://brassica-bites-guide.lovable.app/recipes" },
-    ],
+    links: [{ rel: "canonical", href: pageUrl("/recipes") }],
   }),
   component: RecipesIndex,
 });
@@ -37,9 +35,7 @@ const allDifficulties = ["Easy", "Medium", "Advanced"] as const;
 function RecipesIndex() {
   const [query, setQuery] = useState("");
   const [selectedCuisine, setSelectedCuisine] = useState<string | null>(null);
-  const [selectedDifficulty, setSelectedDifficulty] = useState<string | null>(
-    null
-  );
+  const [selectedDifficulty, setSelectedDifficulty] = useState<string | null>(null);
 
   const filtered = useMemo(() => {
     return recipes.filter((r) => {
@@ -47,12 +43,8 @@ function RecipesIndex() {
         r.title.toLowerCase().includes(query.toLowerCase()) ||
         r.description.toLowerCase().includes(query.toLowerCase()) ||
         r.cuisine.toLowerCase().includes(query.toLowerCase());
-      const matchesCuisine = selectedCuisine
-        ? r.cuisine === selectedCuisine
-        : true;
-      const matchesDifficulty = selectedDifficulty
-        ? r.difficulty === selectedDifficulty
-        : true;
+      const matchesCuisine = selectedCuisine ? r.cuisine === selectedCuisine : true;
+      const matchesDifficulty = selectedDifficulty ? r.difficulty === selectedDifficulty : true;
       return matchesQuery && matchesCuisine && matchesDifficulty;
     });
   }, [query, selectedCuisine, selectedDifficulty]);
@@ -80,10 +72,7 @@ function RecipesIndex() {
             />
           </div>
           <div className="flex flex-wrap items-center gap-2">
-            <SlidersHorizontal
-              className="h-4 w-4 text-muted-foreground"
-              aria-hidden="true"
-            />
+            <SlidersHorizontal className="h-4 w-4 text-muted-foreground" aria-hidden="true" />
             <select
               value={selectedCuisine ?? ""}
               onChange={(e) => setSelectedCuisine(e.target.value || null)}
@@ -131,9 +120,7 @@ function RecipesIndex() {
           </div>
         ) : (
           <div className="rounded-2xl border border-border/60 bg-card py-16 text-center">
-            <p className="text-muted-foreground">
-              No recipes match your filters.
-            </p>
+            <p className="text-muted-foreground">No recipes match your filters.</p>
             <button
               type="button"
               onClick={() => {

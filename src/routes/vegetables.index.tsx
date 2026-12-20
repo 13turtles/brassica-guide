@@ -4,6 +4,7 @@ import { Search, SlidersHorizontal, ArrowRight } from "lucide-react";
 import { HeroSection } from "@/components/HeroSection";
 import { VegetableCard } from "@/components/VegetableCard";
 import { vegetables } from "@/data/vegetables";
+import { pageUrl } from "@/lib/site";
 
 export const Route = createFileRoute("/vegetables/")({
   head: () => ({
@@ -24,19 +25,15 @@ export const Route = createFileRoute("/vegetables/")({
           "Browse turnips, radishes, broccoli, kale, cabbage, and more. Filter by season, region, and type.",
       },
       { property: "og:type", content: "website" },
-      { property: "og:url", content: "https://brassica-bites-guide.lovable.app/vegetables" },
+      { property: "og:url", content: pageUrl("/vegetables") },
       { name: "twitter:card", content: "summary_large_image" },
     ],
-    links: [
-      { rel: "canonical", href: "https://brassica-bites-guide.lovable.app/vegetables" },
-    ],
+    links: [{ rel: "canonical", href: pageUrl("/vegetables") }],
   }),
   component: VegetablesIndex,
 });
 
-const allTags = Array.from(
-  new Set(vegetables.flatMap((v) => v.tags))
-).sort();
+const allTags = Array.from(new Set(vegetables.flatMap((v) => v.tags))).sort();
 
 function VegetablesIndex() {
   const [query, setQuery] = useState("");
@@ -76,10 +73,7 @@ function VegetablesIndex() {
             />
           </div>
           <div className="flex flex-wrap items-center gap-2">
-            <SlidersHorizontal
-              className="h-4 w-4 text-muted-foreground"
-              aria-hidden="true"
-            />
+            <SlidersHorizontal className="h-4 w-4 text-muted-foreground" aria-hidden="true" />
             <button
               type="button"
               onClick={() => setSelectedTag(null)}
@@ -116,9 +110,7 @@ function VegetablesIndex() {
           </div>
         ) : (
           <div className="rounded-2xl border border-border/60 bg-card py-16 text-center">
-            <p className="text-muted-foreground">
-              No vegetables match your search.
-            </p>
+            <p className="text-muted-foreground">No vegetables match your search.</p>
             <button
               type="button"
               onClick={() => {

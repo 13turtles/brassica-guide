@@ -3,6 +3,7 @@ import { ArrowLeft, Clock, ChefHat, Users, Leaf } from "lucide-react";
 import { getRecipeBySlug, recipes } from "@/data/recipes";
 import { getVegetableBySlug, getVegetablesBySlugs } from "@/data/vegetables";
 import type { Recipe } from "@/data/recipes";
+import { pageUrl } from "@/lib/site";
 
 export const Route = createFileRoute("/recipes/$slug")({
   loader: ({ params }) => {
@@ -14,7 +15,7 @@ export const Route = createFileRoute("/recipes/$slug")({
   },
   head: ({ loaderData, params }) => {
     const recipe = loaderData?.recipe;
-    const url = `https://brassica-bites-guide.lovable.app/recipes/${params.slug}`;
+    const url = pageUrl(`/recipes/${params.slug}`);
     return {
       meta: recipe
         ? [
@@ -35,10 +36,7 @@ export const Route = createFileRoute("/recipes/$slug")({
             { property: "og:url", content: url },
             { name: "twitter:card", content: "summary_large_image" },
           ]
-        : [
-            { title: "Not found — Brassica" },
-            { name: "robots", content: "noindex" },
-          ],
+        : [{ title: "Not found — Brassica" }, { name: "robots", content: "noindex" }],
       links: recipe ? [{ rel: "canonical", href: url }] : [],
     };
   },
@@ -50,18 +48,14 @@ function RecipeDetail() {
   const relatedVegetables = getVegetablesBySlugs(
     recipe.relatedVegetableSlugs
       .map((slug) => getVegetableBySlug(slug))
-      .filter((v): v is NonNullable<ReturnType<typeof getVegetableBySlug>> =>
-        Boolean(v)
-      )
-      .map((v) => v.slug)
+      .filter((v): v is NonNullable<ReturnType<typeof getVegetableBySlug>> => Boolean(v))
+      .map((v) => v.slug),
   );
   const relatedRecipes = recipes
     .filter(
       (r) =>
         r.slug !== recipe.slug &&
-        r.relatedVegetableSlugs.some((slug) =>
-          recipe.relatedVegetableSlugs.includes(slug)
-        )
+        r.relatedVegetableSlugs.some((slug) => recipe.relatedVegetableSlugs.includes(slug)),
     )
     .slice(0, 3);
 
@@ -113,11 +107,7 @@ function RecipeDetail() {
               </div>
             </div>
             <div className="overflow-hidden rounded-3xl border border-border/60 shadow-sm">
-              <img
-                src={recipe.image}
-                alt={recipe.title}
-                className="h-full w-full object-cover"
-              />
+              <img src={recipe.image} alt={recipe.title} className="h-full w-full object-cover" />
             </div>
           </div>
         </div>
@@ -126,23 +116,14 @@ function RecipeDetail() {
       <section className="mx-auto max-w-7xl px-4 py-12 sm:px-6 lg:px-8">
         <div className="grid gap-10 lg:grid-cols-3">
           <div className="rounded-2xl border border-border/60 bg-card p-6 lg:col-span-1">
-            <h2 className="font-display text-xl font-semibold text-foreground">
-              Ingredients
-            </h2>
+            <h2 className="font-display text-xl font-semibold text-foreground">Ingredients</h2>
             <ul className="mt-5 space-y-3">
               {recipe.ingredients.map((ingredient, index) => (
-                <li
-                  key={index}
-                  className="flex items-start gap-3 text-sm"
-                >
+                <li key={index} className="flex items-start gap-3 text-sm">
                   <span className="mt-0.5 h-1.5 w-1.5 shrink-0 rounded-full bg-primary" />
                   <span>
-                    <span className="font-medium text-foreground">
-                      {ingredient.amount}
-                    </span>{" "}
-                    <span className="text-muted-foreground">
-                      {ingredient.item}
-                    </span>
+                    <span className="font-medium text-foreground">{ingredient.amount}</span>{" "}
+                    <span className="text-muted-foreground">{ingredient.item}</span>
                   </span>
                 </li>
               ))}
@@ -158,10 +139,7 @@ function RecipeDetail() {
                 </div>
                 <ul className="space-y-2">
                   {recipe.tips.map((tip, index) => (
-                    <li
-                      key={index}
-                      className="text-sm text-muted-foreground"
-                    >
+                    <li key={index} className="text-sm text-muted-foreground">
                       {tip}
                     </li>
                   ))}
@@ -171,9 +149,7 @@ function RecipeDetail() {
           </div>
 
           <div className="lg:col-span-2">
-            <h2 className="font-display text-xl font-semibold text-foreground">
-              Instructions
-            </h2>
+            <h2 className="font-display text-xl font-semibold text-foreground">Instructions</h2>
             <ol className="mt-5 space-y-6">
               {recipe.steps.map((step, index) => (
                 <li key={index} className="flex gap-4">
@@ -182,13 +158,9 @@ function RecipeDetail() {
                   </span>
                   <div>
                     {step.title && (
-                      <h3 className="font-display font-semibold text-foreground">
-                        {step.title}
-                      </h3>
+                      <h3 className="font-display font-semibold text-foreground">{step.title}</h3>
                     )}
-                    <p className="text-muted-foreground">
-                      {step.instruction}
-                    </p>
+                    <p className="text-muted-foreground">{step.instruction}</p>
                   </div>
                 </li>
               ))}

@@ -9,41 +9,21 @@
 // Additionally, you should also exclude this file from your linter and/or formatter to prevent it from being checked or modified.
 
 import { Route as rootRouteImport } from './routes/__root'
-import { Route as SitemapDotxmlRouteImport } from './routes/sitemap[.]xml'
-import { Route as SeasonalCalendarRouteImport } from './routes/seasonal-calendar'
-import { Route as HistoryRouteImport } from './routes/history'
-import { Route as HealthBenefitsRouteImport } from './routes/health-benefits'
-import { Route as GrowingGuideRouteImport } from './routes/growing-guide'
-import { Route as AboutRouteImport } from './routes/about'
 import { Route as IndexRouteImport } from './routes/index'
-import { Route as VegetablesIndexRouteImport } from './routes/vegetables.index'
+import { Route as AboutRouteImport } from './routes/about'
+import { Route as GrowingGuideRouteImport } from './routes/growing-guide'
+import { Route as HealthBenefitsRouteImport } from './routes/health-benefits'
+import { Route as HistoryRouteImport } from './routes/history'
+import { Route as SeasonalCalendarRouteImport } from './routes/seasonal-calendar'
+import { Route as SitemapDotxmlRouteImport } from './routes/sitemap[.]xml'
 import { Route as RecipesIndexRouteImport } from './routes/recipes.index'
-import { Route as VegetablesSlugRouteImport } from './routes/vegetables.$slug'
 import { Route as RecipesSlugRouteImport } from './routes/recipes.$slug'
+import { Route as VegetablesIndexRouteImport } from './routes/vegetables.index'
+import { Route as VegetablesSlugRouteImport } from './routes/vegetables.$slug'
 
-const SitemapDotxmlRoute = SitemapDotxmlRouteImport.update({
-  id: '/sitemap.xml',
-  path: '/sitemap.xml',
-  getParentRoute: () => rootRouteImport,
-} as any)
-const SeasonalCalendarRoute = SeasonalCalendarRouteImport.update({
-  id: '/seasonal-calendar',
-  path: '/seasonal-calendar',
-  getParentRoute: () => rootRouteImport,
-} as any)
-const HistoryRoute = HistoryRouteImport.update({
-  id: '/history',
-  path: '/history',
-  getParentRoute: () => rootRouteImport,
-} as any)
-const HealthBenefitsRoute = HealthBenefitsRouteImport.update({
-  id: '/health-benefits',
-  path: '/health-benefits',
-  getParentRoute: () => rootRouteImport,
-} as any)
-const GrowingGuideRoute = GrowingGuideRouteImport.update({
-  id: '/growing-guide',
-  path: '/growing-guide',
+const IndexRoute = IndexRouteImport.update({
+  id: '/',
+  path: '/',
   getParentRoute: () => rootRouteImport,
 } as any)
 const AboutRoute = AboutRouteImport.update({
@@ -51,14 +31,29 @@ const AboutRoute = AboutRouteImport.update({
   path: '/about',
   getParentRoute: () => rootRouteImport,
 } as any)
-const IndexRoute = IndexRouteImport.update({
-  id: '/',
-  path: '/',
+const GrowingGuideRoute = GrowingGuideRouteImport.update({
+  id: '/growing-guide',
+  path: '/growing-guide',
   getParentRoute: () => rootRouteImport,
 } as any)
-const VegetablesIndexRoute = VegetablesIndexRouteImport.update({
-  id: '/vegetables/',
-  path: '/vegetables/',
+const HealthBenefitsRoute = HealthBenefitsRouteImport.update({
+  id: '/health-benefits',
+  path: '/health-benefits',
+  getParentRoute: () => rootRouteImport,
+} as any)
+const HistoryRoute = HistoryRouteImport.update({
+  id: '/history',
+  path: '/history',
+  getParentRoute: () => rootRouteImport,
+} as any)
+const SeasonalCalendarRoute = SeasonalCalendarRouteImport.update({
+  id: '/seasonal-calendar',
+  path: '/seasonal-calendar',
+  getParentRoute: () => rootRouteImport,
+} as any)
+const SitemapDotxmlRoute = SitemapDotxmlRouteImport.update({
+  id: '/sitemap.xml',
+  path: '/sitemap.xml',
   getParentRoute: () => rootRouteImport,
 } as any)
 const RecipesIndexRoute = RecipesIndexRouteImport.update({
@@ -66,14 +61,19 @@ const RecipesIndexRoute = RecipesIndexRouteImport.update({
   path: '/recipes/',
   getParentRoute: () => rootRouteImport,
 } as any)
-const VegetablesSlugRoute = VegetablesSlugRouteImport.update({
-  id: '/vegetables/$slug',
-  path: '/vegetables/$slug',
-  getParentRoute: () => rootRouteImport,
-} as any)
 const RecipesSlugRoute = RecipesSlugRouteImport.update({
   id: '/recipes/$slug',
   path: '/recipes/$slug',
+  getParentRoute: () => rootRouteImport,
+} as any)
+const VegetablesIndexRoute = VegetablesIndexRouteImport.update({
+  id: '/vegetables/',
+  path: '/vegetables/',
+  getParentRoute: () => rootRouteImport,
+} as any)
+const VegetablesSlugRoute = VegetablesSlugRouteImport.update({
+  id: '/vegetables/$slug',
+  path: '/vegetables/$slug',
   getParentRoute: () => rootRouteImport,
 } as any)
 
@@ -175,39 +175,11 @@ export interface RootRouteChildren {
 
 declare module '@tanstack/react-router' {
   interface FileRoutesByPath {
-    '/sitemap.xml': {
-      id: '/sitemap.xml'
-      path: '/sitemap.xml'
-      fullPath: '/sitemap.xml'
-      preLoaderRoute: typeof SitemapDotxmlRouteImport
-      parentRoute: typeof rootRouteImport
-    }
-    '/seasonal-calendar': {
-      id: '/seasonal-calendar'
-      path: '/seasonal-calendar'
-      fullPath: '/seasonal-calendar'
-      preLoaderRoute: typeof SeasonalCalendarRouteImport
-      parentRoute: typeof rootRouteImport
-    }
-    '/history': {
-      id: '/history'
-      path: '/history'
-      fullPath: '/history'
-      preLoaderRoute: typeof HistoryRouteImport
-      parentRoute: typeof rootRouteImport
-    }
-    '/health-benefits': {
-      id: '/health-benefits'
-      path: '/health-benefits'
-      fullPath: '/health-benefits'
-      preLoaderRoute: typeof HealthBenefitsRouteImport
-      parentRoute: typeof rootRouteImport
-    }
-    '/growing-guide': {
-      id: '/growing-guide'
-      path: '/growing-guide'
-      fullPath: '/growing-guide'
-      preLoaderRoute: typeof GrowingGuideRouteImport
+    '/': {
+      id: '/'
+      path: '/'
+      fullPath: '/'
+      preLoaderRoute: typeof IndexRouteImport
       parentRoute: typeof rootRouteImport
     }
     '/about': {
@@ -217,18 +189,39 @@ declare module '@tanstack/react-router' {
       preLoaderRoute: typeof AboutRouteImport
       parentRoute: typeof rootRouteImport
     }
-    '/': {
-      id: '/'
-      path: '/'
-      fullPath: '/'
-      preLoaderRoute: typeof IndexRouteImport
+    '/growing-guide': {
+      id: '/growing-guide'
+      path: '/growing-guide'
+      fullPath: '/growing-guide'
+      preLoaderRoute: typeof GrowingGuideRouteImport
       parentRoute: typeof rootRouteImport
     }
-    '/vegetables/': {
-      id: '/vegetables/'
-      path: '/vegetables'
-      fullPath: '/vegetables/'
-      preLoaderRoute: typeof VegetablesIndexRouteImport
+    '/health-benefits': {
+      id: '/health-benefits'
+      path: '/health-benefits'
+      fullPath: '/health-benefits'
+      preLoaderRoute: typeof HealthBenefitsRouteImport
+      parentRoute: typeof rootRouteImport
+    }
+    '/history': {
+      id: '/history'
+      path: '/history'
+      fullPath: '/history'
+      preLoaderRoute: typeof HistoryRouteImport
+      parentRoute: typeof rootRouteImport
+    }
+    '/seasonal-calendar': {
+      id: '/seasonal-calendar'
+      path: '/seasonal-calendar'
+      fullPath: '/seasonal-calendar'
+      preLoaderRoute: typeof SeasonalCalendarRouteImport
+      parentRoute: typeof rootRouteImport
+    }
+    '/sitemap.xml': {
+      id: '/sitemap.xml'
+      path: '/sitemap.xml'
+      fullPath: '/sitemap.xml'
+      preLoaderRoute: typeof SitemapDotxmlRouteImport
       parentRoute: typeof rootRouteImport
     }
     '/recipes/': {
@@ -238,18 +231,25 @@ declare module '@tanstack/react-router' {
       preLoaderRoute: typeof RecipesIndexRouteImport
       parentRoute: typeof rootRouteImport
     }
-    '/vegetables/$slug': {
-      id: '/vegetables/$slug'
-      path: '/vegetables/$slug'
-      fullPath: '/vegetables/$slug'
-      preLoaderRoute: typeof VegetablesSlugRouteImport
-      parentRoute: typeof rootRouteImport
-    }
     '/recipes/$slug': {
       id: '/recipes/$slug'
       path: '/recipes/$slug'
       fullPath: '/recipes/$slug'
       preLoaderRoute: typeof RecipesSlugRouteImport
+      parentRoute: typeof rootRouteImport
+    }
+    '/vegetables/': {
+      id: '/vegetables/'
+      path: '/vegetables'
+      fullPath: '/vegetables/'
+      preLoaderRoute: typeof VegetablesIndexRouteImport
+      parentRoute: typeof rootRouteImport
+    }
+    '/vegetables/$slug': {
+      id: '/vegetables/$slug'
+      path: '/vegetables/$slug'
+      fullPath: '/vegetables/$slug'
+      preLoaderRoute: typeof VegetablesSlugRouteImport
       parentRoute: typeof rootRouteImport
     }
   }
@@ -273,11 +273,10 @@ export const routeTree = rootRouteImport
   ._addFileTypes<FileRouteTypes>()
 
 import type { getRouter } from './router.tsx'
-import type { startInstance } from './start.ts'
+import type { createStart } from '@tanstack/react-start'
 declare module '@tanstack/react-start' {
   interface Register {
     ssr: true
     router: Awaited<ReturnType<typeof getRouter>>
-    config: Awaited<ReturnType<typeof startInstance.getOptions>>
   }
 }

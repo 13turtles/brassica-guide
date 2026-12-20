@@ -3,8 +3,18 @@ import type { Vegetable } from "@/data/vegetables";
 import { peakMonths, type Region } from "@/data/regions";
 
 const monthAbbr = [
-  "Jan", "Feb", "Mar", "Apr", "May", "Jun",
-  "Jul", "Aug", "Sep", "Oct", "Nov", "Dec",
+  "Jan",
+  "Feb",
+  "Mar",
+  "Apr",
+  "May",
+  "Jun",
+  "Jul",
+  "Aug",
+  "Sep",
+  "Oct",
+  "Nov",
+  "Dec",
 ];
 
 interface SeasonalMatrixProps {
@@ -49,9 +59,7 @@ export function SeasonalMatrix({
                   }`}
                 >
                   {m}
-                  {i === currentMonth && (
-                    <span className="ml-0.5 align-super text-[9px]">•</span>
-                  )}
+                  {i === currentMonth && <span className="ml-0.5 align-super text-[9px]">•</span>}
                 </button>
               </th>
             ))}
@@ -62,7 +70,10 @@ export function SeasonalMatrix({
             const peaks = new Set(peakMonths(vegetable.seasonality, region));
             return (
               <tr key={vegetable.slug} className="border-t border-border/50">
-                <th scope="row" className="sticky left-0 z-10 bg-card px-4 py-2 text-left font-normal">
+                <th
+                  scope="row"
+                  className="sticky left-0 z-10 bg-card px-4 py-2 text-left font-normal"
+                >
                   <Link
                     to="/vegetables/$slug"
                     params={{ slug: vegetable.slug }}

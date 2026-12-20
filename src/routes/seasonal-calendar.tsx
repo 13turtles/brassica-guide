@@ -1,16 +1,11 @@
 import { createFileRoute, Link } from "@tanstack/react-router";
+import { pageUrl } from "@/lib/site";
 import { useEffect, useMemo, useState } from "react";
 import { Calendar, ArrowRight, MapPin } from "lucide-react";
 import { HeroSection } from "@/components/HeroSection";
 import { SeasonalMatrix } from "@/components/SeasonalMatrix";
 import { vegetables } from "@/data/vegetables";
-import {
-  regions,
-  getRegion,
-  defaultRegionId,
-  detectRegionId,
-  peakMonths,
-} from "@/data/regions";
+import { regions, getRegion, defaultRegionId, detectRegionId, peakMonths } from "@/data/regions";
 
 export const Route = createFileRoute("/seasonal-calendar")({
   head: () => ({
@@ -28,19 +23,27 @@ export const Route = createFileRoute("/seasonal-calendar")({
           "See peak months for turnips, radishes, kale and more, adjusted to your growing region.",
       },
       { property: "og:type", content: "website" },
-      { property: "og:url", content: "https://brassica-bites-guide.lovable.app/seasonal-calendar" },
+      { property: "og:url", content: pageUrl("/seasonal-calendar") },
       { name: "twitter:card", content: "summary_large_image" },
     ],
-    links: [
-      { rel: "canonical", href: "https://brassica-bites-guide.lovable.app/seasonal-calendar" },
-    ],
+    links: [{ rel: "canonical", href: pageUrl("/seasonal-calendar") }],
   }),
   component: SeasonalCalendar,
 });
 
 const monthNames = [
-  "January", "February", "March", "April", "May", "June",
-  "July", "August", "September", "October", "November", "December",
+  "January",
+  "February",
+  "March",
+  "April",
+  "May",
+  "June",
+  "July",
+  "August",
+  "September",
+  "October",
+  "November",
+  "December",
 ];
 
 const STORAGE_KEY = "brassica-region";
@@ -67,10 +70,7 @@ function SeasonalCalendar() {
   }
 
   const inSeason = useMemo(
-    () =>
-      vegetables.filter((v) =>
-        peakMonths(v.seasonality, region).includes(activeMonth),
-      ),
+    () => vegetables.filter((v) => peakMonths(v.seasonality, region).includes(activeMonth)),
     [region, activeMonth],
   );
 
@@ -154,9 +154,7 @@ function SeasonalCalendar() {
                 <span className="block font-display text-sm font-semibold text-foreground">
                   {name}
                 </span>
-                <span className="mt-1 block text-xs text-muted-foreground">
-                  {count} at peak
-                </span>
+                <span className="mt-1 block text-xs text-muted-foreground">{count} at peak</span>
               </button>
             );
           })}
@@ -201,8 +199,7 @@ function SeasonalCalendar() {
             </div>
           ) : (
             <p className="text-muted-foreground">
-              No peak-season Brassicas this month — check storage varieties or
-              preserved options.
+              No peak-season Brassicas this month — check storage varieties or preserved options.
             </p>
           )}
         </div>

@@ -6,6 +6,7 @@ import { RecipeCard } from "@/components/RecipeCard";
 import { vegetables } from "@/data/vegetables";
 import { recipes } from "@/data/recipes";
 import { practicalBenefits } from "@/data/health";
+import { pageUrl } from "@/lib/site";
 
 export const Route = createFileRoute("/")({
   head: () => ({
@@ -26,12 +27,10 @@ export const Route = createFileRoute("/")({
           "Explore Brassicaceae vegetables from around the world: benefits, seasonal availability, recipes, and cultivation history for turnips, radishes, broccoli, kale, and more.",
       },
       { property: "og:type", content: "website" },
-      { property: "og:url", content: "https://brassica-bites-guide.lovable.app/" },
+      { property: "og:url", content: pageUrl("/") },
       { name: "twitter:card", content: "summary_large_image" },
     ],
-    links: [
-      { rel: "canonical", href: "https://brassica-bites-guide.lovable.app/" },
-    ],
+    links: [{ rel: "canonical", href: pageUrl("/") }],
   }),
   component: Index,
 });
@@ -70,12 +69,10 @@ function Index() {
             <div className="mb-4 inline-flex rounded-xl bg-sage/15 p-3">
               <Leaf className="h-6 w-6 text-moss" aria-hidden="true" />
             </div>
-            <h3 className="font-display text-lg font-semibold text-foreground">
-              24 Vegetables
-            </h3>
+            <h3 className="font-display text-lg font-semibold text-foreground">24 Vegetables</h3>
             <p className="mt-2 text-sm text-muted-foreground">
-              From everyday broccoli to wasabi, romanesco and global varieties of
-              turnips and radishes, each with deep-dive profiles.
+              From everyday broccoli to wasabi, romanesco and global varieties of turnips and
+              radishes, each with deep-dive profiles.
             </p>
           </div>
           <div className="rounded-2xl border border-border/60 bg-card p-6">
@@ -86,8 +83,8 @@ function Index() {
               Seasonal by Hemisphere
             </h3>
             <p className="mt-2 text-sm text-muted-foreground">
-              Know what's in season where you live, with month-by-month
-              availability for Northern and Southern hemispheres.
+              Know what's in season where you live, with month-by-month availability for Northern
+              and Southern hemispheres.
             </p>
           </div>
           <div className="rounded-2xl border border-border/60 bg-card p-6">
@@ -98,8 +95,8 @@ function Index() {
               Recipes & History
             </h3>
             <p className="mt-2 text-sm text-muted-foreground">
-              Global recipes, growing guidance, and the cultivation stories that
-              shaped these vegetables.
+              Global recipes, growing guidance, and the cultivation stories that shaped these
+              vegetables.
             </p>
           </div>
         </div>
@@ -116,9 +113,8 @@ function Index() {
                 The most nutrient-dense family on the plate
               </h2>
               <p className="mt-4 leading-relaxed text-muted-foreground">
-                Fibre, vitamin C, vitamin K and the sulphur compounds unique to
-                this family — plus the cooking choices that decide how much of
-                it actually reaches you.
+                Fibre, vitamin C, vitamin K and the sulphur compounds unique to this family — plus
+                the cooking choices that decide how much of it actually reaches you.
               </p>
               <Link
                 to="/health-benefits"
@@ -130,22 +126,12 @@ function Index() {
             </div>
             <ul className="grid gap-4 sm:grid-cols-2">
               {practicalBenefits.slice(0, 4).map((benefit) => (
-                <li
-                  key={benefit.title}
-                  className="rounded-2xl border border-border/60 bg-card p-5"
-                >
+                <li key={benefit.title} className="rounded-2xl border border-border/60 bg-card p-5">
                   <div className="mb-3 inline-flex rounded-xl bg-terracotta/10 p-2.5">
-                    <HeartPulse
-                      className="h-5 w-5 text-terracotta"
-                      aria-hidden="true"
-                    />
+                    <HeartPulse className="h-5 w-5 text-terracotta" aria-hidden="true" />
                   </div>
-                  <h3 className="font-display font-semibold text-foreground">
-                    {benefit.title}
-                  </h3>
-                  <p className="mt-1.5 text-sm text-muted-foreground">
-                    {benefit.summary}
-                  </p>
+                  <h3 className="font-display font-semibold text-foreground">{benefit.title}</h3>
+                  <p className="mt-1.5 text-sm text-muted-foreground">{benefit.summary}</p>
                 </li>
               ))}
             </ul>

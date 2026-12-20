@@ -3,51 +3,43 @@ import {
   Outlet,
   Link,
   createRootRouteWithContext,
+  type ErrorComponentProps,
   useRouter,
   HeadContent,
   Scripts,
 } from "@tanstack/react-router";
-import { useEffect, type ReactNode } from "react";
+import type { ReactNode } from "react";
 
 import appCss from "../styles.css?url";
-import { reportLovableError } from "../lib/lovable-error-reporting";
+import { BASE_PATH, publicUrl } from "../lib/site";
 import { Header } from "../components/Header";
 import { Footer } from "../components/Footer";
 
 function NotFoundComponent() {
   return (
-    <div className="flex min-h-screen flex-col">
-      <Header />
-      <main className="flex flex-1 items-center justify-center px-4">
-        <div className="max-w-md text-center">
-          <h1 className="font-display text-7xl font-bold text-foreground">404</h1>
-          <h2 className="mt-4 font-display text-xl font-semibold text-foreground">
-            Page not found
-          </h2>
-          <p className="mt-2 text-sm text-muted-foreground">
-            The page you're looking for doesn't exist or has been moved.
-          </p>
-          <div className="mt-6">
-            <Link
-              to="/"
-              className="inline-flex items-center justify-center rounded-xl bg-primary px-5 py-2.5 text-sm font-medium text-primary-foreground transition-colors hover:bg-primary/90"
-            >
-              Go home
-            </Link>
-          </div>
+    <div className="flex min-h-[60vh] items-center justify-center px-4 py-16">
+      <div className="max-w-md text-center">
+        <h1 className="font-display text-7xl font-bold text-foreground">404</h1>
+        <h2 className="mt-4 font-display text-xl font-semibold text-foreground">Page not found</h2>
+        <p className="mt-2 text-sm text-muted-foreground">
+          The page you're looking for doesn't exist or has been moved.
+        </p>
+        <div className="mt-6">
+          <Link
+            to="/"
+            className="inline-flex items-center justify-center rounded-xl bg-primary px-5 py-2.5 text-sm font-medium text-primary-foreground transition-colors hover:bg-primary/90"
+          >
+            Go home
+          </Link>
         </div>
-      </main>
-      <Footer />
+      </div>
     </div>
   );
 }
 
-function ErrorComponent({ error, reset }: { error: Error; reset: () => void }) {
+function ErrorComponent({ error, reset }: ErrorComponentProps) {
   console.error(error);
   const router = useRouter();
-  useEffect(() => {
-    reportLovableError(error, { boundary: "tanstack_root_error_component" });
-  }, [error]);
 
   return (
     <div className="flex min-h-screen flex-col">
@@ -58,8 +50,7 @@ function ErrorComponent({ error, reset }: { error: Error; reset: () => void }) {
             This page didn't load
           </h1>
           <p className="mt-2 text-sm text-muted-foreground">
-            Something went wrong on our end. You can try refreshing or head back
-            home.
+            Something went wrong on our end. You can try refreshing or head back home.
           </p>
           <div className="mt-6 flex flex-wrap justify-center gap-2">
             <button
@@ -105,28 +96,25 @@ export const Route = createRootRouteWithContext<{ queryClient: QueryClient }>()(
       },
       { property: "og:type", content: "website" },
       { name: "twitter:card", content: "summary_large_image" },
-      { name: "twitter:site", content: "@BrassicaGuide" },
       { name: "twitter:title", content: "Brassica — The Brassicaceae Vegetable Guide" },
-      { name: "twitter:description", content: "Explore Brassicaceae vegetables from around the world: benefits, seasonal availability, recipes, and cultivation history for turnips, radishes, broccoli, kale, and more." },
-      { property: "og:image", content: "https://pub-bb2e103a32db4e198524a2e9ed8f35b4.r2.dev/7fa39fcb-88a4-494d-9de3-65e7dcce5187/id-preview-a0830b89--712c4065-04f4-4cbf-8744-2ea879170ca8.lovable.app-1785262987055.png" },
-      { name: "twitter:image", content: "https://pub-bb2e103a32db4e198524a2e9ed8f35b4.r2.dev/7fa39fcb-88a4-494d-9de3-65e7dcce5187/id-preview-a0830b89--712c4065-04f4-4cbf-8744-2ea879170ca8.lovable.app-1785262987055.png" },
+      {
+        name: "twitter:description",
+        content:
+          "Explore Brassicaceae vegetables from around the world: benefits, seasonal availability, recipes, and cultivation history for turnips, radishes, broccoli, kale, and more.",
+      },
+      { property: "og:image", content: publicUrl("og-image.png") },
+      { property: "og:image:width", content: "1200" },
+      { property: "og:image:height", content: "630" },
+      { name: "twitter:image", content: publicUrl("og-image.png") },
     ],
     links: [
-      { rel: "preconnect", href: "https://fonts.googleapis.com" },
-      {
-        rel: "preconnect",
-        href: "https://fonts.gstatic.com",
-        crossOrigin: "anonymous",
-      },
-      {
-        rel: "stylesheet",
-        href: "https://fonts.googleapis.com/css2?family=DM+Sans:ital,opsz,wght@0,9..40,100..1000;1,9..40,100..1000&family=Space+Grotesk:wght@300..700&display=swap",
-      },
       {
         rel: "stylesheet",
         href: appCss,
       },
-      { rel: "icon", href: "/favicon.ico", type: "image/x-icon" },
+      { rel: "icon", href: `${BASE_PATH}/favicon.svg`, type: "image/svg+xml" },
+      { rel: "icon", href: `${BASE_PATH}/favicon-32.png`, type: "image/png", sizes: "32x32" },
+      { rel: "apple-touch-icon", href: `${BASE_PATH}/apple-touch-icon.png` },
     ],
   }),
   shellComponent: RootShell,

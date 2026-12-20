@@ -4,7 +4,7 @@ import { Leaf, ExternalLink } from "lucide-react";
 import { vegetables } from "@/data/vegetables";
 import { recipes } from "@/data/recipes";
 import { regions } from "@/data/regions";
-
+import { pageUrl } from "@/lib/site";
 
 export const Route = createFileRoute("/about")({
   head: () => ({
@@ -22,12 +22,10 @@ export const Route = createFileRoute("/about")({
           "About Brassica: a global reference to 24 Brassicaceae vegetables — health benefits, regional seasonality, global varieties, recipes, and cultivation history.",
       },
       { property: "og:type", content: "website" },
-      { property: "og:url", content: "https://brassica-bites-guide.lovable.app/about" },
+      { property: "og:url", content: pageUrl("/about") },
       { name: "twitter:card", content: "summary_large_image" },
     ],
-    links: [
-      { rel: "canonical", href: "https://brassica-bites-guide.lovable.app/about" },
-    ],
+    links: [{ rel: "canonical", href: pageUrl("/about") }],
   }),
   component: About,
 });
@@ -43,10 +41,10 @@ function About() {
       <section className="mx-auto max-w-3xl px-4 py-12 sm:px-6 lg:px-8">
         <div className="space-y-8 text-muted-foreground">
           <p className="leading-relaxed">
-            Brassica was created to make it easier to understand, cook, and grow
-            Brassicaceae vegetables. We focus on global varieties — not just the
-            ones common in Europe and North America — because this family has
-            been shaped by farmers and cooks across every continent.
+            Brassica was created to make it easier to understand, cook, and grow Brassicaceae
+            vegetables. We focus on global varieties — not just the ones common in Europe and North
+            America — because this family has been shaped by farmers and cooks across every
+            continent.
           </p>
 
           <div className="rounded-2xl border border-border/60 bg-card p-6">
@@ -81,20 +79,16 @@ function About() {
                   <div className="font-display text-2xl font-semibold text-foreground">
                     {stat.value}
                   </div>
-                  <div className="text-xs uppercase tracking-wide">
-                    {stat.label}
-                  </div>
+                  <div className="text-xs uppercase tracking-wide">{stat.label}</div>
                 </div>
               ))}
             </div>
-
           </div>
 
           <p className="leading-relaxed">
-            This site is for curious home cooks, gardeners, nutrition
-            enthusiasts, and anyone who has ever stood in front of a turnip and
-            wondered what to do with it. We aim to be accurate, practical, and
-            inspiring — without claiming medical authority.
+            This site is for curious home cooks, gardeners, nutrition enthusiasts, and anyone who
+            has ever stood in front of a turnip and wondered what to do with it. We aim to be
+            accurate, practical, and inspiring — without claiming medical authority.
           </p>
 
           <div className="rounded-2xl border border-border/60 bg-card p-6">
@@ -102,10 +96,9 @@ function About() {
               A note on sources
             </h2>
             <p className="mt-2 text-sm leading-relaxed">
-              Nutritional and historical information is drawn from established
-              agricultural extension resources, peer-reviewed nutrition
-              literature, and botanical references. Recipes are developed or
-              adapted for home kitchens and may include substitutions for
+              Nutritional and historical information is drawn from established agricultural
+              extension resources, peer-reviewed nutrition literature, and botanical references.
+              Recipes are developed or adapted for home kitchens and may include substitutions for
               dietary preferences.
             </p>
           </div>
@@ -136,7 +129,6 @@ function About() {
             >
               Seasonal calendar
             </Link>
-
           </div>
         </div>
       </section>

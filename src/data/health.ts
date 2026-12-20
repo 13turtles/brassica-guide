@@ -17,48 +17,42 @@ export interface NutrientProfile {
 export const practicalBenefits: PracticalBenefit[] = [
   {
     title: "Supports digestion",
-    summary:
-      "High insoluble fibre keeps things moving and feeds a diverse gut microbiome.",
+    summary: "High insoluble fibre keeps things moving and feeds a diverse gut microbiome.",
     detail:
       "A cup of cooked Brassicas typically delivers 3–5 g of fibre, most of it insoluble. Fermentable fractions reach the colon intact, where gut bacteria turn them into short-chain fatty acids that help maintain the intestinal lining. Introduce them gradually if you are not used to high-fibre meals — cooking softens the cell walls and makes them noticeably gentler than raw.",
     leadVegetables: ["brussels-sprouts", "broccoli", "kale"],
   },
   {
     title: "Strengthens immune defence",
-    summary:
-      "Exceptional vitamin C density, retained best with short cooking times.",
+    summary: "Exceptional vitamin C density, retained best with short cooking times.",
     detail:
       "Brassicas rival citrus for vitamin C per gram, and pair it with vitamin A precursors and folate. Vitamin C is water-soluble and heat-sensitive, so steaming, stir-frying, or eating raw preserves far more than boiling — if you do boil, keep the cooking liquid for a soup base.",
     leadVegetables: ["broccoli", "kale", "cabbage"],
   },
   {
     title: "Looks after the heart",
-    summary:
-      "Fibre, potassium and plant sterols work together on cholesterol and blood pressure.",
+    summary: "Fibre, potassium and plant sterols work together on cholesterol and blood pressure.",
     detail:
       "Soluble fibre binds bile acids in the gut, prompting the liver to draw on circulating cholesterol to replace them. Potassium helps counterbalance dietary sodium. Steamed Brassicas bind bile acids more effectively than raw ones, so a lightly steamed side dish is the practical choice here.",
     leadVegetables: ["broccoli", "kale", "mustard-greens"],
   },
   {
     title: "Builds bone strength",
-    summary:
-      "One of the richest everyday plant sources of vitamin K1 and usable calcium.",
+    summary: "One of the richest everyday plant sources of vitamin K1 and usable calcium.",
     detail:
       "Vitamin K1 activates osteocalcin, the protein that binds calcium into the bone matrix. Unusually for plants, the calcium in Brassicas is low in oxalate and therefore well absorbed — considerably better than from spinach. Serve with a little fat, as K1 is fat-soluble.",
     leadVegetables: ["kale", "bok-choy", "cabbage"],
   },
   {
     title: "Calms inflammation",
-    summary:
-      "Sulphur compounds and flavonoids moderate everyday inflammatory load.",
+    summary: "Sulphur compounds and flavonoids moderate everyday inflammatory load.",
     detail:
       "Glucosinolate breakdown products, along with kaempferol and quercetin, influence the signalling pathways behind low-grade chronic inflammation. Regular modest servings across the week matter more than any single large one.",
     leadVegetables: ["broccoli", "watercress", "arugula"],
   },
   {
     title: "Keeps you full on few calories",
-    summary:
-      "High water and fibre content with very low energy density.",
+    summary: "High water and fibre content with very low energy density.",
     detail:
       "Most Brassicas land between 20 and 50 kcal per 100 g while occupying real volume in the stomach. That combination makes them a useful way to bulk out a plate without displacing protein or adding much energy.",
     leadVegetables: ["cabbage", "cauliflower", "turnips"],

@@ -1,4 +1,22 @@
 import { additionalRecipes } from "./recipes-extra";
+import vegTurnipsPhoto from "@/assets/photos/veg-turnips.jpg";
+import vegRadishesPhoto from "@/assets/photos/veg-radishes.jpg";
+import vegBroccoliPhoto from "@/assets/photos/veg-broccoli.jpg";
+import vegBrusselsSproutsPhoto from "@/assets/photos/veg-brussels-sprouts.jpg";
+import vegCauliflowerPhoto from "@/assets/photos/veg-cauliflower.jpg";
+import vegKalePhoto from "@/assets/photos/veg-kale.jpg";
+import vegArugulaPhoto from "@/assets/photos/veg-arugula.jpg";
+import vegBokChoyPhoto from "@/assets/photos/veg-bok-choy.jpg";
+import vegHorseradishPhoto from "@/assets/photos/veg-horseradish.jpg";
+import vegMustardGreensPhoto from "@/assets/photos/veg-mustard-greens.jpg";
+import recipeRoastedTurnipSoupPhoto from "@/assets/photos/recipe-roasted-turnip-soup.jpg";
+import recipeRadishSaladDressingPhoto from "@/assets/photos/recipe-radish-salad-dressing.jpg";
+import recipeBroccoliStirFryPhoto from "@/assets/photos/recipe-broccoli-stir-fry.jpg";
+import recipeShavedBrusselsSaladPhoto from "@/assets/photos/recipe-shaved-brussels-salad.jpg";
+import recipeQuickKimchiPhoto from "@/assets/photos/recipe-quick-kimchi.jpg";
+import recipeCabbageRollsPhoto from "@/assets/photos/recipe-cabbage-rolls.jpg";
+import recipeBokChoyNoodleSoupPhoto from "@/assets/photos/recipe-bok-choy-noodle-soup.jpg";
+import recipeWatercressSoupPhoto from "@/assets/photos/recipe-watercress-soup.jpg";
 
 export interface RecipeIngredient {
   amount: string;
@@ -32,7 +50,7 @@ const coreRecipes: Recipe[] = [
     title: "Miso-Glazed Turnips",
     description:
       "Japanese-inspired sweet-savory turnips with a glossy miso glaze. Use small kabu or purple-top turnips for the best texture.",
-    image: "https://images.pexels.com/photos/11663126/pexels-photo-11663126.jpeg?auto=compress&cs=tinysrgb&w=800",
+    image: vegTurnipsPhoto,
     cuisine: "Japanese-inspired",
     difficulty: "Easy",
     time: "30 min",
@@ -71,7 +89,7 @@ const coreRecipes: Recipe[] = [
     title: "Creamy Roasted Turnip Soup",
     description:
       "A silky, warming soup that highlights the natural sweetness of roasted turnips. Finish with sage oil for an earthy note.",
-    image: "https://images.pexels.com/photos/30893833/pexels-photo-30893833.jpeg?auto=compress&cs=tinysrgb&w=800",
+    image: recipeRoastedTurnipSoupPhoto,
     cuisine: "European",
     difficulty: "Easy",
     time: "50 min",
@@ -92,8 +110,7 @@ const coreRecipes: Recipe[] = [
           "Toss turnips with olive oil, salt, and pepper. Roast at 400°F (200°C) for 30 minutes until golden.",
       },
       {
-        instruction:
-          "Sauté onion and garlic until softened, then add roasted turnips and broth.",
+        instruction: "Sauté onion and garlic until softened, then add roasted turnips and broth.",
       },
       {
         instruction:
@@ -111,7 +128,7 @@ const coreRecipes: Recipe[] = [
     title: "Quick-Pickled Radishes",
     description:
       "A 10-minute pickle that tames radish heat while keeping crunch. Perfect for tacos, salads, and grain bowls.",
-    image: "https://images.pexels.com/photos/1257075/pexels-photo-1257075.jpeg?auto=compress&cs=tinysrgb&w=800",
+    image: vegRadishesPhoto,
     cuisine: "Global",
     difficulty: "Easy",
     time: "10 min + chilling",
@@ -127,16 +144,13 @@ const coreRecipes: Recipe[] = [
     ],
     steps: [
       {
-        instruction:
-          "Pack radish slices into a clean jar with peppercorns and herbs.",
+        instruction: "Pack radish slices into a clean jar with peppercorns and herbs.",
       },
       {
-        instruction:
-          "Heat vinegar, sugar, salt, and ½ cup water until sugar dissolves.",
+        instruction: "Heat vinegar, sugar, salt, and ½ cup water until sugar dissolves.",
       },
       {
-        instruction:
-          "Pour hot brine over radishes, cool, then refrigerate for at least 1 hour.",
+        instruction: "Pour hot brine over radishes, cool, then refrigerate for at least 1 hour.",
       },
       {
         instruction: "Store in the refrigerator for up to 2 weeks.",
@@ -150,7 +164,7 @@ const coreRecipes: Recipe[] = [
     title: "Radish Top Salad with Lemon-Tahini Dressing",
     description:
       "A zero-waste salad using both radishes and their peppery greens, tossed in a creamy lemon-tahini dressing.",
-    image: "https://images.unsplash.com/photo-1512621776951-a57141f2eefd?auto=format&fit=crop&w=800&q=80",
+    image: recipeRadishSaladDressingPhoto,
     cuisine: "Mediterranean-inspired",
     difficulty: "Easy",
     time: "15 min",
@@ -166,16 +180,14 @@ const coreRecipes: Recipe[] = [
     ],
     steps: [
       {
-        instruction:
-          "Wash and dry radish greens well. Slice radishes thinly.",
+        instruction: "Wash and dry radish greens well. Slice radishes thinly.",
       },
       {
         instruction:
           "Whisk tahini, lemon juice, olive oil, maple syrup, and a splash of water until creamy.",
       },
       {
-        instruction:
-          "Toss greens and radishes with dressing just before serving.",
+        instruction: "Toss greens and radishes with dressing just before serving.",
       },
     ],
     relatedVegetableSlugs: ["radishes"],
@@ -186,7 +198,7 @@ const coreRecipes: Recipe[] = [
     title: "Roasted Broccoli with Tahini and Lemon",
     description:
       "High-heat roasted broccoli with crispy edges, drizzled with a tangy tahini sauce and toasted nuts.",
-    image: "https://images.pexels.com/photos/30732831/pexels-photo-30732831.jpeg?auto=compress&cs=tinysrgb&w=800",
+    image: vegBroccoliPhoto,
     cuisine: "Middle Eastern-inspired",
     difficulty: "Easy",
     time: "25 min",
@@ -206,12 +218,10 @@ const coreRecipes: Recipe[] = [
           "Toss broccoli with olive oil and salt. Roast at 425°F (220°C) for 20 minutes until deeply browned.",
       },
       {
-        instruction:
-          "Whisk tahini, lemon juice, garlic, and 2–3 tablespoons water until pourable.",
+        instruction: "Whisk tahini, lemon juice, garlic, and 2–3 tablespoons water until pourable.",
       },
       {
-        instruction:
-          "Drizzle tahini sauce over warm broccoli and top with toasted nuts.",
+        instruction: "Drizzle tahini sauce over warm broccoli and top with toasted nuts.",
       },
     ],
     relatedVegetableSlugs: ["broccoli"],
@@ -222,7 +232,7 @@ const coreRecipes: Recipe[] = [
     title: "Broccoli and Ginger Stir-Fry",
     description:
       "A fast, fragrant stir-fry that keeps broccoli bright and crisp. Serve over rice or noodles.",
-    image: "https://images.unsplash.com/photo-1512058564366-18510be2db19?auto=format&fit=crop&w=800&q=80",
+    image: recipeBroccoliStirFryPhoto,
     cuisine: "Chinese-inspired",
     difficulty: "Easy",
     time: "20 min",
@@ -244,8 +254,7 @@ const coreRecipes: Recipe[] = [
           "Stir-fry broccoli in hot oil for 3–4 minutes until bright green and just tender.",
       },
       {
-        instruction:
-          "Add ginger and garlic; stir-fry for 30 seconds until fragrant.",
+        instruction: "Add ginger and garlic; stir-fry for 30 seconds until fragrant.",
       },
       {
         instruction:
@@ -261,9 +270,8 @@ const coreRecipes: Recipe[] = [
   {
     slug: "roasted-brussels-sprouts",
     title: "Honey-Balsamic Roasted Brussels Sprouts",
-    description:
-      "Crispy roasted sprouts with a tangy-sweet glaze and crispy shallots.",
-    image: "https://images.pexels.com/photos/9444004/pexels-photo-9444004.jpeg?auto=compress&cs=tinysrgb&w=800",
+    description: "Crispy roasted sprouts with a tangy-sweet glaze and crispy shallots.",
+    image: vegBrusselsSproutsPhoto,
     cuisine: "American / European",
     difficulty: "Easy",
     time: "35 min",
@@ -287,8 +295,7 @@ const coreRecipes: Recipe[] = [
           "Whisk balsamic vinegar and honey together. Drizzle over sprouts in the last 5 minutes.",
       },
       {
-        instruction:
-          "Top with crispy fried shallots before serving.",
+        instruction: "Top with crispy fried shallots before serving.",
       },
     ],
     relatedVegetableSlugs: ["brussels-sprouts"],
@@ -297,9 +304,8 @@ const coreRecipes: Recipe[] = [
   {
     slug: "shaved-brussels-salad",
     title: "Shaved Brussels Sprouts Salad",
-    description:
-      "A raw, crunchy salad with apple, parmesan, and a lemon-mustard dressing.",
-    image: "https://images.unsplash.com/photo-1540189549336-e6e99c3679fe?auto=format&fit=crop&w=800&q=80",
+    description: "A raw, crunchy salad with apple, parmesan, and a lemon-mustard dressing.",
+    image: recipeShavedBrusselsSaladPhoto,
     cuisine: "Mediterranean-inspired",
     difficulty: "Easy",
     time: "15 min",
@@ -315,12 +321,10 @@ const coreRecipes: Recipe[] = [
     ],
     steps: [
       {
-        instruction:
-          "Shave Brussels sprouts with a mandoline or sharp knife.",
+        instruction: "Shave Brussels sprouts with a mandoline or sharp knife.",
       },
       {
-        instruction:
-          "Whisk lemon juice, mustard, and olive oil into a dressing.",
+        instruction: "Whisk lemon juice, mustard, and olive oil into a dressing.",
       },
       {
         instruction:
@@ -335,7 +339,7 @@ const coreRecipes: Recipe[] = [
     title: "Quick Napa Cabbage Kimchi",
     description:
       "A fast, fresh kimchi that ferments lightly in the refrigerator. Perfect for beginners.",
-    image: "https://images.pexels.com/photos/8954152/pexels-photo-8954152.jpeg?auto=compress&cs=tinysrgb&w=800",
+    image: recipeQuickKimchiPhoto,
     cuisine: "Korean-inspired",
     difficulty: "Medium",
     time: "45 min + fermenting",
@@ -352,20 +356,16 @@ const coreRecipes: Recipe[] = [
     ],
     steps: [
       {
-        instruction:
-          "Toss cabbage with salt and let it wilt for 30 minutes. Rinse and drain well.",
+        instruction: "Toss cabbage with salt and let it wilt for 30 minutes. Rinse and drain well.",
       },
       {
-        instruction:
-          "Mix ginger, garlic, gochugaru, sugar, and fish sauce into a paste.",
+        instruction: "Mix ginger, garlic, gochugaru, sugar, and fish sauce into a paste.",
       },
       {
-        instruction:
-          "Massage paste into cabbage and pack into a clean jar.",
+        instruction: "Massage paste into cabbage and pack into a clean jar.",
       },
       {
-        instruction:
-          "Refrigerate for at least 24 hours before tasting. Keeps for 2–3 weeks.",
+        instruction: "Refrigerate for at least 24 hours before tasting. Keeps for 2–3 weeks.",
       },
     ],
     relatedVegetableSlugs: ["cabbage", "napa-cabbage"],
@@ -376,7 +376,7 @@ const coreRecipes: Recipe[] = [
     title: "Stuffed Cabbage Rolls",
     description:
       "Tender cabbage leaves wrapped around a savory filling of rice, herbs, and tomato.",
-    image: "https://images.pexels.com/photos/31550873/pexels-photo-31550873.jpeg?auto=compress&cs=tinysrgb&w=800",
+    image: recipeCabbageRollsPhoto,
     cuisine: "Eastern European",
     difficulty: "Medium",
     time: "90 min",
@@ -393,20 +393,16 @@ const coreRecipes: Recipe[] = [
     ],
     steps: [
       {
-        instruction:
-          "Blanch cabbage leaves in boiling water for 2 minutes until pliable.",
+        instruction: "Blanch cabbage leaves in boiling water for 2 minutes until pliable.",
       },
       {
-        instruction:
-          "Mix rice, meat or lentils, onion, paprika, salt, and pepper.",
+        instruction: "Mix rice, meat or lentils, onion, paprika, salt, and pepper.",
       },
       {
-        instruction:
-          "Place filling in each leaf, roll tightly, and arrange in a baking dish.",
+        instruction: "Place filling in each leaf, roll tightly, and arrange in a baking dish.",
       },
       {
-        instruction:
-          "Cover with tomato sauce and bake at 375°F (190°C) for 45 minutes.",
+        instruction: "Cover with tomato sauce and bake at 375°F (190°C) for 45 minutes.",
       },
     ],
     relatedVegetableSlugs: ["cabbage"],
@@ -417,7 +413,7 @@ const coreRecipes: Recipe[] = [
     title: "Whole Roasted Cauliflower with Tahini",
     description:
       "A dramatic centerpiece: cauliflower roasted whole until golden and served with a spiced tahini drizzle.",
-    image: "https://images.unsplash.com/photo-1568584711075-3d021a7c3ca3?auto=format&fit=crop&w=800&q=80",
+    image: vegCauliflowerPhoto,
     cuisine: "Middle Eastern-inspired",
     difficulty: "Medium",
     time: "60 min",
@@ -434,16 +430,14 @@ const coreRecipes: Recipe[] = [
     ],
     steps: [
       {
-        instruction:
-          "Simmer cauliflower in salted water for 10 minutes, then drain.",
+        instruction: "Simmer cauliflower in salted water for 10 minutes, then drain.",
       },
       {
         instruction:
           "Rub with oil, cumin, paprika, salt, and pepper. Roast at 425°F (220°C) for 40 minutes.",
       },
       {
-        instruction:
-          "Whisk tahini with lemon juice, water, and salt until smooth.",
+        instruction: "Whisk tahini with lemon juice, water, and salt until smooth.",
       },
       {
         instruction: "Drizzle tahini over the roasted cauliflower and serve.",
@@ -457,7 +451,7 @@ const coreRecipes: Recipe[] = [
     title: "Cauliflower Steaks with Herb Salsa",
     description:
       "Thick cauliflower slabs roasted until caramelized and topped with a bright herb salsa verde.",
-    image: "https://images.unsplash.com/photo-1568584711075-3d021a7c3ca3?auto=format&fit=crop&w=800&q=80",
+    image: vegCauliflowerPhoto,
     cuisine: "Mediterranean-inspired",
     difficulty: "Easy",
     time: "35 min",
@@ -473,16 +467,14 @@ const coreRecipes: Recipe[] = [
     ],
     steps: [
       {
-        instruction:
-          "Slice cauliflower into 1-inch thick steaks, keeping the core intact.",
+        instruction: "Slice cauliflower into 1-inch thick steaks, keeping the core intact.",
       },
       {
         instruction:
           "Brush with oil and roast at 425°F (220°C) for 25–30 minutes, flipping halfway.",
       },
       {
-        instruction:
-          "Mix parsley, capers, vinegar, garlic, and remaining oil for salsa.",
+        instruction: "Mix parsley, capers, vinegar, garlic, and remaining oil for salsa.",
       },
       {
         instruction: "Spoon salsa over warm cauliflower steaks.",
@@ -494,9 +486,8 @@ const coreRecipes: Recipe[] = [
   {
     slug: "kale-chips",
     title: "Crispy Kale Chips",
-    description:
-      "A simple, addictive snack: kale leaves baked until shatteringly crisp.",
-    image: "https://images.unsplash.com/photo-1524179091875-bf99a9a6af57?auto=format&fit=crop&w=800&q=80",
+    description: "A simple, addictive snack: kale leaves baked until shatteringly crisp.",
+    image: vegKalePhoto,
     cuisine: "Global",
     difficulty: "Easy",
     time: "20 min",
@@ -510,16 +501,13 @@ const coreRecipes: Recipe[] = [
     ],
     steps: [
       {
-        instruction:
-          "Wash and thoroughly dry kale leaves — moisture prevents crisping.",
+        instruction: "Wash and thoroughly dry kale leaves — moisture prevents crisping.",
       },
       {
-        instruction:
-          "Toss with oil and salt, then spread in a single layer on baking sheets.",
+        instruction: "Toss with oil and salt, then spread in a single layer on baking sheets.",
       },
       {
-        instruction:
-          "Bake at 300°F (150°C) for 10–15 minutes until crisp but not browned.",
+        instruction: "Bake at 300°F (150°C) for 10–15 minutes until crisp but not browned.",
       },
     ],
     relatedVegetableSlugs: ["kale"],
@@ -530,7 +518,7 @@ const coreRecipes: Recipe[] = [
     title: "Massaged Kale Salad with Lemon and Parmesan",
     description:
       "A tender kale salad made by massaging the leaves with lemon and olive oil until they soften.",
-    image: "https://images.unsplash.com/photo-1512621776951-a57141f2eefd?auto=format&fit=crop&w=800&q=80",
+    image: recipeRadishSaladDressingPhoto,
     cuisine: "Italian-inspired",
     difficulty: "Easy",
     time: "15 min",
@@ -550,8 +538,7 @@ const coreRecipes: Recipe[] = [
           "Drizzle kale with oil and lemon juice, then massage for 2–3 minutes until wilted.",
       },
       {
-        instruction:
-          "Toss with parmesan, breadcrumbs, salt, and pepper.",
+        instruction: "Toss with parmesan, breadcrumbs, salt, and pepper.",
       },
       {
         instruction: "Let sit 10 minutes before serving.",
@@ -565,7 +552,7 @@ const coreRecipes: Recipe[] = [
     title: "Arugula Pesto",
     description:
       "A peppery twist on classic basil pesto. Toss with pasta, spread on toast, or dollop over soups.",
-    image: "https://images.unsplash.com/photo-1622206151226-18ca2c9ab4a1?auto=format&fit=crop&w=800&q=80",
+    image: vegArugulaPhoto,
     cuisine: "Italian-inspired",
     difficulty: "Easy",
     time: "10 min",
@@ -581,12 +568,10 @@ const coreRecipes: Recipe[] = [
     ],
     steps: [
       {
-        instruction:
-          "Blend arugula, nuts, parmesan, garlic, and lemon juice in a food processor.",
+        instruction: "Blend arugula, nuts, parmesan, garlic, and lemon juice in a food processor.",
       },
       {
-        instruction:
-          "With the motor running, drizzle in olive oil until smooth.",
+        instruction: "With the motor running, drizzle in olive oil until smooth.",
       },
       {
         instruction: "Season with salt and pepper. Store covered with a layer of oil.",
@@ -598,9 +583,8 @@ const coreRecipes: Recipe[] = [
   {
     slug: "arugula-salad-lemon",
     title: "Arugula Salad with Lemon and Shaved Fennel",
-    description:
-      "A bright, simple salad pairing peppery arugula with crisp fennel and citrus.",
-    image: "https://images.unsplash.com/photo-1512621776951-a57141f2eefd?auto=format&fit=crop&w=800&q=80",
+    description: "A bright, simple salad pairing peppery arugula with crisp fennel and citrus.",
+    image: recipeRadishSaladDressingPhoto,
     cuisine: "Mediterranean-inspired",
     difficulty: "Easy",
     time: "10 min",
@@ -616,12 +600,10 @@ const coreRecipes: Recipe[] = [
     ],
     steps: [
       {
-        instruction:
-          "Toss arugula, fennel, and orange segments in a large bowl.",
+        instruction: "Toss arugula, fennel, and orange segments in a large bowl.",
       },
       {
-        instruction:
-          "Whisk olive oil and lemon juice; drizzle over salad.",
+        instruction: "Whisk olive oil and lemon juice; drizzle over salad.",
       },
       {
         instruction: "Season and serve immediately.",
@@ -635,7 +617,7 @@ const coreRecipes: Recipe[] = [
     title: "Garlic Bok Choy",
     description:
       "A 10-minute side dish of tender bok choy with fragrant garlic and a light soy glaze.",
-    image: "https://images.unsplash.com/photo-1615485290382-441e4d049cb5?auto=format&fit=crop&w=800&q=80",
+    image: vegBokChoyPhoto,
     cuisine: "Chinese-inspired",
     difficulty: "Easy",
     time: "10 min",
@@ -651,16 +633,13 @@ const coreRecipes: Recipe[] = [
     ],
     steps: [
       {
-        instruction:
-          "Sear bok choy cut-side down in hot oil for 2 minutes until browned.",
+        instruction: "Sear bok choy cut-side down in hot oil for 2 minutes until browned.",
       },
       {
-        instruction:
-          "Add garlic and a splash of water; cover and steam for 2 minutes.",
+        instruction: "Add garlic and a splash of water; cover and steam for 2 minutes.",
       },
       {
-        instruction:
-          "Drizzle with soy sauce and sesame oil. Top with sesame seeds.",
+        instruction: "Drizzle with soy sauce and sesame oil. Top with sesame seeds.",
       },
     ],
     relatedVegetableSlugs: ["bok-choy"],
@@ -669,9 +648,8 @@ const coreRecipes: Recipe[] = [
   {
     slug: "bok-choy-noodle-soup",
     title: "Bok Choy Noodle Soup",
-    description:
-      "A comforting broth-based soup with bok choy, noodles, ginger, and scallions.",
-    image: "https://images.pexels.com/photos/35936298/pexels-photo-35936298.jpeg?auto=compress&cs=tinysrgb&w=800",
+    description: "A comforting broth-based soup with bok choy, noodles, ginger, and scallions.",
+    image: recipeBokChoyNoodleSoupPhoto,
     cuisine: "East Asian-inspired",
     difficulty: "Easy",
     time: "25 min",
@@ -687,16 +665,13 @@ const coreRecipes: Recipe[] = [
     ],
     steps: [
       {
-        instruction:
-          "Simmer broth with ginger and soy sauce for 10 minutes.",
+        instruction: "Simmer broth with ginger and soy sauce for 10 minutes.",
       },
       {
-        instruction:
-          "Cook noodles according to package directions and divide among bowls.",
+        instruction: "Cook noodles according to package directions and divide among bowls.",
       },
       {
-        instruction:
-          "Add bok choy to broth and simmer 2–3 minutes until tender.",
+        instruction: "Add bok choy to broth and simmer 2–3 minutes until tender.",
       },
       {
         instruction: "Ladle broth and greens over noodles; top with scallions.",
@@ -708,9 +683,8 @@ const coreRecipes: Recipe[] = [
   {
     slug: "prepared-horseradish",
     title: "Prepared Horseradish",
-    description:
-      "A fiery condiment made by grating fresh horseradish root with vinegar and salt.",
-    image: "https://images.pexels.com/photos/29546376/pexels-photo-29546376.jpeg?auto=compress&cs=tinysrgb&w=800",
+    description: "A fiery condiment made by grating fresh horseradish root with vinegar and salt.",
+    image: vegHorseradishPhoto,
     cuisine: "Global",
     difficulty: "Easy",
     time: "10 min",
@@ -724,16 +698,13 @@ const coreRecipes: Recipe[] = [
     ],
     steps: [
       {
-        instruction:
-          "Grate horseradish in a well-ventilated area — the fumes are potent.",
+        instruction: "Grate horseradish in a well-ventilated area — the fumes are potent.",
       },
       {
-        instruction:
-          "Immediately mix with vinegar, salt, and water to stabilize the heat.",
+        instruction: "Immediately mix with vinegar, salt, and water to stabilize the heat.",
       },
       {
-        instruction:
-          "Store in a jar in the refrigerator for up to 3 weeks.",
+        instruction: "Store in a jar in the refrigerator for up to 3 weeks.",
       },
     ],
     relatedVegetableSlugs: ["horseradish"],
@@ -744,7 +715,7 @@ const coreRecipes: Recipe[] = [
     title: "Horseradish Cream Sauce",
     description:
       "A classic tangy cream sauce that pairs with roast beef, potatoes, or roasted vegetables.",
-    image: "https://images.pexels.com/photos/29546376/pexels-photo-29546376.jpeg?auto=compress&cs=tinysrgb&w=800",
+    image: vegHorseradishPhoto,
     cuisine: "European",
     difficulty: "Easy",
     time: "5 min",
@@ -759,12 +730,10 @@ const coreRecipes: Recipe[] = [
     ],
     steps: [
       {
-        instruction:
-          "Stir all ingredients together in a bowl.",
+        instruction: "Stir all ingredients together in a bowl.",
       },
       {
-        instruction:
-          "Adjust heat with more horseradish or cream to taste.",
+        instruction: "Adjust heat with more horseradish or cream to taste.",
       },
       {
         instruction: "Chill for 30 minutes before serving.",
@@ -778,7 +747,7 @@ const coreRecipes: Recipe[] = [
     title: "Watercress and Potato Soup",
     description:
       "A classic British spring soup: creamy potato base with bright, peppery watercress.",
-    image: "https://images.pexels.com/photos/19503775/pexels-photo-19503775.jpeg?auto=compress&cs=tinysrgb&w=800",
+    image: recipeWatercressSoupPhoto,
     cuisine: "British",
     difficulty: "Easy",
     time: "35 min",
@@ -798,12 +767,10 @@ const coreRecipes: Recipe[] = [
           "Sauté onion until soft, then add potatoes and broth. Simmer until potatoes are tender.",
       },
       {
-        instruction:
-          "Add watercress and simmer 2 minutes. Blend until smooth.",
+        instruction: "Add watercress and simmer 2 minutes. Blend until smooth.",
       },
       {
-        instruction:
-          "Stir in cream and season. Serve with crusty bread.",
+        instruction: "Stir in cream and season. Serve with crusty bread.",
       },
     ],
     relatedVegetableSlugs: ["watercress"],
@@ -814,7 +781,7 @@ const coreRecipes: Recipe[] = [
     title: "Watercress Pesto",
     description:
       "A peppery, nutrient-dense pesto that's excellent on pasta, eggs, or grilled fish.",
-    image: "https://images.unsplash.com/photo-1622206151226-18ca2c9ab4a1?auto=format&fit=crop&w=800&q=80",
+    image: vegArugulaPhoto,
     cuisine: "Mediterranean-inspired",
     difficulty: "Easy",
     time: "10 min",
@@ -830,12 +797,10 @@ const coreRecipes: Recipe[] = [
     ],
     steps: [
       {
-        instruction:
-          "Blend watercress, almonds, parmesan, garlic, and lemon juice.",
+        instruction: "Blend watercress, almonds, parmesan, garlic, and lemon juice.",
       },
       {
-        instruction:
-          "Drizzle in olive oil while blending until smooth.",
+        instruction: "Drizzle in olive oil while blending until smooth.",
       },
       {
         instruction: "Season and toss with pasta or spread on toast.",
@@ -849,7 +814,7 @@ const coreRecipes: Recipe[] = [
     title: "Braised Mustard Greens with Garlic",
     description:
       "Slow-braised greens that turn tender and savory, mellowing their natural peppery bite.",
-    image: "https://images.pexels.com/photos/30893230/pexels-photo-30893230.jpeg?auto=compress&cs=tinysrgb&w=800",
+    image: vegMustardGreensPhoto,
     cuisine: "Southern US / Global",
     difficulty: "Easy",
     time: "45 min",
@@ -866,16 +831,13 @@ const coreRecipes: Recipe[] = [
     ],
     steps: [
       {
-        instruction:
-          "Sauté onion in oil until softened. Add garlic and red pepper flakes.",
+        instruction: "Sauté onion in oil until softened. Add garlic and red pepper flakes.",
       },
       {
-        instruction:
-          "Add greens and broth. Cover and simmer 30–40 minutes until tender.",
+        instruction: "Add greens and broth. Cover and simmer 30–40 minutes until tender.",
       },
       {
-        instruction:
-          "Stir in vinegar and adjust seasoning before serving.",
+        instruction: "Stir in vinegar and adjust seasoning before serving.",
       },
     ],
     relatedVegetableSlugs: ["mustard-greens"],
@@ -884,9 +846,8 @@ const coreRecipes: Recipe[] = [
   {
     slug: "mizuna-salad",
     title: "Mizuna Salad with Ginger Miso Dressing",
-    description:
-      "A delicate Japanese mustard green salad with a creamy ginger-miso dressing.",
-    image: "https://images.unsplash.com/photo-1512621776951-a57141f2eefd?auto=format&fit=crop&w=800&q=80",
+    description: "A delicate Japanese mustard green salad with a creamy ginger-miso dressing.",
+    image: recipeRadishSaladDressingPhoto,
     cuisine: "Japanese-inspired",
     difficulty: "Easy",
     time: "10 min",
@@ -902,12 +863,10 @@ const coreRecipes: Recipe[] = [
     ],
     steps: [
       {
-        instruction:
-          "Whisk miso, rice vinegar, ginger, and sesame oil with 1 tablespoon water.",
+        instruction: "Whisk miso, rice vinegar, ginger, and sesame oil with 1 tablespoon water.",
       },
       {
-        instruction:
-          "Toss mizuna with dressing just before serving.",
+        instruction: "Toss mizuna with dressing just before serving.",
       },
       {
         instruction: "Sprinkle with sesame seeds.",

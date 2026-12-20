@@ -9,14 +9,11 @@ export function Footer() {
         <div className="flex flex-col items-center justify-between gap-6 md:flex-row">
           <div className="flex items-center gap-2 text-foreground">
             <Leaf className="h-5 w-5 text-primary" aria-hidden="true" />
-            <span className="font-display text-lg font-semibold tracking-tight">
-              Brassica
-            </span>
+            <span className="font-display text-lg font-semibold tracking-tight">Brassica</span>
           </div>
 
           <p className="text-center text-sm text-muted-foreground">
-            A global guide to Brassicaceae vegetables — benefits, seasonality,
-            recipes, and history.
+            A global guide to Brassicaceae vegetables — benefits, seasonality, recipes, and history.
           </p>
 
           <p className="flex items-center gap-1 text-sm text-muted-foreground">

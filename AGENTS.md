@@ -1,10 +1,6 @@
-<!-- LOVABLE:BEGIN -->
-> [!IMPORTANT]
-> This project is connected to [Lovable](https://lovable.dev). Avoid rewriting
-> published git history — force pushing, or rebasing/amending/squashing commits
-> that are already pushed — as it rewrites history on Lovable's side and the
-> user will likely lose their project history.
->
-> Commits you push to the connected branch sync back to Lovable and show up in
-> the editor, so keep the branch in a working state.
-<!-- LOVABLE:END -->
+# Project notes
+
+- Static site (TanStack Start, prerendered) deployed to GitHub Pages — see `README.md`.
+- Deployment-specific URLs come from `BASE_PATH` / `VITE_SITE_URL` (`src/lib/site.ts`); never hard-code a domain.
+- Routes live in `src/routes/` (file-based); `src/routeTree.gen.ts` is generated — don't edit it by hand.
+- Run `npm run typecheck && npm run lint` before committing.

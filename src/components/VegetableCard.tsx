@@ -7,8 +7,18 @@ interface VegetableCardProps {
 }
 
 const monthNames = [
-  "Jan", "Feb", "Mar", "Apr", "May", "Jun",
-  "Jul", "Aug", "Sep", "Oct", "Nov", "Dec",
+  "Jan",
+  "Feb",
+  "Mar",
+  "Apr",
+  "May",
+  "Jun",
+  "Jul",
+  "Aug",
+  "Sep",
+  "Oct",
+  "Nov",
+  "Dec",
 ];
 
 function formatPeakMonths(months: number[]): string {
@@ -44,9 +54,7 @@ export function VegetableCard({ vegetable }: VegetableCardProps) {
           </span>
           <span
             className={`inline-flex items-center gap-1 rounded-full px-2.5 py-1 text-xs font-medium ${
-              isInSeason
-                ? "bg-sage/20 text-moss"
-                : "bg-muted text-muted-foreground"
+              isInSeason ? "bg-sage/20 text-moss" : "bg-muted text-muted-foreground"
             }`}
           >
             <Calendar className="h-3 w-3" aria-hidden="true" />
@@ -56,9 +64,7 @@ export function VegetableCard({ vegetable }: VegetableCardProps) {
         <h3 className="font-display text-xl font-semibold text-foreground transition-colors group-hover:text-primary">
           {vegetable.name}
         </h3>
-        <p className="mt-2 line-clamp-2 text-sm text-muted-foreground">
-          {vegetable.description}
-        </p>
+        <p className="mt-2 line-clamp-2 text-sm text-muted-foreground">{vegetable.description}</p>
         <div className="mt-4 flex flex-wrap gap-2">
           {vegetable.tags.slice(0, 3).map((tag) => (
             <span
