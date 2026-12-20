@@ -40,8 +40,10 @@ BASE_PATH=/brassica-guide/ npm run build && BASE_PATH=/brassica-guide/ npm run p
 ## Deploying to GitHub Pages
 
 1. Push to GitHub and, under **Settings → Pages**, set **Source** to **GitHub Actions**.
-2. Every push to `main` runs `.github/workflows/deploy.yml`, which builds with
-   `BASE_PATH=/<repo>/` and publishes `dist/client`.
+2. Pull requests run typecheck, lint and build (the required `build` check). Pushes to `main` additionally
+   deploy via `.github/workflows/deploy.yml`, building with `BASE_PATH=/<repo>/` and publishing `dist/client`.
+
+`main` is protected: changes go in via pull request only.
 
 For a custom domain or a `<user>.github.io` repository, set `BASE_PATH: /` and
 `VITE_SITE_URL` to the domain in the workflow (and add a `public/CNAME` file for a custom domain).

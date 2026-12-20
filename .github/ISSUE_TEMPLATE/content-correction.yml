@@ -1,0 +1,17 @@
+name: Content correction
+description: Something on the site is inaccurate, outdated or missing
+labels: [content]
+body:
+  - type: input
+    id: page
+    attributes:
+      label: Page URL
+    validations:
+      required: true
+  - type: textarea
+    id: issue
+    attributes:
+      label: What is wrong or missing?
+      description: A source or reference helps a lot.
+    validations:
+      required: true
