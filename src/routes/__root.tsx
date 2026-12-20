@@ -14,6 +14,7 @@ import appCss from "../styles.css?url";
 import { BASE_PATH, publicUrl } from "../lib/site";
 import { Header } from "../components/Header";
 import { Footer } from "../components/Footer";
+import { ldScript, siteSchema } from "../lib/structured-data";
 import { themeInitScript } from "../components/ThemeToggle";
 
 function NotFoundComponent() {
@@ -108,7 +109,7 @@ export const Route = createRootRouteWithContext<{ queryClient: QueryClient }>()(
       { property: "og:image:height", content: "630" },
       { name: "twitter:image", content: publicUrl("og-image.png") },
     ],
-    scripts: [{ children: themeInitScript }],
+    scripts: [{ children: themeInitScript }, ldScript(siteSchema())],
     links: [
       {
         rel: "stylesheet",

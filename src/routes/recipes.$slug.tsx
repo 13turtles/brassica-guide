@@ -6,6 +6,7 @@ import { getRecipeBySlug, recipes } from "@/data/recipes";
 import { getVegetableBySlug, getVegetablesBySlugs } from "@/data/vegetables";
 import type { Recipe } from "@/data/recipes";
 import { pageUrl } from "@/lib/site";
+import { breadcrumbSchema, ldScript, recipeSchema } from "@/lib/structured-data";
 
 export const Route = createFileRoute("/recipes/$slug")({
   loader: ({ params }) => {
@@ -40,6 +41,17 @@ export const Route = createFileRoute("/recipes/$slug")({
           ]
         : [{ title: "Not found - Brassica" }, { name: "robots", content: "noindex" }],
       links: recipe ? [{ rel: "canonical", href: url }] : [],
+      scripts: recipe
+        ? [
+            ldScript(recipeSchema(recipe)),
+            ldScript(
+              breadcrumbSchema([
+                { name: "Recipes", path: "/recipes" },
+                { name: recipe.title, path: `/recipes/${recipe.slug}` },
+              ]),
+            ),
+          ]
+        : [],
     };
   },
   component: RecipeDetail,

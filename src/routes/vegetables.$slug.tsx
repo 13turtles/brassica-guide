@@ -2,6 +2,7 @@ import { createFileRoute, Link, notFound } from "@tanstack/react-router";
 import { LinkedText } from "@/lib/linkify";
 import { ExploreLinks } from "@/components/ExploreLinks";
 import { pageUrl } from "@/lib/site";
+import { breadcrumbSchema, ldScript, vegetableSchema } from "@/lib/structured-data";
 import { ArrowLeft, ShoppingBasket, Snowflake, Sprout } from "lucide-react";
 import { HeroSection } from "@/components/HeroSection";
 import { HealthDisclaimer } from "@/components/HealthDisclaimer";
@@ -49,6 +50,17 @@ export const Route = createFileRoute("/vegetables/$slug")({
           ]
         : [{ title: "Not found - Brassica" }, { name: "robots", content: "noindex" }],
       links: vegetable ? [{ rel: "canonical", href: url }] : [],
+      scripts: vegetable
+        ? [
+            ldScript(vegetableSchema(vegetable)),
+            ldScript(
+              breadcrumbSchema([
+                { name: "Vegetables", path: "/vegetables" },
+                { name: vegetable.name, path: `/vegetables/${vegetable.slug}` },
+              ]),
+            ),
+          ]
+        : [],
     };
   },
   component: VegetableDetail,
