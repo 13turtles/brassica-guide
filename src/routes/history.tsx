@@ -4,6 +4,8 @@ import { ExploreLinks } from "@/components/ExploreLinks";
 import { HeroSection } from "@/components/HeroSection";
 import { Globe, Scroll } from "lucide-react";
 import { pageUrl } from "@/lib/site";
+import { vegetables } from "@/data/vegetables";
+import { breadcrumbSchema, ldScript } from "@/lib/structured-data";
 
 export const Route = createFileRoute("/history")({
   head: () => ({
@@ -25,6 +27,7 @@ export const Route = createFileRoute("/history")({
       { name: "twitter:card", content: "summary_large_image" },
     ],
     links: [{ rel: "canonical", href: pageUrl("/history") }],
+    scripts: [ldScript(breadcrumbSchema([{ name: "History", path: "/history" }]))],
   }),
   component: History,
 });
@@ -133,7 +136,7 @@ function History() {
           {
             to: "/vegetables",
             title: "Meet the vegetables",
-            description: "24 profiles, from everyday cabbage to wasabi.",
+            description: `${vegetables.length} profiles, from everyday cabbage to wasabi.`,
           },
           {
             to: "/growing-guide",

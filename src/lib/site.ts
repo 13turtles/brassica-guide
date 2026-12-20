@@ -25,6 +25,15 @@ export function publicUrl(file: string): string {
   return `${SITE_URL || BASE_PATH}/${file.replace(/^\/+/, "")}`;
 }
 
+/**
+ * Full URL for a bundled asset import (e.g. an image). Vite already prefixes these with
+ * BASE_PATH, so only the origin of VITE_SITE_URL is added; site-relative if it is unset.
+ */
+export function assetUrl(assetPath: string): string {
+  if (/^https?:\/\//.test(assetPath) || !SITE_URL) return assetPath;
+  return `${new URL(SITE_URL).origin}${assetPath.startsWith("/") ? "" : "/"}${assetPath}`;
+}
+
 /** Year the site was built (injected by Vite, see vite.config.ts). */
 declare const __BUILD_YEAR__: number;
 export const BUILD_YEAR: number = __BUILD_YEAR__;

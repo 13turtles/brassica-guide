@@ -886,3 +886,19 @@ export function getRecipeBySlug(slug: string): Recipe | undefined {
 export function getRecipesByVegetableSlug(vegetableSlug: string): Recipe[] {
   return recipes.filter((r) => r.relatedVegetableSlugs.includes(vegetableSlug));
 }
+
+/** Hands-on minutes from a time label: "1 hr 15 min" -> 75, "45 min + fermenting" -> 45. */
+export function recipeMinutes(recipe: Recipe): number {
+  const hours = /(\d+)\s*hr/.exec(recipe.time)?.[1];
+  const minutes = /(\d+)\s*min/.exec(recipe.time)?.[1];
+  return Number(hours ?? 0) * 60 + Number(minutes ?? 0);
+}
+
+/** Display cuisine: merges "-inspired" and near-duplicate labels so the filter stays short. */
+export function cuisineGroup(recipe: Recipe): string {
+  const c = recipe.cuisine.replace(/-inspired$/, "");
+  if (c === "Cantonese") return "Chinese";
+  if (c.startsWith("Southern")) return "Southern American";
+  if (c === "American / European") return "European";
+  return c;
+}

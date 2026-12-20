@@ -1,6 +1,7 @@
 import { createFileRoute, Link } from "@tanstack/react-router";
 import { ExploreLinks } from "@/components/ExploreLinks";
 import { pageUrl } from "@/lib/site";
+import { breadcrumbSchema, ldScript } from "@/lib/structured-data";
 import { useEffect, useMemo, useState } from "react";
 import { Calendar, ArrowRight, MapPin } from "lucide-react";
 import { HeroSection } from "@/components/HeroSection";
@@ -28,6 +29,9 @@ export const Route = createFileRoute("/seasonal-calendar")({
       { name: "twitter:card", content: "summary_large_image" },
     ],
     links: [{ rel: "canonical", href: pageUrl("/seasonal-calendar") }],
+    scripts: [
+      ldScript(breadcrumbSchema([{ name: "Seasonal calendar", path: "/seasonal-calendar" }])),
+    ],
   }),
   component: SeasonalCalendar,
 });

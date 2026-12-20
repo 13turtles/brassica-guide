@@ -5,6 +5,7 @@ import { HeroSection } from "@/components/HeroSection";
 import { Sun, Droplets, Bug, RotateCcw, Sprout, Shovel } from "lucide-react";
 import { vegetables } from "@/data/vegetables";
 import { pageUrl } from "@/lib/site";
+import { breadcrumbSchema, ldScript } from "@/lib/structured-data";
 
 export const Route = createFileRoute("/growing-guide")({
   head: () => ({
@@ -26,6 +27,7 @@ export const Route = createFileRoute("/growing-guide")({
       { name: "twitter:card", content: "summary_large_image" },
     ],
     links: [{ rel: "canonical", href: pageUrl("/growing-guide") }],
+    scripts: [ldScript(breadcrumbSchema([{ name: "Growing guide", path: "/growing-guide" }]))],
   }),
   component: GrowingGuide,
 });
