@@ -1,5 +1,6 @@
 {
   "name": "brassica-guide",
+  "license": "MIT",
   "private": true,
   "sideEffects": false,
   "type": "module",

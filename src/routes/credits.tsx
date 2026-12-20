@@ -76,7 +76,7 @@ function Credits() {
               >
                 <span className="font-medium text-foreground">{c.subject}</span>
                 <span className="text-muted-foreground">
-                  {c.ai ? null : (c.photographer ?? "Photographer to be added")}
+                  {c.ai ? null : (c.photographer ?? "Photographer unknown")}
                   {c.ai ? null : " · "}
                   {c.source && c.url ? (
                     <a className="underline underline-offset-2 hover:text-foreground" href={c.url}>
