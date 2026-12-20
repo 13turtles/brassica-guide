@@ -9,13 +9,13 @@ import { pageUrl } from "@/lib/site";
 export const Route = createFileRoute("/recipes/")({
   head: () => ({
     meta: [
-      { title: "Brassicaceae Recipes — Brassica" },
+      { title: "Brassicaceae Recipes - Brassica" },
       {
         name: "description",
         content:
           "Global recipes for turnips, radishes, broccoli, kale, cabbage, and more. Filter by cuisine, difficulty, and dietary tags.",
       },
-      { property: "og:title", content: "Brassicaceae Recipes — Brassica" },
+      { property: "og:title", content: "Brassicaceae Recipes - Brassica" },
       {
         property: "og:description",
         content: "Global recipes for turnips, radishes, broccoli, kale, cabbage, and more.",
@@ -53,7 +53,7 @@ function RecipesIndex() {
     <div>
       <HeroSection
         title="Recipes from around the world"
-        subtitle="Turnips, radishes, broccoli, and more — transformed into global dishes with clear steps and practical tips."
+        subtitle="Turnips, radishes, broccoli, and more, transformed into global dishes with clear steps and practical tips."
       />
 
       <section className="mx-auto max-w-7xl px-4 py-12 sm:px-6 lg:px-8">

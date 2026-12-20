@@ -9,7 +9,7 @@ import { pageUrl } from "@/lib/site";
 export const Route = createFileRoute("/vegetables/")({
   head: () => ({
     meta: [
-      { title: "All Brassicaceae Vegetables — Brassica" },
+      { title: "All Brassicaceae Vegetables - Brassica" },
       {
         name: "description",
         content:
@@ -17,7 +17,7 @@ export const Route = createFileRoute("/vegetables/")({
       },
       {
         property: "og:title",
-        content: "All Brassicaceae Vegetables — Brassica",
+        content: "All Brassicaceae Vegetables - Brassica",
       },
       {
         property: "og:description",

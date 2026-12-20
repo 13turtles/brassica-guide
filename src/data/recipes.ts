@@ -225,7 +225,7 @@ const coreRecipes: Recipe[] = [
       },
     ],
     relatedVegetableSlugs: ["broccoli"],
-    tips: ["Don't overcrowd the pan — broccoli needs space to crisp."],
+    tips: ["Don't overcrowd the pan: broccoli needs space to crisp."],
   },
   {
     slug: "broccoli-stir-fry",
@@ -501,7 +501,7 @@ const coreRecipes: Recipe[] = [
     ],
     steps: [
       {
-        instruction: "Wash and thoroughly dry kale leaves — moisture prevents crisping.",
+        instruction: "Wash and thoroughly dry kale leaves: moisture prevents crisping.",
       },
       {
         instruction: "Toss with oil and salt, then spread in a single layer on baking sheets.",
@@ -698,7 +698,7 @@ const coreRecipes: Recipe[] = [
     ],
     steps: [
       {
-        instruction: "Grate horseradish in a well-ventilated area — the fumes are potent.",
+        instruction: "Grate horseradish in a well-ventilated area: the fumes are potent.",
       },
       {
         instruction: "Immediately mix with vinegar, salt, and water to stabilize the heat.",
@@ -740,7 +740,7 @@ const coreRecipes: Recipe[] = [
       },
     ],
     relatedVegetableSlugs: ["horseradish"],
-    tips: ["Make ahead — the flavor improves after a few hours."],
+    tips: ["Make ahead: the flavor improves after a few hours."],
   },
   {
     slug: "watercress-soup",

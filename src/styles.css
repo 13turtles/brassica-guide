@@ -244,3 +244,13 @@
 @utility text-balance {
   text-wrap: balance;
 }
+
+/* Softens the hero photo mosaic so text on top stays readable (WCAG AA) in both themes. */
+.hero-veil {
+  background: radial-gradient(
+    ellipse 62% 70% at 50% 50%,
+    color-mix(in oklab, var(--background) 96%, transparent) 0%,
+    color-mix(in oklab, var(--background) 90%, transparent) 55%,
+    color-mix(in oklab, var(--background) 45%, transparent) 100%
+  );
+}

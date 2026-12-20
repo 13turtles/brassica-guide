@@ -87,7 +87,7 @@ export function SeasonalMatrix({
                   return (
                     <td key={m} className="px-1 py-2">
                       <div
-                        title={`${vegetable.name} — ${m}: ${active ? "peak season" : "out of peak"}`}
+                        title={`${vegetable.name}, ${m}: ${active ? "peak season" : "out of peak"}`}
                         className={`h-6 rounded-md transition-colors ${
                           active ? "bg-sage" : "bg-muted"
                         } ${i === activeMonth ? "ring-2 ring-primary ring-offset-1 ring-offset-card" : ""}`}

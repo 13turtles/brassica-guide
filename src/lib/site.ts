@@ -24,3 +24,7 @@ export function pageUrl(path: string): string {
 export function publicUrl(file: string): string {
   return `${SITE_URL || BASE_PATH}/${file.replace(/^\/+/, "")}`;
 }
+
+/** Year the site was built (injected by Vite, see vite.config.ts). */
+declare const __BUILD_YEAR__: number;
+export const BUILD_YEAR: number = __BUILD_YEAR__;

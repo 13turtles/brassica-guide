@@ -33,7 +33,7 @@ export const additionalRecipes: Recipe[] = [
     steps: [
       {
         instruction:
-          "Peel the kohlrabi deeply — the outer layer is fibrous — then cut into fine matchsticks or shred on a box grater.",
+          "Peel the kohlrabi deeply, as the outer layer is fibrous, then cut into fine matchsticks or shred on a box grater.",
       },
       {
         instruction:
@@ -51,7 +51,7 @@ export const additionalRecipes: Recipe[] = [
     relatedVegetableSlugs: ["kohlrabi"],
     tips: [
       "Salt the kohlrabi for 10 minutes and pat dry if you want an even crunchier slaw.",
-      "Save the leaves — they cook exactly like kale.",
+      "Save the leaves: they cook exactly like kale.",
     ],
   },
   {
@@ -81,7 +81,7 @@ export const additionalRecipes: Recipe[] = [
       },
       {
         instruction:
-          "Toss with olive oil, salt, and chilli flakes and spread in a single layer — crowding steams instead of roasts.",
+          "Toss with olive oil, salt, and chilli flakes and spread in a single layer: crowding steams instead of roasts.",
       },
       {
         instruction:
@@ -98,7 +98,7 @@ export const additionalRecipes: Recipe[] = [
     slug: "braised-collard-greens",
     title: "Slow-Braised Collard Greens",
     description:
-      "Southern-style collards cooked down until silky, with a smoky, vinegary pot likker worth drinking. The braising liquid holds the leached nutrients — serve it.",
+      "Southern-style collards cooked down until silky, with a smoky, vinegary pot likker worth drinking. The braising liquid holds the leached nutrients: serve it.",
     image: braisedCollardsImg,
     cuisine: "Southern American",
     difficulty: "Easy",
@@ -135,7 +135,7 @@ export const additionalRecipes: Recipe[] = [
     ],
     relatedVegetableSlugs: ["collard-greens", "kale"],
     tips: [
-      "Do not throw away the pot likker — much of the vitamin C and folate ends up in it.",
+      "Do not throw away the pot likker: much of the vitamin C and folate ends up in it.",
       "Slice the stems thin and add them 10 minutes before the leaves.",
     ],
   },
@@ -177,7 +177,7 @@ export const additionalRecipes: Recipe[] = [
       },
     ],
     relatedVegetableSlugs: ["rutabaga", "turnips"],
-    tips: ["Mash by hand — a food processor turns rutabaga gluey."],
+    tips: ["Mash by hand: a food processor turns rutabaga gluey."],
   },
   {
     slug: "wasabi-soba",
@@ -210,7 +210,7 @@ export const additionalRecipes: Recipe[] = [
       },
       {
         instruction:
-          "Grate the wasabi in a slow circular motion on a fine grater just before serving — the heat peaks about a minute later and fades within fifteen.",
+          "Grate the wasabi in a slow circular motion on a fine grater just before serving; the heat peaks about a minute later and fades within fifteen.",
       },
       {
         instruction:
@@ -220,7 +220,7 @@ export const additionalRecipes: Recipe[] = [
     relatedVegetableSlugs: ["wasabi"],
     tips: [
       "Never stir wasabi into the sauce in advance; add it to each mouthful instead.",
-      "Tubed wasabi is usually horseradish and mustard — fine, but a different condiment.",
+      "Tubed wasabi is usually horseradish and mustard, fine, but a different condiment.",
     ],
   },
   {
@@ -246,7 +246,7 @@ export const additionalRecipes: Recipe[] = [
     steps: [
       {
         instruction:
-          "Trim the rosette base and wash the leaves well — soil collects where the stems meet.",
+          "Trim the rosette base and wash the leaves well: soil collects where the stems meet.",
       },
       {
         instruction:
@@ -260,7 +260,7 @@ export const additionalRecipes: Recipe[] = [
       },
     ],
     relatedVegetableSlugs: ["tatsoi", "bok-choy"],
-    tips: ["The citrus is not just flavour — its vitamin C boosts absorption of the leaf iron."],
+    tips: ["The citrus is not just flavour: its vitamin C boosts absorption of the leaf iron."],
   },
   {
     slug: "kai-lan-oyster-sauce",
@@ -285,7 +285,7 @@ export const additionalRecipes: Recipe[] = [
     steps: [
       {
         instruction:
-          "Bring a wide pan of water to a rolling boil with salt and a splash of oil — the oil keeps the greens glossy.",
+          "Bring a wide pan of water to a rolling boil with salt and a splash of oil: the oil keeps the greens glossy.",
       },
       {
         instruction:
@@ -326,7 +326,7 @@ export const additionalRecipes: Recipe[] = [
     steps: [
       {
         instruction:
-          "Separate the stems from the leafy tops — the stems need a 30-second head start.",
+          "Separate the stems from the leafy tops: the stems need a 30-second head start.",
       },
       {
         instruction:
@@ -342,13 +342,13 @@ export const additionalRecipes: Recipe[] = [
       },
     ],
     relatedVegetableSlugs: ["choy-sum", "bok-choy"],
-    tips: ["The oil helps you absorb the vitamin A and K — do not cut it back too far."],
+    tips: ["The oil helps you absorb the vitamin A and K; do not cut it back too far."],
   },
   {
     slug: "komatsuna-ohitashi",
     title: "Komatsuna Ohitashi",
     description:
-      "Blanched greens steeped in chilled dashi — the quiet Japanese side dish that lets komatsuna's sweetness and crisp stems speak for themselves.",
+      "Blanched greens steeped in chilled dashi, the quiet Japanese side dish that lets komatsuna's sweetness and crisp stems speak for themselves.",
     image: komatsunaImg,
     cuisine: "Japanese",
     difficulty: "Easy",
@@ -381,6 +381,6 @@ export const additionalRecipes: Recipe[] = [
       },
     ],
     relatedVegetableSlugs: ["komatsuna", "mustard-greens"],
-    tips: ["Squeeze firmly but not hard — you want the leaves to soak up dashi, not stay watery."],
+    tips: ["Squeeze firmly but not hard: you want the leaves to soak up dashi, not stay watery."],
   },
 ];

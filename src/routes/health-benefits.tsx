@@ -1,4 +1,5 @@
 import { createFileRoute, Link } from "@tanstack/react-router";
+import { LinkedText } from "@/lib/linkify";
 import { pageUrl } from "@/lib/site";
 import {
   ArrowRight,
@@ -18,7 +19,7 @@ import { getVegetableBySlug } from "@/data/vegetables";
 
 const benefitIcons = [Salad, ShieldCheck, Heart, Bone, Sparkles, Leaf];
 
-const PAGE_TITLE = "Health Benefits of Brassica Vegetables — Brassica";
+const PAGE_TITLE = "Health Benefits of Brassica Vegetables - Brassica";
 const PAGE_DESCRIPTION =
   "Why Brassicaceae vegetables are worth eating: digestion, immunity, heart and bone health, plus a nutrient deep-dive on sulforaphane, vitamin C, K1, folate and fibre.";
 
@@ -139,7 +140,7 @@ function HealthBenefitsPage() {
     <div>
       <HeroSection
         title="Why eat Brassicas"
-        subtitle="No other vegetable family packs this combination of fibre, vitamin C, vitamin K and sulphur compounds. Here is what that actually does for you — and how to cook so it survives the pan."
+        subtitle="No other vegetable family packs this combination of fibre, vitamin C, vitamin K and sulphur compounds. Here is what that actually does for you, and how to cook so it survives the pan."
       />
 
       <div className="mx-auto max-w-7xl px-4 pt-10 sm:px-6 lg:px-8">
@@ -169,7 +170,7 @@ function HealthBenefitsPage() {
                 </h3>
                 <p className="mt-2 text-sm font-medium text-foreground/80">{benefit.summary}</p>
                 <p className="mt-3 flex-1 text-sm leading-relaxed text-muted-foreground">
-                  {benefit.detail}
+                  <LinkedText text={benefit.detail} />
                 </p>
                 <VegetableChips slugs={benefit.leadVegetables} />
               </article>
@@ -208,19 +209,19 @@ function HealthBenefitsPage() {
                   <div>
                     <dt className="font-semibold text-foreground">What it is</dt>
                     <dd className="mt-1 leading-relaxed text-muted-foreground">
-                      {nutrient.whatItIs}
+                      <LinkedText text={nutrient.whatItIs} />
                     </dd>
                   </div>
                   <div>
                     <dt className="font-semibold text-foreground">Why it matters</dt>
                     <dd className="mt-1 leading-relaxed text-muted-foreground">
-                      {nutrient.whyItMatters}
+                      <LinkedText text={nutrient.whyItMatters} />
                     </dd>
                   </div>
                 </dl>
                 <p className="mt-4 rounded-xl bg-sand/30 p-4 text-sm leading-relaxed text-foreground/80">
                   <span className="font-semibold text-foreground">Get more of it: </span>
-                  {nutrient.boostTip}
+                  <LinkedText text={nutrient.boostTip} />
                 </p>
                 <VegetableChips slugs={nutrient.leadVegetables} />
               </article>
@@ -258,7 +259,9 @@ function HealthBenefitsPage() {
                 <dt className="font-display text-lg font-semibold text-foreground">
                   {faq.question}
                 </dt>
-                <dd className="mt-2 text-sm leading-relaxed text-muted-foreground">{faq.answer}</dd>
+                <dd className="mt-2 text-sm leading-relaxed text-muted-foreground">
+                  <LinkedText text={faq.answer} />
+                </dd>
               </div>
             ))}
           </dl>

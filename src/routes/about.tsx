@@ -9,17 +9,17 @@ import { pageUrl } from "@/lib/site";
 export const Route = createFileRoute("/about")({
   head: () => ({
     meta: [
-      { title: "About — Brassica" },
+      { title: "About - Brassica" },
       {
         name: "description",
         content:
-          "About Brassica: a global reference to 24 Brassicaceae vegetables — health benefits, regional seasonality, global varieties, recipes, and cultivation history.",
+          "About Brassica: a global reference to 24 Brassicaceae vegetables: health benefits, regional seasonality, global varieties, recipes, and cultivation history.",
       },
-      { property: "og:title", content: "About — Brassica" },
+      { property: "og:title", content: "About - Brassica" },
       {
         property: "og:description",
         content:
-          "About Brassica: a global reference to 24 Brassicaceae vegetables — health benefits, regional seasonality, global varieties, recipes, and cultivation history.",
+          "About Brassica: a global reference to 24 Brassicaceae vegetables: health benefits, regional seasonality, global varieties, recipes, and cultivation history.",
       },
       { property: "og:type", content: "website" },
       { property: "og:url", content: pageUrl("/about") },
@@ -42,8 +42,8 @@ function About() {
         <div className="space-y-8 text-muted-foreground">
           <p className="leading-relaxed">
             Brassica was created to make it easier to understand, cook, and grow Brassicaceae
-            vegetables. We focus on global varieties — not just the ones common in Europe and North
-            America — because this family has been shaped by farmers and cooks across every
+            vegetables. We focus on global varieties, not just the ones common in Europe and North
+            America, because this family has been shaped by farmers and cooks across every
             continent.
           </p>
 
@@ -57,7 +57,7 @@ function About() {
             <ul className="mt-4 space-y-3">
               {[
                 `Detailed profiles for ${vegetables.length} Brassicaceae vegetables, from turnips and radishes to wasabi, romanesco and komatsuna`,
-                "A dedicated health benefits hub — practical benefits, nutrient deep-dives and cooking science",
+                "A dedicated health benefits hub: practical benefits, nutrient deep-dives and cooking science",
                 `An interactive seasonal calendar covering ${regions.length} growing regions across both hemispheres`,
                 "Global variety guides and origin stories for every vegetable",
                 `${recipes.length} curated recipes with clear instructions and dietary tags`,
@@ -88,7 +88,7 @@ function About() {
           <p className="leading-relaxed">
             This site is for curious home cooks, gardeners, nutrition enthusiasts, and anyone who
             has ever stood in front of a turnip and wondered what to do with it. We aim to be
-            accurate, practical, and inspiring — without claiming medical authority.
+            accurate, practical, and inspiring, without claiming medical authority.
           </p>
 
           <div className="rounded-2xl border border-border/60 bg-card p-6">
@@ -109,7 +109,7 @@ function About() {
             </h2>
             <p className="mt-2 text-sm leading-relaxed">
               Nothing here is medical advice. Photographs are used under the Pexels and Unsplash
-              licences — see the{" "}
+              licences; see the{" "}
               <Link to="/credits" className="text-primary underline underline-offset-2">
                 full credits and disclaimer
               </Link>

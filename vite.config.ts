@@ -10,6 +10,8 @@ const base = process.env.BASE_PATH ?? "/";
 export default defineConfig({
   base,
   resolve: { tsconfigPaths: true },
+  // Same value on server and client, so there is no hydration mismatch around New Year.
+  define: { __BUILD_YEAR__: JSON.stringify(new Date().getFullYear()) },
   plugins: [
     tanstackStart({
       router: { basepath: base },

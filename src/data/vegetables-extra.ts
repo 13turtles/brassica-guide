@@ -18,7 +18,7 @@ export const additionalVegetables: Vegetable[] = [
     family: "Brassicaceae",
     origin: "Northern Europe",
     description:
-      "A swollen stem — not a root — that eats like the sweetest part of a broccoli stalk crossed with an apple. Crisp raw, silky roasted, and almost impossible to overcook into mush.",
+      "A swollen stem, not a root, that eats like the sweetest part of a broccoli stalk crossed with an apple. Crisp raw, silky roasted, and almost impossible to overcook into mush.",
     taste: "Sweet, mild, faintly peppery; less sulphurous than cabbage",
     texture: "Dense and juicy raw; tender and creamy when roasted or braised",
     image: kohlrabiImg,
@@ -47,7 +47,7 @@ export const additionalVegetables: Vegetable[] = [
     seasonality: {
       northern: [4, 5, 8, 9, 10],
       southern: [10, 11, 2, 3, 4],
-      notes: "Two crops a year — a tender spring one and a bigger, sweeter autumn one.",
+      notes: "Two crops a year: a tender spring one and a bigger, sweeter autumn one.",
     },
     varieties: [
       {
@@ -63,7 +63,7 @@ export const additionalVegetables: Vegetable[] = [
       {
         name: "Gigante / Superschmelz",
         region: "Switzerland",
-        description: "Grows to melon size and still stays tender — a storage variety.",
+        description: "Grows to melon size and still stays tender, a storage variety.",
       },
       {
         name: "Ganth",
@@ -115,7 +115,7 @@ export const additionalVegetables: Vegetable[] = [
       {
         title: "Glucoraphanin source",
         description:
-          "Like broccoli, it supplies the precursor to sulforaphane — best preserved by steaming briefly.",
+          "Like broccoli, it supplies the precursor to sulforaphane, best preserved by steaming briefly.",
       },
       {
         title: "Gentle on digestion",
@@ -163,7 +163,7 @@ export const additionalVegetables: Vegetable[] = [
     buyingTips:
       "Look for vivid lime-green heads with crisp, tightly packed spirals and no yellowing or black speckling between florets.",
     storageTips:
-      "Store whole, unwashed, in a loose bag in the crisper for up to a week. Once cut, the surfaces oxidise quickly — cook within two days.",
+      "Store whole, unwashed, in a loose bag in the crisper for up to a week. Once cut, the surfaces oxidise quickly; cook within two days.",
     cultivationHistory:
       "Documented around Rome in the 16th century and largely unknown outside Italy until the 1990s, when seed catalogues and chefs made it a global autumn fixture.",
     relatedRecipeSlugs: ["roasted-romanesco"],
@@ -177,7 +177,7 @@ export const additionalVegetables: Vegetable[] = [
     origin: "Mountain stream valleys of Japan",
     description:
       "The rarest brassica on the plate. Real wasabi is a rhizome grown in cold running water, grated to order for a clean, fleeting heat that rises to the nose and vanishes in a minute.",
-    taste: "Bright, sinus-clearing heat with a green, sweet finish — no burn on the tongue",
+    taste: "Bright, sinus-clearing heat with a green, sweet finish, no burn on the tongue",
     texture: "Fine, slightly fibrous paste when grated on sharkskin",
     image: wasabiImg,
     benefits: [
@@ -189,7 +189,7 @@ export const additionalVegetables: Vegetable[] = [
       {
         title: "Antimicrobial tradition",
         description:
-          "Its compounds inhibit some foodborne bacteria — the historical reason it was served alongside raw fish.",
+          "Its compounds inhibit some foodborne bacteria, the historical reason it was served alongside raw fish.",
       },
       {
         title: "No fat, no sodium",
@@ -222,7 +222,7 @@ export const additionalVegetables: Vegetable[] = [
       {
         name: "Sawa wasabi",
         region: "Japan",
-        description: "Water-grown in terraced stream beds — the premium method.",
+        description: "Water-grown in terraced stream beds, the premium method.",
       },
       {
         name: "Oka wasabi",
@@ -241,11 +241,11 @@ export const additionalVegetables: Vegetable[] = [
       },
     ],
     buyingTips:
-      "Fresh rhizome should be firm, deep green, and heavy, with no soft brown ends. Most tubed 'wasabi' is horseradish, mustard, and dye — check the label.",
+      "Fresh rhizome should be firm, deep green, and heavy, with no soft brown ends. Most tubed 'wasabi' is horseradish, mustard, and dye: check the label.",
     storageTips:
       "Wrap in a damp cloth in the fridge for up to three weeks. Grate only what you need; the heat peaks a minute after grating and fades within fifteen.",
     cultivationHistory:
-      "Cultivated in Japan since at least the 1600s, when Shizuoka growers began terracing spring-fed beds. It remains one of the world's most difficult crops — three years to harvest and intolerant of warm or still water.",
+      "Cultivated in Japan since at least the 1600s, when Shizuoka growers began terracing spring-fed beds. It remains one of the world's most difficult crops: three years to harvest and intolerant of warm or still water.",
     relatedRecipeSlugs: ["wasabi-soba"],
     tags: ["rhizome", "japanese", "condiment", "global", "rare"],
   },
@@ -257,7 +257,7 @@ export const additionalVegetables: Vegetable[] = [
     origin: "Japan",
     description:
       "Feathery, deeply serrated leaves on crisp white stems. Mizuna gives salads a gentle mustard lift and wilts into hotpots in seconds without turning slimy.",
-    taste: "Lightly peppery and juicy — mustard flavour without the bite",
+    taste: "Lightly peppery and juicy: mustard flavour without the bite",
     texture: "Crisp stems, delicate frilly leaves",
     image: mizunaImg,
     benefits: [
@@ -324,7 +324,7 @@ export const additionalVegetables: Vegetable[] = [
     storageTips:
       "Wrap loosely in a dry cloth inside a bag; keeps 4–5 days. Wash only just before use.",
     cultivationHistory:
-      "Grown around Kyoto since at least the 1600s, where it was cultivated in flooded field furrows — the name means 'water greens'. It reached Western salad mixes in the 1990s via Japanese seed exports.",
+      "Grown around Kyoto since at least the 1600s, where it was cultivated in flooded field furrows; the name means 'water greens'. It reached Western salad mixes in the 1990s via Japanese seed exports.",
     relatedRecipeSlugs: ["mizuna-salad"],
     tags: ["leafy green", "spring", "autumn", "japanese", "raw-friendly"],
   },
@@ -335,7 +335,7 @@ export const additionalVegetables: Vegetable[] = [
     family: "Brassicaceae",
     origin: "China",
     description:
-      "A flat rosette of spoon-shaped, dark green leaves that hugs the ground. Sweeter and more tender than bok choy, and remarkably cold-hardy — it sweetens under snow.",
+      "A flat rosette of spoon-shaped, dark green leaves that hugs the ground. Sweeter and more tender than bok choy, and remarkably cold-hardy: it sweetens under snow.",
     taste: "Mild, sweet, faintly creamy with a light mustard finish",
     texture: "Tender leaves with a succulent, crunchy stem",
     image: tatsoiImg,
@@ -414,7 +414,7 @@ export const additionalVegetables: Vegetable[] = [
     family: "Brassicaceae",
     origin: "Eastern Mediterranean",
     description:
-      "Broad, smooth, blue-green leaves on thick stems — a non-heading cabbage grown for its foliage. Central to the American South, Brazilian couve, and Portuguese caldo verde.",
+      "Broad, smooth, blue-green leaves on thick stems, a non-heading cabbage grown for its foliage. Central to the American South, Brazilian couve, and Portuguese caldo verde.",
     taste: "Deep, savoury and mineral; mellows and sweetens with long cooking",
     texture: "Leathery raw; silky and yielding after braising, crisp when sliced fine and flashed",
     image: collardGreensImg,
@@ -478,7 +478,7 @@ export const additionalVegetables: Vegetable[] = [
     buyingTips:
       "Look for firm, unblemished leaves with springy stems. Smaller leaves cook faster and taste less bitter.",
     storageTips:
-      "Store unwashed in a bag in the crisper for up to a week. Strip the tough midrib before cooking — or slice it thin and cook it longer.",
+      "Store unwashed in a bag in the crisper for up to a week. Strip the tough midrib before cooking, or slice it thin and cook it longer.",
     cultivationHistory:
       "One of the oldest cultivated brassicas, eaten by the Greeks and Romans before heading cabbage existed. Carried to the Americas through the transatlantic slave trade, it became foundational to African-American Southern cooking and, in parallel, to Brazilian and East African kitchens.",
     relatedRecipeSlugs: ["braised-collard-greens"],
@@ -557,7 +557,7 @@ export const additionalVegetables: Vegetable[] = [
     buyingTips:
       "Choose heavy roots with smooth, waxed skin and no soft patches. Very large specimens can be woody at the core.",
     storageTips:
-      "Keeps 4–6 weeks in the crisper and months in a cold cellar. Peel deeply — the wax and outer layer are both tough.",
+      "Keeps 4–6 weeks in the crisper and months in a cold cellar. Peel deeply: the wax and outer layer are both tough.",
     cultivationHistory:
       "First recorded in Scandinavia in the 17th century as a natural cross between turnip and cabbage. It spread as a famine-proof winter crop across Northern Europe and became a fixture of Scottish, Finnish, and Cornish cooking.",
     relatedRecipeSlugs: ["rutabaga-mash"],
@@ -570,7 +570,7 @@ export const additionalVegetables: Vegetable[] = [
     family: "Brassicaceae",
     origin: "Southern China",
     description:
-      "Thick, glossy stems topped with broad leaves and small white flower buds. All of it is eaten, and the stem is the prize — sweet, juicy, and snappy when blanched.",
+      "Thick, glossy stems topped with broad leaves and small white flower buds. All of it is eaten, and the stem is the prize: sweet, juicy, and snappy when blanched.",
     taste: "Sweet stems with a pleasantly bitter leaf edge",
     texture: "Crunchy, succulent stalks; soft leaves",
     image: kaiLanImg,
@@ -648,7 +648,7 @@ export const additionalVegetables: Vegetable[] = [
     family: "Brassicaceae",
     origin: "Southern China",
     description:
-      "Slender green stems with yellow flowers, harvested precisely when the buds open. The fastest brassica in the kitchen — 90 seconds in a wok and it is done.",
+      "Slender green stems with yellow flowers, harvested precisely when the buds open. The fastest brassica in the kitchen: 90 seconds in a wok and it is done.",
     taste: "Sweet and grassy, much milder than kai-lan with no bitterness",
     texture: "Tender, thin stems that stay slightly crisp",
     image: choySumImg,
@@ -711,7 +711,7 @@ export const additionalVegetables: Vegetable[] = [
       },
     ],
     buyingTips:
-      "Buy bunches where most flowers are still buds — fully open, faded blossoms mean it is past its peak.",
+      "Buy bunches where most flowers are still buds; fully open, faded blossoms mean it is past its peak.",
     storageTips: "Highly perishable. Keep in a bag in the crisper and use within 3 days.",
     cultivationHistory:
       "A flowering form of the same species as bok choy and turnip, selected in southern China for its tender bolting stem rather than its leaves or root. It is now the default everyday green across Cantonese and Southeast Asian home cooking.",

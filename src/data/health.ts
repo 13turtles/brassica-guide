@@ -19,14 +19,14 @@ export const practicalBenefits: PracticalBenefit[] = [
     title: "Supports digestion",
     summary: "High insoluble fibre keeps things moving and feeds a diverse gut microbiome.",
     detail:
-      "A cup of cooked Brassicas typically delivers 3–5 g of fibre, most of it insoluble. Fermentable fractions reach the colon intact, where gut bacteria turn them into short-chain fatty acids that help maintain the intestinal lining. Introduce them gradually if you are not used to high-fibre meals — cooking softens the cell walls and makes them noticeably gentler than raw.",
+      "A cup of cooked Brassicas typically delivers 3–5 g of fibre, most of it insoluble. Fermentable fractions reach the colon intact, where gut bacteria turn them into short-chain fatty acids that help maintain the intestinal lining. Introduce them gradually if you are not used to high-fibre meals; cooking softens the cell walls and makes them noticeably gentler than raw.",
     leadVegetables: ["brussels-sprouts", "broccoli", "kale"],
   },
   {
     title: "Supports immune function",
     summary: "Exceptional vitamin C density, retained best with short cooking times.",
     detail:
-      "Broccoli, kale and Brussels sprouts match or beat oranges for vitamin C per gram, and Brassicas pair it with vitamin A precursors and folate. Vitamin C is water-soluble and heat-sensitive, so steaming, stir-frying, or eating raw preserves far more than boiling — if you do boil, keep the cooking liquid for a soup base.",
+      "Broccoli, kale and Brussels sprouts match or beat oranges for vitamin C per gram, and Brassicas pair it with vitamin A precursors and folate. Vitamin C is water-soluble and heat-sensitive, so steaming, stir-frying, or eating raw preserves far more than boiling; if you do boil, keep the cooking liquid for a soup base.",
     leadVegetables: ["broccoli", "kale", "cabbage"],
   },
   {
@@ -40,7 +40,7 @@ export const practicalBenefits: PracticalBenefit[] = [
     title: "Supports bone health",
     summary: "One of the richest everyday plant sources of vitamin K1 and usable calcium.",
     detail:
-      "Vitamin K1 activates osteocalcin, the protein that binds calcium into the bone matrix. Unusually for plants, the calcium in low-oxalate Brassicas such as kale, bok choy and broccoli is well absorbed — considerably better than from spinach. Serve with a little fat, as K1 is fat-soluble.",
+      "Vitamin K1 activates osteocalcin, the protein that binds calcium into the bone matrix. Unusually for plants, the calcium in low-oxalate Brassicas such as kale, bok choy and broccoli is well absorbed, considerably better than from spinach. Serve with a little fat, as K1 is fat-soluble.",
     leadVegetables: ["kale", "bok-choy", "cabbage"],
   },
   {
@@ -64,7 +64,7 @@ export const nutrientProfiles: NutrientProfile[] = [
     name: "Glucosinolates & sulforaphane",
     alias: "The signature Brassica compounds",
     whatItIs:
-      "Sulphur-containing glucosinolates sit inert inside the plant cell. When the tissue is damaged by chopping or chewing, the enzyme myrosinase converts them into isothiocyanates — sulforaphane being the most studied.",
+      "Sulphur-containing glucosinolates sit inert inside the plant cell. When the tissue is damaged by chopping or chewing, the enzyme myrosinase converts them into isothiocyanates, sulforaphane being the most studied.",
     whyItMatters:
       "Isothiocyanates activate the body's Nrf2 pathway, which upregulates its own antioxidant and phase-II detoxification enzymes. This is the mechanism behind most Brassica research.",
     leadVegetables: ["broccoli", "brussels-sprouts", "watercress"],
@@ -97,7 +97,7 @@ export const nutrientProfiles: NutrientProfile[] = [
     name: "Folate",
     alias: "Vitamin B9",
     whatItIs:
-      "A B-vitamin abundant in leafy and flowering Brassicas, named after the Latin folium — leaf.",
+      "A B-vitamin abundant in leafy and flowering Brassicas, named after the Latin folium, meaning leaf.",
     whyItMatters:
       "Central to DNA synthesis and red blood cell formation, and particularly important before and during pregnancy.",
     leadVegetables: ["broccoli", "bok-choy", "mustard-greens"],

@@ -1,4 +1,6 @@
 import { createFileRoute, Link, notFound } from "@tanstack/react-router";
+import { LinkedText } from "@/lib/linkify";
+import { ExploreLinks } from "@/components/ExploreLinks";
 import { pageUrl } from "@/lib/site";
 import { ArrowLeft, ShoppingBasket, Snowflake, Sprout } from "lucide-react";
 import { HeroSection } from "@/components/HeroSection";
@@ -28,14 +30,14 @@ export const Route = createFileRoute("/vegetables/$slug")({
     return {
       meta: vegetable
         ? [
-            { title: `${vegetable.name} — Brassica` },
+            { title: `${vegetable.name} - Brassica` },
             {
               name: "description",
               content: vegetable.description,
             },
             {
               property: "og:title",
-              content: `${vegetable.name} — Brassica`,
+              content: `${vegetable.name} - Brassica`,
             },
             {
               property: "og:description",
@@ -45,7 +47,7 @@ export const Route = createFileRoute("/vegetables/$slug")({
             { property: "og:url", content: url },
             { name: "twitter:card", content: "summary_large_image" },
           ]
-        : [{ title: "Not found — Brassica" }, { name: "robots", content: "noindex" }],
+        : [{ title: "Not found - Brassica" }, { name: "robots", content: "noindex" }],
       links: vegetable ? [{ rel: "canonical", href: url }] : [],
     };
   },
@@ -153,11 +155,15 @@ function VegetableDetail() {
             <div className="mt-4 space-y-4">
               <div>
                 <h3 className="text-sm font-semibold text-foreground">What to look for</h3>
-                <p className="mt-1 text-sm text-muted-foreground">{vegetable.buyingTips}</p>
+                <p className="mt-1 text-sm text-muted-foreground">
+                  <LinkedText text={vegetable.buyingTips} exclude={[vegetable.slug]} />
+                </p>
               </div>
               <div>
                 <h3 className="text-sm font-semibold text-foreground">How to store</h3>
-                <p className="mt-1 text-sm text-muted-foreground">{vegetable.storageTips}</p>
+                <p className="mt-1 text-sm text-muted-foreground">
+                  <LinkedText text={vegetable.storageTips} exclude={[vegetable.slug]} />
+                </p>
               </div>
             </div>
           </div>
@@ -170,7 +176,7 @@ function VegetableDetail() {
               Cultivation history
             </h2>
             <p className="mt-4 leading-relaxed text-muted-foreground">
-              {vegetable.cultivationHistory}
+              <LinkedText text={vegetable.cultivationHistory} exclude={[vegetable.slug]} />
             </p>
           </div>
         </div>
@@ -234,6 +240,26 @@ function VegetableDetail() {
           ))}
         </div>
       </section>
+
+      <ExploreLinks
+        items={[
+          {
+            to: "/seasonal-calendar",
+            title: `Is ${vegetable.name.toLowerCase()} in season?`,
+            description: "Peak months for your region, month by month.",
+          },
+          {
+            to: "/growing-guide",
+            title: "How to grow Brassicas",
+            description: "Soil, spacing, pests and succession planting.",
+          },
+          {
+            to: "/health-benefits",
+            title: "The nutrition behind it",
+            description: "Key nutrients and how to cook to keep them.",
+          },
+        ]}
+      />
     </div>
   );
 }

@@ -1,4 +1,6 @@
 import { createFileRoute, Link } from "@tanstack/react-router";
+import { LinkedText } from "@/lib/linkify";
+import { ExploreLinks } from "@/components/ExploreLinks";
 import { HeroSection } from "@/components/HeroSection";
 import { Sun, Droplets, Bug, RotateCcw, Sprout, Shovel } from "lucide-react";
 import { vegetables } from "@/data/vegetables";
@@ -7,13 +9,13 @@ import { pageUrl } from "@/lib/site";
 export const Route = createFileRoute("/growing-guide")({
   head: () => ({
     meta: [
-      { title: "Growing Guide — Brassica" },
+      { title: "Growing Guide - Brassica" },
       {
         name: "description",
         content:
           "Learn how to grow Brassicaceae vegetables: soil, sun, spacing, pests, succession planting, and harvest tips.",
       },
-      { property: "og:title", content: "Growing Guide — Brassica" },
+      { property: "og:title", content: "Growing Guide - Brassica" },
       {
         property: "og:description",
         content:
@@ -84,7 +86,7 @@ function GrowingGuide() {
               </div>
               <h3 className="font-display text-lg font-semibold text-foreground">{tip.title}</h3>
               <p className="mt-2 text-sm leading-relaxed text-muted-foreground">
-                {tip.description}
+                <LinkedText text={tip.description} />
               </p>
             </div>
           ))}
@@ -127,6 +129,22 @@ function GrowingGuide() {
           </div>
         </div>
       </section>
+
+      <ExploreLinks
+        items={[
+          {
+            to: "/seasonal-calendar",
+            title: "Plan by season",
+            description: "When each vegetable peaks in your region.",
+          },
+          { to: "/recipes", title: "What to cook", description: "Recipes for every harvest." },
+          {
+            to: "/history",
+            title: "Where they come from",
+            description: "How these vegetables spread around the world.",
+          },
+        ]}
+      />
     </div>
   );
 }

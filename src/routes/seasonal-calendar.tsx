@@ -1,4 +1,5 @@
 import { createFileRoute, Link } from "@tanstack/react-router";
+import { ExploreLinks } from "@/components/ExploreLinks";
 import { pageUrl } from "@/lib/site";
 import { useEffect, useMemo, useState } from "react";
 import { Calendar, ArrowRight, MapPin } from "lucide-react";
@@ -10,13 +11,13 @@ import { regions, getRegion, defaultRegionId, detectRegionId, peakMonths } from 
 export const Route = createFileRoute("/seasonal-calendar")({
   head: () => ({
     meta: [
-      { title: "Interactive Seasonal Calendar — Brassica" },
+      { title: "Interactive Seasonal Calendar - Brassica" },
       {
         name: "description",
         content:
           "Interactive month-by-month peak season chart for Brassicaceae vegetables, updating by growing region from Northern Temperate to Tropical Highlands.",
       },
-      { property: "og:title", content: "Interactive Seasonal Calendar — Brassica" },
+      { property: "og:title", content: "Interactive Seasonal Calendar - Brassica" },
       {
         property: "og:description",
         content:
@@ -176,7 +177,7 @@ function SeasonalCalendar() {
           <div className="mb-4 flex items-center gap-2">
             <Calendar className="h-5 w-5 text-primary" aria-hidden="true" />
             <h2 className="font-display text-xl font-semibold text-foreground">
-              Peak in {monthNames[activeMonth]} — {region.name}
+              Peak in {monthNames[activeMonth]}: {region.name}
             </h2>
           </div>
           {inSeason.length > 0 ? (
@@ -212,11 +213,31 @@ function SeasonalCalendar() {
             </div>
           ) : (
             <p className="text-muted-foreground">
-              No peak-season Brassicas this month — check storage varieties or preserved options.
+              No peak-season Brassicas this month; check storage varieties or preserved options.
             </p>
           )}
         </div>
       </section>
+
+      <ExploreLinks
+        items={[
+          {
+            to: "/growing-guide",
+            title: "Grow your own",
+            description: "Sowing, spacing and succession planting.",
+          },
+          {
+            to: "/recipes",
+            title: "Cook what is in season",
+            description: "Recipes linked to each vegetable.",
+          },
+          {
+            to: "/health-benefits",
+            title: "Why eat Brassicas",
+            description: "Nutrients and how to cook to keep them.",
+          },
+        ]}
+      />
     </div>
   );
 }
