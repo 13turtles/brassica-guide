@@ -1,0 +1,145 @@
+import { createFileRoute, Link } from "@tanstack/react-router";
+import { HeroSection } from "@/components/HeroSection";
+import { Leaf, ExternalLink } from "lucide-react";
+import { vegetables } from "@/data/vegetables";
+import { recipes } from "@/data/recipes";
+import { regions } from "@/data/regions";
+
+
+export const Route = createFileRoute("/about")({
+  head: () => ({
+    meta: [
+      { title: "About — Brassica" },
+      {
+        name: "description",
+        content:
+          "About Brassica: a global reference to 24 Brassicaceae vegetables — health benefits, regional seasonality, global varieties, recipes, and cultivation history.",
+      },
+      { property: "og:title", content: "About — Brassica" },
+      {
+        property: "og:description",
+        content:
+          "About Brassica: a global reference to 24 Brassicaceae vegetables — health benefits, regional seasonality, global varieties, recipes, and cultivation history.",
+      },
+      { property: "og:type", content: "website" },
+      { property: "og:url", content: "https://brassica-bites-guide.lovable.app/about" },
+      { name: "twitter:card", content: "summary_large_image" },
+    ],
+    links: [
+      { rel: "canonical", href: "https://brassica-bites-guide.lovable.app/about" },
+    ],
+  }),
+  component: About,
+});
+
+function About() {
+  return (
+    <div>
+      <HeroSection
+        title="About Brassica"
+        subtitle="A thoughtfully curated reference for one of the world's most nutritious, versatile, and historically significant plant families."
+      />
+
+      <section className="mx-auto max-w-3xl px-4 py-12 sm:px-6 lg:px-8">
+        <div className="space-y-8 text-muted-foreground">
+          <p className="leading-relaxed">
+            Brassica was created to make it easier to understand, cook, and grow
+            Brassicaceae vegetables. We focus on global varieties — not just the
+            ones common in Europe and North America — because this family has
+            been shaped by farmers and cooks across every continent.
+          </p>
+
+          <div className="rounded-2xl border border-border/60 bg-card p-6">
+            <div className="mb-4 inline-flex rounded-xl bg-sage/15 p-3">
+              <Leaf className="h-6 w-6 text-moss" aria-hidden="true" />
+            </div>
+            <h2 className="font-display text-xl font-semibold text-foreground">
+              What you'll find here
+            </h2>
+            <ul className="mt-4 space-y-3">
+              {[
+                `Detailed profiles for ${vegetables.length} Brassicaceae vegetables, from turnips and radishes to wasabi, romanesco and komatsuna`,
+                "A dedicated health benefits hub — practical benefits, nutrient deep-dives and cooking science",
+                `An interactive seasonal calendar covering ${regions.length} growing regions across both hemispheres`,
+                "Global variety guides and origin stories for every vegetable",
+                `${recipes.length} curated recipes with clear instructions and dietary tags`,
+                "Cultivation history and a practical growing guide",
+              ].map((item) => (
+                <li key={item} className="flex items-start gap-3 text-sm">
+                  <span className="mt-1.5 h-1.5 w-1.5 shrink-0 rounded-full bg-primary" />
+                  {item}
+                </li>
+              ))}
+            </ul>
+            <div className="mt-6 grid grid-cols-3 gap-3 border-t border-border/60 pt-5">
+              {[
+                { value: vegetables.length, label: "Vegetables" },
+                { value: recipes.length, label: "Recipes" },
+                { value: regions.length, label: "Regions" },
+              ].map((stat) => (
+                <div key={stat.label}>
+                  <div className="font-display text-2xl font-semibold text-foreground">
+                    {stat.value}
+                  </div>
+                  <div className="text-xs uppercase tracking-wide">
+                    {stat.label}
+                  </div>
+                </div>
+              ))}
+            </div>
+
+          </div>
+
+          <p className="leading-relaxed">
+            This site is for curious home cooks, gardeners, nutrition
+            enthusiasts, and anyone who has ever stood in front of a turnip and
+            wondered what to do with it. We aim to be accurate, practical, and
+            inspiring — without claiming medical authority.
+          </p>
+
+          <div className="rounded-2xl border border-border/60 bg-card p-6">
+            <h2 className="font-display text-xl font-semibold text-foreground">
+              A note on sources
+            </h2>
+            <p className="mt-2 text-sm leading-relaxed">
+              Nutritional and historical information is drawn from established
+              agricultural extension resources, peer-reviewed nutrition
+              literature, and botanical references. Recipes are developed or
+              adapted for home kitchens and may include substitutions for
+              dietary preferences.
+            </p>
+          </div>
+
+          <div className="flex flex-wrap gap-3">
+            <Link
+              to="/vegetables"
+              className="inline-flex items-center gap-2 rounded-xl bg-primary px-5 py-2.5 text-sm font-medium text-primary-foreground transition-colors hover:bg-primary/90"
+            >
+              Browse vegetables
+            </Link>
+            <Link
+              to="/recipes"
+              className="inline-flex items-center gap-2 rounded-xl border border-input bg-card px-5 py-2.5 text-sm font-medium text-foreground transition-colors hover:bg-accent"
+            >
+              Explore recipes
+              <ExternalLink className="h-4 w-4" aria-hidden="true" />
+            </Link>
+            <Link
+              to="/health-benefits"
+              className="inline-flex items-center gap-2 rounded-xl border border-input bg-card px-5 py-2.5 text-sm font-medium text-foreground transition-colors hover:bg-accent"
+            >
+              Health benefits
+            </Link>
+            <Link
+              to="/seasonal-calendar"
+              className="inline-flex items-center gap-2 rounded-xl border border-input bg-card px-5 py-2.5 text-sm font-medium text-foreground transition-colors hover:bg-accent"
+            >
+              Seasonal calendar
+            </Link>
+
+          </div>
+        </div>
+      </section>
+    </div>
+  );
+}
