@@ -2,6 +2,7 @@ import { createFileRoute, Link, notFound } from "@tanstack/react-router";
 import { pageUrl } from "@/lib/site";
 import { ArrowLeft, ShoppingBasket, Snowflake, Sprout } from "lucide-react";
 import { HeroSection } from "@/components/HeroSection";
+import { HealthDisclaimer } from "@/components/HealthDisclaimer";
 import { BenefitList } from "@/components/BenefitList";
 import { SeasonalityChart } from "@/components/SeasonalityChart";
 import { RecipeCard } from "@/components/RecipeCard";
@@ -171,6 +172,7 @@ function VegetableDetail() {
             </p>
           </div>
         </div>
+        <HealthDisclaimer className="mt-10" />
       </section>
 
       {relatedRecipes.length > 0 && (

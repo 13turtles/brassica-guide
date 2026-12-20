@@ -103,6 +103,20 @@ function About() {
             </p>
           </div>
 
+          <div className="rounded-2xl border border-border/60 bg-card p-6">
+            <h2 className="font-display text-xl font-semibold text-foreground">
+              Disclaimer &amp; credits
+            </h2>
+            <p className="mt-2 text-sm leading-relaxed">
+              Nothing here is medical advice. Photographs are used under the Pexels and Unsplash
+              licences — see the{" "}
+              <Link to="/credits" className="text-primary underline underline-offset-2">
+                full credits and disclaimer
+              </Link>
+              .
+            </p>
+          </div>
+
           <div className="flex flex-wrap gap-3">
             <Link
               to="/vegetables"
