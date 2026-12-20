@@ -1,4 +1,6 @@
 import { createFileRoute } from "@tanstack/react-router";
+import { LinkedText } from "@/lib/linkify";
+import { ExploreLinks } from "@/components/ExploreLinks";
 import { HeroSection } from "@/components/HeroSection";
 import { Globe, Scroll } from "lucide-react";
 import { pageUrl } from "@/lib/site";
@@ -6,13 +8,13 @@ import { pageUrl } from "@/lib/site";
 export const Route = createFileRoute("/history")({
   head: () => ({
     meta: [
-      { title: "Cultivation History — Brassica" },
+      { title: "Cultivation History - Brassica" },
       {
         name: "description",
         content:
           "The story of Brassicaceae vegetables from ancient wild mustards to global kitchen staples.",
       },
-      { property: "og:title", content: "Cultivation History — Brassica" },
+      { property: "og:title", content: "Cultivation History - Brassica" },
       {
         property: "og:description",
         content:
@@ -32,7 +34,7 @@ const timeline = [
     era: "Ancient origins",
     time: "~4,000 years ago",
     description:
-      "Wild mustard-like plants grow around the Mediterranean and Central Asia. Early farmers begin selecting for larger leaves, roots, and flower buds — the ancestors of cabbage, kale, turnips, and broccoli.",
+      "Wild mustard-like plants grow around the Mediterranean and Central Asia. Early farmers begin selecting for larger leaves, roots, and flower buds, the ancestors of cabbage, kale, turnips, and broccoli.",
   },
   {
     era: "Roman empire",
@@ -71,7 +73,7 @@ function History() {
     <div>
       <HeroSection
         title="A history written in gardens"
-        subtitle="From wild Mediterranean mustards to the global dinner table — how humans shaped the Brassicaceae family over thousands of years."
+        subtitle="From wild Mediterranean mustards to the global dinner table: how humans shaped the Brassicaceae family over thousands of years."
       />
 
       <section className="mx-auto max-w-4xl px-4 py-12 sm:px-6 lg:px-8">
@@ -101,7 +103,7 @@ function History() {
                   {event.era}
                 </h3>
                 <p className="mt-2 text-sm leading-relaxed text-muted-foreground">
-                  {event.description}
+                  <LinkedText text={event.description} />
                 </p>
               </div>
             </div>
@@ -120,11 +122,31 @@ function History() {
           <p className="mt-4 leading-relaxed text-muted-foreground">
             Brassicaceae is one of the most important plant families for human nutrition. Its
             members feed billions, adapt to nearly every climate, and carry deep cultural
-            significance — from Korean kimchi to Ethiopian stews, from Indian mooli to French navet.
+            significance: from Korean kimchi to Ethiopian stews, from Indian mooli to French navet.
             Understanding their history helps us appreciate their future on our plates.
           </p>
         </div>
       </section>
+
+      <ExploreLinks
+        items={[
+          {
+            to: "/vegetables",
+            title: "Meet the vegetables",
+            description: "24 profiles, from everyday cabbage to wasabi.",
+          },
+          {
+            to: "/growing-guide",
+            title: "Grow your own",
+            description: "Soil, spacing and pests for every Brassica.",
+          },
+          {
+            to: "/recipes",
+            title: "Cook the history",
+            description: "Global dishes built on these vegetables.",
+          },
+        ]}
+      />
     </div>
   );
 }

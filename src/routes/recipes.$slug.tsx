@@ -1,4 +1,6 @@
 import { createFileRoute, Link, notFound } from "@tanstack/react-router";
+import { LinkedText } from "@/lib/linkify";
+import { ExploreLinks } from "@/components/ExploreLinks";
 import { ArrowLeft, Clock, ChefHat, Users, Leaf } from "lucide-react";
 import { getRecipeBySlug, recipes } from "@/data/recipes";
 import { getVegetableBySlug, getVegetablesBySlugs } from "@/data/vegetables";
@@ -19,14 +21,14 @@ export const Route = createFileRoute("/recipes/$slug")({
     return {
       meta: recipe
         ? [
-            { title: `${recipe.title} — Brassica` },
+            { title: `${recipe.title} - Brassica` },
             {
               name: "description",
               content: recipe.description,
             },
             {
               property: "og:title",
-              content: `${recipe.title} — Brassica`,
+              content: `${recipe.title} - Brassica`,
             },
             {
               property: "og:description",
@@ -36,7 +38,7 @@ export const Route = createFileRoute("/recipes/$slug")({
             { property: "og:url", content: url },
             { name: "twitter:card", content: "summary_large_image" },
           ]
-        : [{ title: "Not found — Brassica" }, { name: "robots", content: "noindex" }],
+        : [{ title: "Not found - Brassica" }, { name: "robots", content: "noindex" }],
       links: recipe ? [{ rel: "canonical", href: url }] : [],
     };
   },
@@ -79,7 +81,7 @@ function RecipeDetail() {
                 {recipe.title}
               </h1>
               <p className="mt-4 text-lg leading-relaxed text-muted-foreground">
-                {recipe.description}
+                <LinkedText text={recipe.description} />
               </p>
               <div className="mt-6 flex flex-wrap gap-3 text-sm">
                 <span className="inline-flex items-center gap-1.5 rounded-full bg-muted px-3 py-1.5 font-medium text-foreground">
@@ -146,7 +148,7 @@ function RecipeDetail() {
                 <ul className="space-y-2">
                   {recipe.tips.map((tip, index) => (
                     <li key={index} className="text-sm text-muted-foreground">
-                      {tip}
+                      <LinkedText text={tip} />
                     </li>
                   ))}
                 </ul>
@@ -246,6 +248,26 @@ function RecipeDetail() {
           </div>
         </section>
       )}
+
+      <ExploreLinks
+        items={[
+          {
+            to: "/seasonal-calendar",
+            title: "What's in season for you?",
+            description: "Cook with vegetables at their peak where you live.",
+          },
+          {
+            to: "/health-benefits",
+            title: "Cooking for nutrition",
+            description: "Preparation tips that keep vitamins and glucosinolates.",
+          },
+          {
+            to: "/vegetables",
+            title: "Browse all vegetables",
+            description: "Profiles, varieties, buying and storage tips.",
+          },
+        ]}
+      />
     </div>
   );
 }

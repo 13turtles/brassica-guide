@@ -20,7 +20,7 @@ const errors = [];
 const fail = (page, msg) => errors.push(`${page}: ${msg}`);
 
 if (!existsSync(DIST)) {
-  console.error(`Missing ${DIST} — run \`npm run build\` first.`);
+  console.error(`Missing ${DIST}; run \`npm run build\` first.`);
   process.exit(1);
 }
 

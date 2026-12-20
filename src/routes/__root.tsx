@@ -82,14 +82,14 @@ export const Route = createRootRouteWithContext<{ queryClient: QueryClient }>()(
     meta: [
       { charSet: "utf-8" },
       { name: "viewport", content: "width=device-width, initial-scale=1" },
-      { title: "Brassica — The Brassicaceae Vegetable Guide" },
+      { title: "Brassica: The Brassicaceae Vegetable Guide" },
       {
         name: "description",
         content:
           "Explore Brassicaceae vegetables from around the world: benefits, seasonal availability, recipes, and cultivation history for turnips, radishes, broccoli, kale, and more.",
       },
       { name: "author", content: "Brassica" },
-      { property: "og:title", content: "Brassica — The Brassicaceae Vegetable Guide" },
+      { property: "og:title", content: "Brassica: The Brassicaceae Vegetable Guide" },
       {
         property: "og:description",
         content:
@@ -97,7 +97,7 @@ export const Route = createRootRouteWithContext<{ queryClient: QueryClient }>()(
       },
       { property: "og:type", content: "website" },
       { name: "twitter:card", content: "summary_large_image" },
-      { name: "twitter:title", content: "Brassica — The Brassicaceae Vegetable Guide" },
+      { name: "twitter:title", content: "Brassica: The Brassicaceae Vegetable Guide" },
       {
         name: "twitter:description",
         content:

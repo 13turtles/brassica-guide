@@ -50,7 +50,7 @@ export const regions: Region[] = [
     hemisphere: "northern",
     shift: 1,
     blurb:
-      "India, Pakistan, southern China, Vietnam, Thailand — the cool dry season is peak Brassica time.",
+      "India, Pakistan, southern China, Vietnam, Thailand: the cool dry season is peak Brassica time.",
     timezonePrefixes: [
       "Asia/Kolkata",
       "Asia/Karachi",
@@ -81,7 +81,7 @@ export const regions: Region[] = [
     hemisphere: "northern",
     shift: 0,
     blurb:
-      "Kenya, Ethiopia, Andes, Indonesian highlands — cool elevation gives near year-round supply.",
+      "Kenya, Ethiopia, Andes, Indonesian highlands: cool elevation gives near year-round supply.",
     timezonePrefixes: [
       "Africa/Nairobi",
       "Africa/Addis_Ababa",

@@ -1,4 +1,4 @@
-# Brassica — The Brassicaceae Vegetable Guide
+# Brassica: The Brassicaceae Vegetable Guide
 
 A free, ad-free reference guide to the cabbage family: 24 vegetables from turnips and radishes to
 kale, kohlrabi and wasabi, with health notes, regional seasonality, recipes, growing tips and
@@ -8,10 +8,10 @@ cultivation history.
 
 ## What's on the site
 
-- **Vegetables** — profiles with taste, varieties, buying and storage tips, and history
-- **Seasonal calendar** — what's at its peak, month by month, for five climate regions
-- **Recipes** — dishes from around the world, linked to the vegetables they use
-- **Health benefits** — nutrients, preparation tips and an FAQ (general information, not medical advice)
+- **Vegetables**: profiles with taste, varieties, buying and storage tips, and history
+- **Seasonal calendar**: what's at its peak, month by month, for five climate regions
+- **Recipes**: dishes from around the world, linked to the vegetables they use
+- **Health benefits**: nutrients, preparation tips and an FAQ (general information, not medical advice)
 - **Growing guide** and **history** of Brassica cultivation
 - Light and dark mode, keyboard-friendly navigation, no tracking or cookies
 
@@ -60,7 +60,7 @@ src/
   routes/       one file per page (file-based routing); the sitemap is generated here too
   components/   shared UI: header, footer, cards, charts, disclaimer, theme toggle
   data/         all content: vegetables, recipes, regions, health text, image credits
-  assets/       images (WebP) — imported by the data files
+  assets/       images (WebP), imported by the data files
   lib/site.ts   base path and absolute URLs
 scripts/        smoke-test.mjs
 ```

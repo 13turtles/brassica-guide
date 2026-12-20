@@ -10,7 +10,7 @@ export function HealthDisclaimer({ className = "" }: { className?: string }) {
       <p>
         <strong className="font-medium text-foreground">Not medical advice.</strong> This site is
         for general information only. It does not replace advice from a doctor or registered
-        dietitian — especially if you have a thyroid condition, take blood thinners, or have food
+        dietitian, especially if you have a thyroid condition, take blood thinners, or have food
         allergies.
       </p>
     </aside>

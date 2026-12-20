@@ -1,6 +1,7 @@
 import { createFileRoute, Link } from "@tanstack/react-router";
 import { ArrowRight, Leaf, Calendar, BookOpen, HeartPulse } from "lucide-react";
 import { HeroSection } from "@/components/HeroSection";
+import { HeroMosaic } from "@/components/HeroMosaic";
 import { VegetableCard } from "@/components/VegetableCard";
 import { RecipeCard } from "@/components/RecipeCard";
 import { vegetables } from "@/data/vegetables";
@@ -11,7 +12,7 @@ import { pageUrl } from "@/lib/site";
 export const Route = createFileRoute("/")({
   head: () => ({
     meta: [
-      { title: "Brassica — The Brassicaceae Vegetable Guide" },
+      { title: "Brassica: The Brassicaceae Vegetable Guide" },
       {
         name: "description",
         content:
@@ -19,7 +20,7 @@ export const Route = createFileRoute("/")({
       },
       {
         property: "og:title",
-        content: "Brassica — The Brassicaceae Vegetable Guide",
+        content: "Brassica: The Brassicaceae Vegetable Guide",
       },
       {
         property: "og:description",
@@ -42,8 +43,9 @@ function Index() {
   return (
     <div>
       <HeroSection
+        background={<HeroMosaic />}
         title="Discover the world of Brassicaceae"
-        subtitle="From Japanese kabu turnips to Ethiopian radishes — explore health benefits, seasonal availability, global recipes, and the cultivation history of nature's most flavorful vegetable family."
+        subtitle="From Japanese kabu turnips to Ethiopian radishes: explore health benefits, seasonal availability, global recipes, and the cultivation history of nature's most flavorful vegetable family."
       >
         <div className="flex flex-wrap justify-center gap-3">
           <Link
@@ -113,7 +115,7 @@ function Index() {
                 The most nutrient-dense family on the plate
               </h2>
               <p className="mt-4 leading-relaxed text-muted-foreground">
-                Fibre, vitamin C, vitamin K and the sulphur compounds unique to this family — plus
+                Fibre, vitamin C, vitamin K and the sulphur compounds unique to this family, plus
                 the cooking choices that decide how much of it actually reaches you.
               </p>
               <Link
