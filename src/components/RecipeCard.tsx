@@ -18,6 +18,7 @@ export function RecipeCard({ recipe }: RecipeCardProps) {
           src={recipe.image}
           alt={recipe.title}
           loading="lazy"
+          decoding="async"
           className="h-full w-full object-cover transition-transform duration-500 group-hover:scale-105"
         />
       </div>

@@ -1,13 +1,13 @@
 import type { Recipe } from "./recipes";
-import kohlrabiSlawImg from "@/assets/recipe-kohlrabi-slaw.jpg";
-import roastedRomanescoImg from "@/assets/recipe-roasted-romanesco.jpg";
-import braisedCollardsImg from "@/assets/recipe-braised-collards.jpg";
-import rutabagaMashImg from "@/assets/recipe-rutabaga-mash.jpg";
-import wasabiSobaImg from "@/assets/recipe-wasabi-soba.jpg";
-import tatsoiSaladImg from "@/assets/recipe-tatsoi-salad.jpg";
-import kaiLanImg from "@/assets/recipe-kai-lan.jpg";
-import choySumImg from "@/assets/recipe-choy-sum.jpg";
-import komatsunaImg from "@/assets/recipe-komatsuna-ohitashi.jpg";
+import kohlrabiSlawImg from "@/assets/recipe-kohlrabi-slaw.webp";
+import roastedRomanescoImg from "@/assets/recipe-roasted-romanesco.webp";
+import braisedCollardsImg from "@/assets/recipe-braised-collards.webp";
+import rutabagaMashImg from "@/assets/recipe-rutabaga-mash.webp";
+import wasabiSobaImg from "@/assets/recipe-wasabi-soba.webp";
+import tatsoiSaladImg from "@/assets/recipe-tatsoi-salad.webp";
+import kaiLanImg from "@/assets/recipe-kai-lan.webp";
+import choySumImg from "@/assets/recipe-choy-sum.webp";
+import komatsunaImg from "@/assets/recipe-komatsuna-ohitashi.webp";
 
 export const additionalRecipes: Recipe[] = [
   {

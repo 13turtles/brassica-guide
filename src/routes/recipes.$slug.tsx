@@ -106,8 +106,14 @@ function RecipeDetail() {
                 ))}
               </div>
             </div>
-            <div className="overflow-hidden rounded-3xl border border-border/60 shadow-sm">
-              <img src={recipe.image} alt={recipe.title} className="h-full w-full object-cover" />
+            <div className="aspect-[4/3] overflow-hidden rounded-3xl border border-border/60 shadow-sm">
+              <img
+                src={recipe.image}
+                alt={recipe.title}
+                fetchPriority="high"
+                decoding="async"
+                className="h-full w-full object-cover"
+              />
             </div>
           </div>
         </div>
@@ -186,6 +192,8 @@ function RecipeDetail() {
                   <img
                     src={vegetable.image}
                     alt={vegetable.name}
+                    loading="lazy"
+                    decoding="async"
                     className="h-16 w-16 rounded-xl object-cover"
                   />
                   <div>
@@ -221,6 +229,7 @@ function RecipeDetail() {
                     src={r.image}
                     alt={r.title}
                     loading="lazy"
+                    decoding="async"
                     className="h-full w-full object-cover transition-transform duration-500 group-hover:scale-105"
                   />
                 </div>

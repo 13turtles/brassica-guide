@@ -50,12 +50,24 @@ const STORAGE_KEY = "brassica-region";
 
 function SeasonalCalendar() {
   const [regionId, setRegionId] = useState<string>(defaultRegionId);
-  const currentMonth = new Date().getMonth();
-  const [activeMonth, setActiveMonth] = useState<number>(currentMonth);
+  // Prerendered HTML has no user locale/date, so start from stable defaults and fill in the
+  // visitor's region and current month after hydration (avoids a hydration mismatch).
+  const [activeMonth, setActiveMonth] = useState<number>(0);
+  const [currentMonth, setCurrentMonth] = useState<number>(-1); // -1: unknown until hydrated
 
   useEffect(() => {
-    const saved = typeof window !== "undefined" ? window.localStorage.getItem(STORAGE_KEY) : null;
+    let saved: string | null = null;
+    try {
+      saved = window.localStorage.getItem(STORAGE_KEY);
+    } catch {
+      /* storage unavailable (private mode) */
+    }
+    /* eslint-disable react-hooks/set-state-in-effect -- intentional post-hydration sync */
     setRegionId(saved && regions.some((r) => r.id === saved) ? saved : detectRegionId());
+    const month = new Date().getMonth();
+    setActiveMonth(month);
+    setCurrentMonth(month);
+    /* eslint-enable react-hooks/set-state-in-effect */
   }, []);
 
   const region = getRegion(regionId);
@@ -180,6 +192,7 @@ function SeasonalCalendar() {
                     src={vegetable.image}
                     alt={vegetable.name}
                     loading="lazy"
+                    decoding="async"
                     className="h-14 w-14 rounded-lg object-cover"
                   />
                   <div className="flex-1">

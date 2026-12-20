@@ -1,18 +1,18 @@
 import { additionalVegetables } from "./vegetables-extra";
-import daikonImage from "@/assets/veg-daikon.jpg";
-import napaCabbageImage from "@/assets/veg-napa-cabbage.jpg";
-import vegTurnipsPhoto from "@/assets/photos/veg-turnips.jpg";
-import vegRadishesPhoto from "@/assets/photos/veg-radishes.jpg";
-import vegBroccoliPhoto from "@/assets/photos/veg-broccoli.jpg";
-import vegBrusselsSproutsPhoto from "@/assets/photos/veg-brussels-sprouts.jpg";
-import vegCabbagePhoto from "@/assets/photos/veg-cabbage.jpg";
-import vegCauliflowerPhoto from "@/assets/photos/veg-cauliflower.jpg";
-import vegKalePhoto from "@/assets/photos/veg-kale.jpg";
-import vegArugulaPhoto from "@/assets/photos/veg-arugula.jpg";
-import vegBokChoyPhoto from "@/assets/photos/veg-bok-choy.jpg";
-import vegHorseradishPhoto from "@/assets/photos/veg-horseradish.jpg";
-import vegWatercressPhoto from "@/assets/photos/veg-watercress.jpg";
-import vegMustardGreensPhoto from "@/assets/photos/veg-mustard-greens.jpg";
+import daikonImage from "@/assets/veg-daikon.webp";
+import napaCabbageImage from "@/assets/veg-napa-cabbage.webp";
+import vegTurnipsPhoto from "@/assets/photos/veg-turnips.webp";
+import vegRadishesPhoto from "@/assets/photos/veg-radishes.webp";
+import vegBroccoliPhoto from "@/assets/photos/veg-broccoli.webp";
+import vegBrusselsSproutsPhoto from "@/assets/photos/veg-brussels-sprouts.webp";
+import vegCabbagePhoto from "@/assets/photos/veg-cabbage.webp";
+import vegCauliflowerPhoto from "@/assets/photos/veg-cauliflower.webp";
+import vegKalePhoto from "@/assets/photos/veg-kale.webp";
+import vegArugulaPhoto from "@/assets/photos/veg-arugula.webp";
+import vegBokChoyPhoto from "@/assets/photos/veg-bok-choy.webp";
+import vegHorseradishPhoto from "@/assets/photos/veg-horseradish.webp";
+import vegWatercressPhoto from "@/assets/photos/veg-watercress.webp";
+import vegMustardGreensPhoto from "@/assets/photos/veg-mustard-greens.webp";
 
 export interface GlobalVariety {
   name: string;
