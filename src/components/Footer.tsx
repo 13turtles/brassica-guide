@@ -1,3 +1,4 @@
+import { Link } from "@tanstack/react-router";
 import { Leaf, Heart } from "lucide-react";
 
 export function Footer() {
@@ -21,6 +22,13 @@ export function Footer() {
             curious cooks & gardeners · {currentYear}
           </p>
         </div>
+
+        <p className="mt-8 border-t border-border/60 pt-6 text-center text-xs text-muted-foreground">
+          General information only — not medical advice.{" "}
+          <Link to="/credits" className="underline underline-offset-2 hover:text-foreground">
+            Credits &amp; disclaimer
+          </Link>
+        </p>
       </div>
     </footer>
   );

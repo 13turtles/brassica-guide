@@ -12,6 +12,7 @@ import {
   HelpCircle,
 } from "lucide-react";
 import { HeroSection } from "@/components/HeroSection";
+import { HealthDisclaimer } from "@/components/HealthDisclaimer";
 import { practicalBenefits, nutrientProfiles, preparationNotes, healthFaqs } from "@/data/health";
 import { getVegetableBySlug } from "@/data/vegetables";
 
@@ -149,6 +150,10 @@ function HealthBenefitsPage() {
         title="Why eat Brassicas"
         subtitle="No other vegetable family packs this combination of fibre, vitamin C, vitamin K and sulphur compounds. Here is what that actually does for you — and how to cook so it survives the pan."
       />
+
+      <div className="mx-auto max-w-7xl px-4 pt-10 sm:px-6 lg:px-8">
+        <HealthDisclaimer />
+      </div>
 
       <section className="mx-auto max-w-7xl px-4 py-16 sm:px-6 lg:px-8">
         <h2 className="font-display text-3xl font-semibold text-foreground">
