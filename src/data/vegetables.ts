@@ -67,7 +67,7 @@ const coreVegetables: Vegetable[] = [
       {
         title: "Rich in glucosinolates",
         description:
-          "Turnips contain sulfur-containing compounds that may support the body's natural detoxification pathways.",
+          "Turnips contain sulfur-containing glucosinolates that may support the body's own detoxification enzymes.",
       },
       {
         title: "Good source of vitamin C",
@@ -218,7 +218,7 @@ const coreVegetables: Vegetable[] = [
     family: "Brassicaceae",
     origin: "Mediterranean",
     description:
-      "Tree-like florets packed with fiber, vitamins, and cancer-fighting compounds. Broccoli is one of the most widely studied and consumed Brassicas.",
+      "Tree-like florets packed with fiber, vitamins, and glucosinolates, the precursors of sulforaphane. Broccoli is one of the most widely studied and consumed Brassicas.",
     taste: "Mildly earthy and slightly bitter when raw; nutty and sweet when roasted",
     texture: "Firm and crisp when raw; tender when steamed or roasted",
     image: vegBroccoliPhoto,
@@ -292,7 +292,7 @@ const coreVegetables: Vegetable[] = [
       {
         title: "Glucosinolate content",
         description:
-          "Brussels sprouts are among the top sources of glucosinolates, which may support detoxification.",
+          "Brussels sprouts are among the top sources of glucosinolates, which may support the body's own detoxification enzymes.",
       },
       {
         title: "Vitamin C & K",
@@ -876,7 +876,7 @@ const coreVegetables: Vegetable[] = [
       {
         title: "Glucosinolate source",
         description:
-          "Like other radishes it carries sulphur compounds that support the body's own detoxification enzymes.",
+          "Like other radishes it carries sulphur compounds that may support the body's own detoxification enzymes.",
       },
     ],
     seasonality: {

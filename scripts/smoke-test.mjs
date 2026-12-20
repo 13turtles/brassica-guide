@@ -84,6 +84,18 @@ for (const file of pages) {
   if (!/<main[\s>]/.test(html)) fail(name, "missing <main> landmark");
   if (!/id="main"/.test(html) || !/href="#main"/.test(html))
     fail(name, "missing skip-to-content link");
+  for (const ld of html.matchAll(
+    /<script type="application\/ld\+json"[^>]*>([\s\S]*?)<\/script>/g,
+  )) {
+    try {
+      const json = ld[1].replace(/&quot;/g, '"');
+      for (const m of json.matchAll(/"(?:url|item)":\s*"([^"]*)"/g)) {
+        if (!/^https?:\/\//.test(m[1])) fail(name, `structured data has non-absolute URL: ${m[1]}`);
+      }
+    } catch {
+      fail(name, "unreadable JSON-LD");
+    }
+  }
   if (/lovable/i.test(html)) fail(name, "contains leftover 'lovable' reference");
 
   for (const img of html.match(/<img\b[^>]*>/g) ?? []) {

@@ -64,7 +64,9 @@ function Credits() {
             >
               Unsplash
             </a>{" "}
-            licences. Thank you to the photographers.
+            licences. Thank you to the photographers. Images labelled "AI-generated illustration"
+            were created with an AI image model: they illustrate the produce but are not photographs
+            of it.
           </p>
           <ul className="mt-6 divide-y divide-border/60 rounded-2xl border border-border/60 bg-card">
             {imageCredits.map((c) => (
@@ -74,8 +76,8 @@ function Credits() {
               >
                 <span className="font-medium text-foreground">{c.subject}</span>
                 <span className="text-muted-foreground">
-                  {c.photographer ?? "Photographer to be added"}
-                  {" · "}
+                  {c.ai ? null : (c.photographer ?? "Photographer to be added")}
+                  {c.ai ? null : " · "}
                   {c.source && c.url ? (
                     <a className="underline underline-offset-2 hover:text-foreground" href={c.url}>
                       {c.source}
