@@ -1,8 +1,9 @@
 /**
  * Image credits shown on /credits.
  *
- * TODO: fill in `photographer` for every entry (and `source` for the local images).
- * Entries with a null photographer render as "to be added".
+ * TODO: fill in `photographer` (and a real `url` for Unsplash) for the stock photos.
+ * See docs/image-credits-checklist.md. Stock entries with a null photographer render as "to be added".
+ * `ai: true` entries are AI-generated illustrations (embedded IPTC marker on the originals).
  */
 export interface ImageCredit {
   /** File name in src/assets (without extension). */
@@ -14,6 +15,8 @@ export interface ImageCredit {
   source: string | null;
   /** Link to the original image page, when known. */
   url: string | null;
+  /** True for AI-generated illustrations: no photographer, shown with an AI label. */
+  ai?: boolean;
 }
 
 export const imageCredits: ImageCredit[] = [
@@ -161,87 +164,168 @@ export const imageCredits: ImageCredit[] = [
     file: "recipe-braised-collards",
     subject: "Braised collards (recipe)",
     photographer: null,
-    source: null,
+    source: "AI-generated illustration",
     url: null,
+    ai: true,
   },
   {
     file: "recipe-choy-sum",
     subject: "Choy sum (recipe)",
     photographer: null,
-    source: null,
+    source: "AI-generated illustration",
     url: null,
+    ai: true,
   },
   {
     file: "recipe-kai-lan",
     subject: "Kai lan (recipe)",
     photographer: null,
-    source: null,
+    source: "AI-generated illustration",
     url: null,
+    ai: true,
   },
   {
     file: "recipe-kohlrabi-slaw",
     subject: "Kohlrabi slaw (recipe)",
     photographer: null,
-    source: null,
+    source: "AI-generated illustration",
     url: null,
+    ai: true,
   },
   {
     file: "recipe-komatsuna-ohitashi",
     subject: "Komatsuna ohitashi (recipe)",
     photographer: null,
-    source: null,
+    source: "AI-generated illustration",
     url: null,
+    ai: true,
   },
   {
     file: "recipe-roasted-romanesco",
     subject: "Roasted romanesco (recipe)",
     photographer: null,
-    source: null,
+    source: "AI-generated illustration",
     url: null,
+    ai: true,
   },
   {
     file: "recipe-rutabaga-mash",
     subject: "Rutabaga mash (recipe)",
     photographer: null,
-    source: null,
+    source: "AI-generated illustration",
     url: null,
+    ai: true,
   },
   {
     file: "recipe-tatsoi-salad",
     subject: "Tatsoi salad (recipe)",
     photographer: null,
-    source: null,
+    source: "AI-generated illustration",
     url: null,
+    ai: true,
   },
   {
     file: "recipe-wasabi-soba",
     subject: "Wasabi soba (recipe)",
     photographer: null,
-    source: null,
+    source: "AI-generated illustration",
     url: null,
+    ai: true,
   },
-  { file: "veg-choy-sum", subject: "Choy sum", photographer: null, source: null, url: null },
+  {
+    file: "veg-choy-sum",
+    subject: "Choy sum",
+    photographer: null,
+    source: "AI-generated illustration",
+    url: null,
+    ai: true,
+  },
   {
     file: "veg-collard-greens",
     subject: "Collard greens",
     photographer: null,
-    source: null,
+    source: "AI-generated illustration",
     url: null,
+    ai: true,
   },
-  { file: "veg-daikon", subject: "Daikon", photographer: null, source: null, url: null },
-  { file: "veg-kai-lan", subject: "Kai lan", photographer: null, source: null, url: null },
-  { file: "veg-kohlrabi", subject: "Kohlrabi", photographer: null, source: null, url: null },
-  { file: "veg-komatsuna", subject: "Komatsuna", photographer: null, source: null, url: null },
-  { file: "veg-mizuna", subject: "Mizuna", photographer: null, source: null, url: null },
+  {
+    file: "veg-daikon",
+    subject: "Daikon",
+    photographer: null,
+    source: "AI-generated illustration",
+    url: null,
+    ai: true,
+  },
+  {
+    file: "veg-kai-lan",
+    subject: "Kai lan",
+    photographer: null,
+    source: "AI-generated illustration",
+    url: null,
+    ai: true,
+  },
+  {
+    file: "veg-kohlrabi",
+    subject: "Kohlrabi",
+    photographer: null,
+    source: "AI-generated illustration",
+    url: null,
+    ai: true,
+  },
+  {
+    file: "veg-komatsuna",
+    subject: "Komatsuna",
+    photographer: null,
+    source: "AI-generated illustration",
+    url: null,
+    ai: true,
+  },
+  {
+    file: "veg-mizuna",
+    subject: "Mizuna",
+    photographer: null,
+    source: "AI-generated illustration",
+    url: null,
+    ai: true,
+  },
   {
     file: "veg-napa-cabbage",
     subject: "Napa cabbage",
     photographer: null,
-    source: null,
+    source: "AI-generated illustration",
     url: null,
+    ai: true,
   },
-  { file: "veg-romanesco", subject: "Romanesco", photographer: null, source: null, url: null },
-  { file: "veg-rutabaga", subject: "Rutabaga", photographer: null, source: null, url: null },
-  { file: "veg-tatsoi", subject: "Tatsoi", photographer: null, source: null, url: null },
-  { file: "veg-wasabi", subject: "Wasabi", photographer: null, source: null, url: null },
+  {
+    file: "veg-romanesco",
+    subject: "Romanesco",
+    photographer: null,
+    source: "AI-generated illustration",
+    url: null,
+    ai: true,
+  },
+  {
+    file: "veg-rutabaga",
+    subject: "Rutabaga",
+    photographer: null,
+    source: "AI-generated illustration",
+    url: null,
+    ai: true,
+  },
+  {
+    file: "veg-tatsoi",
+    subject: "Tatsoi",
+    photographer: null,
+    source: "AI-generated illustration",
+    url: null,
+    ai: true,
+  },
+  {
+    file: "veg-wasabi",
+    subject: "Wasabi",
+    photographer: null,
+    source: "AI-generated illustration",
+    url: null,
+    ai: true,
+  },
 ];

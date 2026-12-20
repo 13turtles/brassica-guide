@@ -31,7 +31,7 @@ export const additionalVegetables: Vegetable[] = [
       {
         title: "High fibre, low calorie",
         description:
-          "Around 5 g of fibre per bulb feeds gut bacteria while keeping the dish light.",
+          "Around 5 g of fibre per cup of sliced kohlrabi feeds gut bacteria while keeping the dish light.",
       },
       {
         title: "Potassium for blood pressure",

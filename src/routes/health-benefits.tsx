@@ -24,21 +24,13 @@ const PAGE_DESCRIPTION =
 
 const medicalWebPageSchema = {
   "@context": "https://schema.org",
-  "@type": "MedicalWebPage",
+  "@type": "WebPage",
   name: "Health Benefits of Brassica Vegetables",
   headline: "Health Benefits of Brassica Vegetables",
   description: PAGE_DESCRIPTION,
-  url: "/health-benefits",
+  url: pageUrl("/health-benefits"),
   inLanguage: "en",
   audience: { "@type": "Audience", audienceType: "General public" },
-  medicalAudience: {
-    "@type": "MedicalAudience",
-    audienceType: "Patient",
-  },
-  specialty: {
-    "@type": "MedicalSpecialty",
-    name: "Diet, nutrition and preventive health",
-  },
   about: nutrientProfiles.map((nutrient) => ({
     "@type": "Substance",
     name: nutrient.name,
@@ -52,11 +44,10 @@ const medicalWebPageSchema = {
       description: benefit.summary,
     })),
   },
-  lastReviewed: "2026-07-28",
   isPartOf: {
     "@type": "WebSite",
     name: "Brassica",
-    url: "/",
+    url: pageUrl("/"),
   },
 };
 
@@ -77,12 +68,12 @@ const breadcrumbSchema = {
   "@context": "https://schema.org",
   "@type": "BreadcrumbList",
   itemListElement: [
-    { "@type": "ListItem", position: 1, name: "Home", item: "/" },
+    { "@type": "ListItem", position: 1, name: "Home", item: pageUrl("/") },
     {
       "@type": "ListItem",
       position: 2,
       name: "Health benefits",
-      item: "/health-benefits",
+      item: pageUrl("/health-benefits"),
     },
   ],
 };

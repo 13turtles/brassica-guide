@@ -23,31 +23,31 @@ export const practicalBenefits: PracticalBenefit[] = [
     leadVegetables: ["brussels-sprouts", "broccoli", "kale"],
   },
   {
-    title: "Strengthens immune defence",
+    title: "Supports immune function",
     summary: "Exceptional vitamin C density, retained best with short cooking times.",
     detail:
-      "Brassicas rival citrus for vitamin C per gram, and pair it with vitamin A precursors and folate. Vitamin C is water-soluble and heat-sensitive, so steaming, stir-frying, or eating raw preserves far more than boiling — if you do boil, keep the cooking liquid for a soup base.",
+      "Broccoli, kale and Brussels sprouts match or beat oranges for vitamin C per gram, and Brassicas pair it with vitamin A precursors and folate. Vitamin C is water-soluble and heat-sensitive, so steaming, stir-frying, or eating raw preserves far more than boiling — if you do boil, keep the cooking liquid for a soup base.",
     leadVegetables: ["broccoli", "kale", "cabbage"],
   },
   {
-    title: "Looks after the heart",
+    title: "Supports heart health",
     summary: "Fibre, potassium and plant sterols work together on cholesterol and blood pressure.",
     detail:
       "Soluble fibre binds bile acids in the gut, prompting the liver to draw on circulating cholesterol to replace them. Potassium helps counterbalance dietary sodium. Steamed Brassicas bind bile acids more effectively than raw ones, so a lightly steamed side dish is the practical choice here.",
     leadVegetables: ["broccoli", "kale", "mustard-greens"],
   },
   {
-    title: "Builds bone strength",
+    title: "Supports bone health",
     summary: "One of the richest everyday plant sources of vitamin K1 and usable calcium.",
     detail:
-      "Vitamin K1 activates osteocalcin, the protein that binds calcium into the bone matrix. Unusually for plants, the calcium in Brassicas is low in oxalate and therefore well absorbed — considerably better than from spinach. Serve with a little fat, as K1 is fat-soluble.",
+      "Vitamin K1 activates osteocalcin, the protein that binds calcium into the bone matrix. Unusually for plants, the calcium in low-oxalate Brassicas such as kale, bok choy and broccoli is well absorbed — considerably better than from spinach. Serve with a little fat, as K1 is fat-soluble.",
     leadVegetables: ["kale", "bok-choy", "cabbage"],
   },
   {
-    title: "Calms inflammation",
+    title: "May help moderate inflammation",
     summary: "Sulphur compounds and flavonoids moderate everyday inflammatory load.",
     detail:
-      "Glucosinolate breakdown products, along with kaempferol and quercetin, influence the signalling pathways behind low-grade chronic inflammation. Regular modest servings across the week matter more than any single large one.",
+      "Glucosinolate breakdown products, along with kaempferol and quercetin, influence the signalling pathways behind low-grade chronic inflammation in laboratory and animal studies; human evidence is still developing. Regular modest servings across the week matter more than any single large one.",
     leadVegetables: ["broccoli", "watercress", "arugula"],
   },
   {
@@ -69,13 +69,13 @@ export const nutrientProfiles: NutrientProfile[] = [
       "Isothiocyanates activate the body's Nrf2 pathway, which upregulates its own antioxidant and phase-II detoxification enzymes. This is the mechanism behind most Brassica research.",
     leadVegetables: ["broccoli", "brussels-sprouts", "watercress"],
     boostTip:
-      "Chop and then wait 40 minutes before cooking. Myrosinase is destroyed by heat, but the sulforaphane it has already produced is not. Adding raw mustard seed or a few rocket leaves to a cooked dish restores the enzyme.",
+      "Chop and then wait 40 minutes before cooking. Myrosinase is destroyed by heat, but much of the sulforaphane it has already produced survives light cooking. Adding raw mustard seed or a few rocket leaves to a cooked dish restores the enzyme.",
   },
   {
     name: "Vitamin C",
     alias: "Ascorbic acid",
     whatItIs:
-      "A water-soluble antioxidant vitamin, present in Brassicas at 40–120 mg per 100 g depending on species and freshness.",
+      "A water-soluble antioxidant vitamin, present in Brassicas at roughly 35–120 mg per 100 g depending on species and freshness (cabbage at the low end, kale and broccoli higher).",
     whyItMatters:
       "Required for collagen synthesis, immune cell function, and the absorption of non-haem iron from the same meal.",
     leadVegetables: ["kale", "broccoli", "cabbage"],
@@ -173,7 +173,7 @@ export const healthFaqs: HealthFaq[] = [
   {
     question: "How much Brassica should I eat each week?",
     answer:
-      "Most population studies associate benefits with roughly three to five servings of cruciferous vegetables per week, where a serving is about 80 grams cooked or a generous handful raw. Daily intake is fine for most people, and spreading it across different species is more useful than a single large portion.",
+      "Observational studies often associate roughly three to five servings of cruciferous vegetables per week with better health outcomes, though such studies show association, not proof of cause. A serving is about 80 grams cooked or a generous handful raw. Daily intake is fine for most people, and spreading it across different species is more useful than a single large portion.",
   },
   {
     question: "Do cruciferous vegetables affect the thyroid?",
@@ -183,7 +183,7 @@ export const healthFaqs: HealthFaq[] = [
   {
     question: "Why do Brassicas cause bloating, and can I avoid it?",
     answer:
-      "They are rich in raffinose, a fibre humans cannot digest, so gut bacteria ferment it and produce gas. Introduce them gradually, cook them thoroughly, keep portions moderate, and pair them with warming spices such as cumin, fennel or ginger. Most people adapt within a few weeks as their gut microbiota adjusts.",
+      "They contain carbohydrates such as raffinose that humans cannot digest, plus sulphur compounds, so gut bacteria ferment them and produce gas. Introduce them gradually, cook them thoroughly, keep portions moderate, and pair them with warming spices such as cumin, fennel or ginger. Many people find it eases over a few weeks as their gut microbiota adjusts.",
   },
   {
     question: "Are raw Brassicas better than cooked?",
