@@ -110,6 +110,8 @@ function GrowingGuide() {
                 <img
                   src={vegetable.image}
                   alt={vegetable.name}
+                  loading="lazy"
+                  decoding="async"
                   className="h-14 w-14 rounded-xl object-cover"
                 />
                 <div>

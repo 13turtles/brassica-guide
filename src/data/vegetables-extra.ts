@@ -1,14 +1,14 @@
 import type { Vegetable } from "./vegetables";
-import kohlrabiImg from "@/assets/veg-kohlrabi.jpg";
-import romanescoImg from "@/assets/veg-romanesco.jpg";
-import wasabiImg from "@/assets/veg-wasabi.jpg";
-import mizunaImg from "@/assets/veg-mizuna.jpg";
-import tatsoiImg from "@/assets/veg-tatsoi.jpg";
-import collardGreensImg from "@/assets/veg-collard-greens.jpg";
-import rutabagaImg from "@/assets/veg-rutabaga.jpg";
-import kaiLanImg from "@/assets/veg-kai-lan.jpg";
-import choySumImg from "@/assets/veg-choy-sum.jpg";
-import komatsunaImg from "@/assets/veg-komatsuna.jpg";
+import kohlrabiImg from "@/assets/veg-kohlrabi.webp";
+import romanescoImg from "@/assets/veg-romanesco.webp";
+import wasabiImg from "@/assets/veg-wasabi.webp";
+import mizunaImg from "@/assets/veg-mizuna.webp";
+import tatsoiImg from "@/assets/veg-tatsoi.webp";
+import collardGreensImg from "@/assets/veg-collard-greens.webp";
+import rutabagaImg from "@/assets/veg-rutabaga.webp";
+import kaiLanImg from "@/assets/veg-kai-lan.webp";
+import choySumImg from "@/assets/veg-choy-sum.webp";
+import komatsunaImg from "@/assets/veg-komatsuna.webp";
 
 export const additionalVegetables: Vegetable[] = [
   {

@@ -95,10 +95,12 @@ function VegetableDetail() {
                 </span>
               </div>
             </div>
-            <div className="overflow-hidden rounded-3xl border border-border/60 shadow-sm">
+            <div className="aspect-[4/3] overflow-hidden rounded-3xl border border-border/60 shadow-sm">
               <img
                 src={vegetable.image}
                 alt={vegetable.name}
+                fetchPriority="high"
+                decoding="async"
                 className="h-full w-full object-cover"
               />
             </div>
@@ -215,7 +217,13 @@ function VegetableDetail() {
               params={{ slug: v.slug }}
               className="group flex items-center gap-4 rounded-2xl border border-border/60 bg-card p-4 transition-colors hover:bg-accent"
             >
-              <img src={v.image} alt={v.name} className="h-16 w-16 rounded-xl object-cover" />
+              <img
+                src={v.image}
+                alt={v.name}
+                loading="lazy"
+                decoding="async"
+                className="h-16 w-16 rounded-xl object-cover"
+              />
               <div>
                 <h3 className="font-display font-semibold text-foreground group-hover:text-primary">
                   {v.name}

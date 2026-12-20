@@ -14,6 +14,7 @@ import appCss from "../styles.css?url";
 import { BASE_PATH, publicUrl } from "../lib/site";
 import { Header } from "../components/Header";
 import { Footer } from "../components/Footer";
+import { themeInitScript } from "../components/ThemeToggle";
 
 function NotFoundComponent() {
   return (
@@ -107,6 +108,7 @@ export const Route = createRootRouteWithContext<{ queryClient: QueryClient }>()(
       { property: "og:image:height", content: "630" },
       { name: "twitter:image", content: publicUrl("og-image.png") },
     ],
+    scripts: [{ children: themeInitScript }],
     links: [
       {
         rel: "stylesheet",
@@ -125,7 +127,7 @@ export const Route = createRootRouteWithContext<{ queryClient: QueryClient }>()(
 
 function RootShell({ children }: { children: ReactNode }) {
   return (
-    <html lang="en">
+    <html lang="en" suppressHydrationWarning>
       <head>
         <HeadContent />
       </head>
@@ -143,8 +145,14 @@ function RootComponent() {
   return (
     <QueryClientProvider client={queryClient}>
       <div className="flex min-h-screen flex-col">
+        <a
+          href="#main"
+          className="sr-only focus:not-sr-only focus:fixed focus:left-4 focus:top-4 focus:z-[60] focus:rounded-md focus:bg-primary focus:px-4 focus:py-2 focus:text-primary-foreground"
+        >
+          Skip to content
+        </a>
         <Header />
-        <main className="flex-1">
+        <main id="main" tabIndex={-1} className="flex-1 outline-none">
           <Outlet />
         </main>
         <Footer />

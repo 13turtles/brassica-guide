@@ -76,6 +76,7 @@
 }
 
 :root {
+  color-scheme: light;
   --radius: 0.75rem;
 
   /* Warm cream background */
@@ -90,7 +91,7 @@
   --popover-foreground: oklch(0.28 0.04 60);
 
   /* Terracotta primary */
-  --primary: oklch(0.62 0.15 45);
+  --primary: oklch(0.54 0.15 45);
   --primary-foreground: oklch(0.99 0.005 80);
 
   /* Sage secondary */
@@ -102,17 +103,17 @@
   --accent-foreground: oklch(0.28 0.04 60);
 
   --muted: oklch(0.92 0.02 85);
-  --muted-foreground: oklch(0.55 0.04 70);
+  --muted-foreground: oklch(0.5 0.04 70);
 
   --destructive: oklch(0.55 0.2 25);
   --destructive-foreground: oklch(0.99 0.005 80);
 
   --border: oklch(0.88 0.03 75);
   --input: oklch(0.88 0.03 75);
-  --ring: oklch(0.62 0.15 45);
+  --ring: oklch(0.54 0.15 45);
 
   /* Extended palette tokens */
-  --terracotta: oklch(0.62 0.15 45);
+  --terracotta: oklch(0.54 0.15 45);
   --terracotta-foreground: oklch(0.99 0.005 80);
   --sage: oklch(0.72 0.1 140);
   --sage-foreground: oklch(0.2 0.04 60);
@@ -123,7 +124,7 @@
   --cream: oklch(0.97 0.01 80);
   --cream-foreground: oklch(0.28 0.04 60);
 
-  --chart-1: oklch(0.62 0.15 45);
+  --chart-1: oklch(0.54 0.15 45);
   --chart-2: oklch(0.72 0.1 140);
   --chart-3: oklch(0.42 0.1 140);
   --chart-4: oklch(0.82 0.09 75);
@@ -131,15 +132,16 @@
 
   --sidebar: oklch(0.97 0.01 80);
   --sidebar-foreground: oklch(0.28 0.04 60);
-  --sidebar-primary: oklch(0.62 0.15 45);
+  --sidebar-primary: oklch(0.54 0.15 45);
   --sidebar-primary-foreground: oklch(0.99 0.005 80);
   --sidebar-accent: oklch(0.92 0.02 85);
   --sidebar-accent-foreground: oklch(0.28 0.04 60);
   --sidebar-border: oklch(0.88 0.03 75);
-  --sidebar-ring: oklch(0.62 0.15 45);
+  --sidebar-ring: oklch(0.54 0.15 45);
 }
 
 .dark {
+  color-scheme: dark;
   --background: oklch(0.2 0.03 60);
   --foreground: oklch(0.96 0.01 80);
 
@@ -168,11 +170,11 @@
   --input: oklch(1 0 0 / 15%);
   --ring: oklch(0.72 0.15 55);
 
-  --terracotta: oklch(0.72 0.15 55);
+  --terracotta: oklch(0.76 0.15 55);
   --terracotta-foreground: oklch(0.2 0.03 60);
   --sage: oklch(0.62 0.1 140);
   --sage-foreground: oklch(0.97 0.01 80);
-  --moss: oklch(0.52 0.1 140);
+  --moss: oklch(0.78 0.1 140);
   --moss-foreground: oklch(0.97 0.01 80);
   --sand: oklch(0.42 0.08 70);
   --sand-foreground: oklch(0.97 0.01 80);
@@ -202,6 +204,24 @@
 
   html {
     scroll-behavior: smooth;
+  }
+
+  :focus-visible {
+    outline: 2px solid var(--color-ring);
+    outline-offset: 2px;
+  }
+
+  @media (prefers-reduced-motion: reduce) {
+    html {
+      scroll-behavior: auto;
+    }
+    *,
+    *::before,
+    *::after {
+      animation-duration: 0.01ms !important;
+      animation-iteration-count: 1 !important;
+      transition-duration: 0.01ms !important;
+    }
   }
 
   body {
